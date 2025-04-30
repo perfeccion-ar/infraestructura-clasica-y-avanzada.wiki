@@ -8,9 +8,10 @@ Grupo gratuito de estudio- solicitar ingreso a sergio@eim.esc.edu.ar o a j.tassi
 
 
 <div align="center">
-![image](uploads/f1c5b42e100ebda06154f4ffef18d0b1/image.png){width="50%"}
+![image](https://github.com/user-attachments/assets/d9b58e28-8dab-4153-a3c6-057a12fb6769){width="50%"}
 </div>
 
+![image](https://github.com/user-attachments/assets/d9b58e28-8dab-4153-a3c6-057a12fb6769)
 
 
 Nos juntamos aproximadamente cada dos semanas, online y presencial. Mentorizamos y apoyamos a aquellos curiosos que desean formarse en esta apasionante profesión. Vemos un poco de todo, en forma desatendida y sin presión: vamos desde lo básico (instalar servicios simples en varias VPS) al cloud. Pasamos por algo de seguridad, bases de datos, redes, y otros conceptos básicos.
