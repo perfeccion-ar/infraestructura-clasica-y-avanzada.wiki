@@ -61,7 +61,7 @@ Cada alumno gratuitamente recibe su propia VPS / LXD Container / VM, alojado en 
 
 El alumno es responsable de lo que allí instala y aloja. También puede usarlo para hacer dinero con lo que aquí aprenda: páginas web, aulas virtuales, etc: hostear _sus primeras chambas_, digamos.
 
-![image](uploads/7058cf9858c7bc74e1a80d8458e4acf7/image.png){ width=50% }
+![image](https://github.com/user-attachments/assets/4103cd50-b501-41e5-ad84-9f6e82366d08)
 
 En pocas palabras, pedimos bastante esfuerzo personal para ingresar. Pero también damos mucho a cambio. De paso: no debe haber gratis, en ningún cursado, la posibilidad de _tener gratis título y VPS de por vida_.
 
