@@ -7,11 +7,7 @@ Grupo gratuito de estudio- solicitar ingreso a sergio@eim.esc.edu.ar o a j.tassi
 [Sergio Alonso](https://www.linkedin.com/in/alonsosergio/) y [Javier Tassi](https://www.linkedin.com/in/javier-alberto-tassi-5b953529/). Llevamos un buen tiempo trabajando en el mercado, y en ratos libres donamos horas de enseñanza. Aceptamos juniors hacia principio de cada año. 
 
 
-<div align="center">
 ![image](https://github.com/user-attachments/assets/d9b58e28-8dab-4153-a3c6-057a12fb6769){width="50%"}
-</div>
-
-![image](https://github.com/user-attachments/assets/d9b58e28-8dab-4153-a3c6-057a12fb6769)
 
 
 Nos juntamos aproximadamente cada dos semanas, online y presencial. Mentorizamos y apoyamos a aquellos curiosos que desean formarse en esta apasionante profesión. Vemos un poco de todo, en forma desatendida y sin presión: vamos desde lo básico (instalar servicios simples en varias VPS) al cloud. Pasamos por algo de seguridad, bases de datos, redes, y otros conceptos básicos.
