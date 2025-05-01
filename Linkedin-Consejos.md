@@ -1,0 +1,24 @@
+Ej de perfil: https://www.linkedin.com/in/alonsosergio/
+
+- En Experiencia, no incluir trabajos anteriores que no tengan que ver estrictamente con el objetivo que se busca (ej: no poner atención al público si buscan ser programadores)
+  - La única excepción son **Trabajos Voluntarios**
+  - Si se encuentra en este grupo de aprendizaje de Perfeccion.Ar, y ha sido asignado a alguna tarea (ej: automatización de algo, creación de Wordpress en el server) puede señalarlo como una referencia de trabajo.
+  - Señale pequeños trabajos freelance que haya hecho, incluso gratis, realizados en Upwork, trabajofreelance.com.ar, etc.
+  - Si ha dado clases en superprof.com.ar, linkee su perfil - https://www.superprof.com.ar
+- Amplíe red y pida **Referencias** en Linkedin a todos sus conocidos. El texto de las Referencias, en lo posible que se lo escriban en ingles. En tal sentido, ir a toda Meetup que se haga en el área. En Mendoza ver en Meetup.com, Underc0de, y /var/mdz)
+- Información extra que no se pueda poner en Linkedin, ir a sección Acerca y poner un enlace a https://about.me o en https://linktr.ee, ej:
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/a0f54f53-6bb1-4419-ac67-adbd7b91fe7b" width="70%">
+</div>
+- Publique cada tanto algún pequeño logro
+- Construya algún servicio (ej: no hay SaaS para abogados!). Pida un container en este grupo Perfeccion.ar / Fundación Islas Malvinas y deployelo. Luego linkeelo en su Linkedin.
+- Si ese proyecto ademas tiene código fuente en Github/Gitlab, también linkeelo en Linkedin. De hecho su perfil en esos sitios debería estar siempre actualizado, y en sus proyectos deberían haber commits recientes. Si puede además forkear otros proyectos y hacer pull request al proyecto original con mejoras y traducciones a español, puede lograr de captar el interés de muchos lideres técnicos.
+- Ponga en Conocimientos y Aptitudes toda tecnología que haya manejado (PHP, Linux, Python, etc) - si no tiene conocimientos sobre ello, hágase un curso en Coursera o en Udemy, o baje uno gratis de aquí: https://docs.google.com/spreadsheets/d/1un-Jo4EVRuHfT5yEM3H2yHTCgZjVh2IR3s9C1E5iDT8/edit#gid=0
+- En Destacado, o en Proyecto, ponga todo enlace hacia proyecto Github/Gitlab donde esté colaborando. Lo mismo notas en blogs, vídeos o galerías de vídeos que haya subido a Youtube. Aproveche para capitalizar allí toda documentación técnica en la que se haya esmerado en escribir.
+- Los exámenes de certificación son caros (ej: Linux, Gcloud, Azure, AWS, etc), pero son un pasaporte seguro a un buen empleo.
+- No publique estupideces en otras redes sociales. En RRHH, aunque no lo admitan, siempre miran ahí para tener una idea de la salud mental y de las habilidades sociales del candidato.
+- Si no tiene CV con empleos anteriores, siempre habrá gente que quiera contratarlo. La palabra Voluntariado en Google, por ejemplo, puede lograr milagros al cabo de unos meses: https://www.volunteerworld.com/es/volunteer-abroad/argentina
+  - Ejemplo: https://www.volunteerworld.com/en/volunteer-program/marketing-and-media-assistant-in-spain-bilbao
+
+Y recuerde: *te contratan por tus habilidades duras, pero te despiden por las blandas*
