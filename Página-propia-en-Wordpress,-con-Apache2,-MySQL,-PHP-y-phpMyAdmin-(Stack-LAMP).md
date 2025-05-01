@@ -39,7 +39,7 @@ Para no repetir mac, cuando se clone o se restaure, cuidar de borrar las placas 
 ## Base de datos
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/e3c941ba-0b12-4376-9160-5a20697710cc" width="50%">
+<img src="https://github.com/user-attachments/assets/e3c941ba-0b12-4376-9160-5a20697710cc" width="30%">
 </div>
 
 Ojo si había Maria (Debian y Arch por defecto)- dejarla. Sino instalar MySQL (se lleva bien con Ubuntu)
@@ -56,7 +56,7 @@ Eso dispara el asistente de MySQL
 Es posible que pregunte por el nivel de password:
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/6f034e9a-a57f-4925-bc21-9eeeb63773f7" width="50%">
+<img src="https://github.com/user-attachments/assets/6f034e9a-a57f-4925-bc21-9eeeb63773f7" width="70%">
 </div>
 
 Por ser un server de prueba, puede escoger 0 simplemente, para no complicar a phpMyAdmin u a otros clientes.
@@ -147,7 +147,7 @@ $ mysql -u root -p'Pepelepu1.'
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/0be69067-dde8-4d19-9924-382c09f1cf6e" width="50%">
+<img src="https://github.com/user-attachments/assets/0be69067-dde8-4d19-9924-382c09f1cf6e" width="70%">
 </div>
 
 Ahora hay que crear una base solo para Wordpress, con un usuario aparte. Recordar usar los caracteres `backsticks` (necesarios para escapar símbolos).
