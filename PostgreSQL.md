@@ -1,4 +1,4 @@
-Recomendado: [construya un container](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#ejemplo-22-recomendado-para-este-curso-para-crear-un-container-lxd-con-ubuntu) o un [haga un snapshot de su container](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#snapshots) antes de realizar esta instalación:
+Recomendado: [construya un container](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#ejemplo-22-recomendado-para-este-curso-para-crear-un-container-lxd-con-ubuntu) o un [haga un snapshot de su container](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#snapshots) antes de realizar esta instalación:
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/8cbf5c11-515c-4f90-bd67-f41058557904" width="50%">
@@ -260,7 +260,7 @@ Reinicie el servicio.
 
 Obtenga ahora la ip externa del server / container.
 
-Si ha instalado PostgreSQL en un container es posible que necesite que le [proxeen un puerto externo desde el host hacia su container](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#brindar-servicios-simples-afuera-del-servidor).
+Si ha instalado PostgreSQL en un container es posible que necesite que le [proxeen un puerto externo desde el host hacia su container](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#brindar-servicios-simples-afuera-del-servidor).
 
 Si solo desea conectarse desde otro container, obtenga la ip del container donde ha instalado PostgreSQL:
 
