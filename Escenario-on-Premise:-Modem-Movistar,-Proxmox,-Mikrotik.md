@@ -1,12 +1,3 @@
-
-
-
-
-
-
-
-
-
 > TODO: ordenar
 
 Desde abril de 2025, nuestra comunidad cuenta con un ambiente Dev: un Proxmox ubicado en Fundación Islas Malvinas, Mendoza. Se suma al ambiente Prod, con LXD que ya tenemos en Helsinki, bajo Hetzner
@@ -115,7 +106,7 @@ Y adentro
 
 ## El Proxy Reverse
 
-Instrumentado en uno de los containers con Arrchlinux, siguiendo los pasos provisto por Gerónimo, descriptos en https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker
+Instrumentado en uno de los containers con Arrchlinux, siguiendo los pasos provisto por Gerónimo, descriptos en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker
 
 ## El Bastión
 
