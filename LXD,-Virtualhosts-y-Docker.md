@@ -4,15 +4,15 @@
 
 # Proxy Reverso simple, con Apache 2 bajo LXD, apuntado a un Django
 
-Relacionado: [configuración de VPS de Oscar](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Ejemplo-VPS-Oscar)
+Relacionado: [configuración de VPS de Oscar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Ejemplo-VPS-Oscar)
 
 <div align="center">
-<img src="" width="50%">
+<img src="https://github.com/user-attachments/assets/bc689fcc-823b-418f-a0e4-53c95f84cdba" width="100%">
 </div>
 
 ## Introducción
 
-En la infraestructura del aula tendemos a meter todo [en containers LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD).
+En la infraestructura del aula tendemos a meter todo [en containers LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD).
 
 Para poder mandar tráfico del puerto 80 del server a cada uno de los containers de los alumnos, usamos un Apache con Virtualhost. La elección de Apache sobre Nginx, es tan solo porque es más simple enseñar la sintaxis de Apache. Dejaremos Nginx para más adelante, junto con Docker.
 
@@ -43,7 +43,7 @@ Luego usted podrá agregar más virtualhosts que apunten hacia otros containers,
 Si quiere más detalles sobre este patrón de diseño, consulte la excelente distinción que hace entre **Proxy Reverso**, **Balancer** propiamente dicho, e incluso **API Gateway** que hace el arquitecto de software de ByteByteGo, en este corto video: https://www.youtube.com/watch?v=RqfaTIWc3LQ
 
 <div align="center">
-<img src="" width="50%">
+<img src="https://github.com/user-attachments/assets/ff00b182-e950-48a3-86f4-a95a043343d8" width="70%">
 </div>
 
 ## Container 1: "Balancer con Proxy Reverso"
@@ -285,10 +285,10 @@ The install worked successfully! Congratulations!
 ## Docker
 
 - Se puede mandar tráfico a Docker?
-- Si, se puede, pero no conviene meter Docker y LXD en el mismo host. Se pelearán por aplicar reglas de iptables, y uno u otro pueden quedarse "ciegos" de red. Entonces, Docker debería correr **dentro de una VM, o dentro de un Container en un pool con BTRFS**. Consulte las opciones 2 y 3 de la sección "[Docker adentro de LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#docker-adentro-de-lxd)".
+- Si, se puede, pero no conviene meter Docker y LXD en el mismo host. Se pelearán por aplicar reglas de iptables, y uno u otro pueden quedarse "ciegos" de red. Entonces, Docker debería correr **dentro de una VM, o dentro de un Container en un pool con BTRFS**. Consulte las opciones 2 y 3 de la sección "[Docker adentro de LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#docker-adentro-de-lxd)".
 
 <div align="center">
-<img src="" width="50%">
+<img src="https://github.com/user-attachments/assets/490ddbb4-e089-485b-a918-a49a5955d7c3" width="60%">
 </div>
 
 ## Video relacionado
