@@ -1,7 +1,7 @@
 # Resumen de clase 2/4/2024
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/43d4b38e-da63-4ff3-a9b5-a35251566e9f" width="50%">
+<img src="https://github.com/user-attachments/assets/43d4b38e-da63-4ff3-a9b5-a35251566e9f" width="30%">
 </div>
 
 Temario: 
