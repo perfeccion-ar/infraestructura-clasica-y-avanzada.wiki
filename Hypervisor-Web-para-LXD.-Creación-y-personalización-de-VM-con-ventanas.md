@@ -18,7 +18,7 @@ Fuente: https://www.youtube.com/watch?v=wqEH_d8LC1k
 
 ¿Tenemos este hypervisor funcionando? 
 
-Veamos la configuración: si es un equipo nuevo, al momento del `lxd init`, [nos podemos haber encontrado con estas opciones](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD?edit=true#instalar-lxd):
+Veamos la configuración: si es un equipo nuevo, al momento del `lxd init`, [nos podemos haber encontrado con estas opciones](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#instalar-lxd):
 
 ```shell
 Would you like the LXD server to be available over the network? (yes/no) [default=no]: yes
