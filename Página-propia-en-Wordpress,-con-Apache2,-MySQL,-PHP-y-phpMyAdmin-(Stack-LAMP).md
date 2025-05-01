@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/user-attachments/assets/0e33229e-7a69-4179-a102-b2d051b5e7aa" width="50%">
+<img src="https://github.com/user-attachments/assets/0e33229e-7a69-4179-a102-b2d051b5e7aa" width="70%">
 </div>
 
 > Documento mantenido en
