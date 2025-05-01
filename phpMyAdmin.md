@@ -28,19 +28,19 @@ En configure _Configure database for phpmyadmin with dbconfig-common?_ responda 
 Método de conexión a MySQL: TCP/IP
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/7353c335-4c19-4cda-bc5e-da84ceed8501" width="50%">
+<img src="https://github.com/user-attachments/assets/7353c335-4c19-4cda-bc5e-da84ceed8501" width="80%">
 </div>
 
 Host name: localhost
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/0b452359-90a9-4657-8b58-4f268b69e5d1" width="50%">
+<img src="https://github.com/user-attachments/assets/0b452359-90a9-4657-8b58-4f268b69e5d1" width="80%">
 </div>
 
 Puerto: 3306
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/5a79e806-ef48-4e41-8f60-8eb1c93c5de6" width="50%">
+<img src="https://github.com/user-attachments/assets/5a79e806-ef48-4e41-8f60-8eb1c93c5de6" width="80%">
 </div>
 
 Plugin de authenticación: default, o mysql_native_password
@@ -48,15 +48,15 @@ Plugin de authenticación: default, o mysql_native_password
 > Puede comprobarlo entrando por otra terminal a MySQL y listando los usuarios y sus plugins de autenticación, con `select user,plugin from mysql.user;`
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/f66d7a5f-a820-4a04-a374-818a799425fb" width="50%">
+<img src="https://github.com/user-attachments/assets/f66d7a5f-a820-4a04-a374-818a799425fb" width="80%">
 </div>
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/2e978a51-482a-485d-b104-9a7f0e8be984" width="50%">
+<img src="https://github.com/user-attachments/assets/2e978a51-482a-485d-b104-9a7f0e8be984" width="80%">
 </div>
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/ff055cec-cf49-4537-b3f6-dcaeb260c46d" width="50%">
+<img src="https://github.com/user-attachments/assets/ff055cec-cf49-4537-b3f6-dcaeb260c46d" width="80%">
 </div>
 
 El nombre donde phpMyAdmin guardará su metadata? phpmyadmin
@@ -64,33 +64,33 @@ El nombre donde phpMyAdmin guardará su metadata? phpmyadmin
 Necesitamos un usuario de MySQL que cree la base phpmyadmin, y los permisos necesarios: Ok
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/970124c8-9c5a-4640-9930-f3c2a5097347" width="50%">
+<img src="https://github.com/user-attachments/assets/970124c8-9c5a-4640-9930-f3c2a5097347" width="80%">
 </div>
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/25514c5e-24c0-4d97-a43e-3bba692fa451" width="50%">
+<img src="https://github.com/user-attachments/assets/25514c5e-24c0-4d97-a43e-3bba692fa451" width="80%">
 </div>
 
 Si viene siguiendo los tutoriales de este repositorio, utilice Pepelepu1.
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/51a59f00-5a22-496d-a15b-89c697f3c4c3" width="50%">
+<img src="https://github.com/user-attachments/assets/51a59f00-5a22-496d-a15b-89c697f3c4c3" width="80%">
 </div>
 
 Usuario que empleará phpMyAdmin para sus tareas. A menos que le haya creado uno específico, será root
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/8f3f6483-77c9-4fb9-acfe-b1fc87c57000" width="50%">
+<img src="https://github.com/user-attachments/assets/8f3f6483-77c9-4fb9-acfe-b1fc87c57000" width="80%">
 </div>
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/4ef73ad2-4ef2-4517-a348-4d98e15e7896" width="50%">
+<img src="https://github.com/user-attachments/assets/4ef73ad2-4ef2-4517-a348-4d98e15e7896" width="80%">
 </div>
 
 En la pregunta _web server to configure automatically_ responda apache2
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/8bba4b57-a5d5-4947-aee8-e12bf79ad671" width="50%">
+<img src="https://github.com/user-attachments/assets/8bba4b57-a5d5-4947-aee8-e12bf79ad671" width="80%">
 </div>
 
 Restarteamos Apache con `systemctl restart apache2` y entramos agregando /phpmyadmin a nuestro dominio.
