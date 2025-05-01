@@ -10,7 +10,7 @@ Es el equivalente a "compartir carpetas de Windows". Es muy necesario, por ejemp
 - Obligatorio en ambientes de clusters, donde todos los containers van a buscar sus archivos a un lugar en común. Imagine por ejemplo, varias máquinas o container con Wordpress, un balanceador, y un wp-content en común.
 - Ahorrar dinero en clouds: el  espacio en los clouds es muy caro. Si no necesitamos de mucha velocidad, podemos ir (idealmente, tuneleados bajo una VPN) al datacenter de la empresa a buscar archivos al NFS.
 
-> [Siga las siguientes instrucciones para configurar **un servidor NFS y una máquina clienta**](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/NFS)
+> [Siga las siguientes instrucciones para configurar **un servidor NFS y una máquina clienta**](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/NFS)
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/b264cdbc-90e4-41ab-88f3-e452078b9f41" width="50%">
