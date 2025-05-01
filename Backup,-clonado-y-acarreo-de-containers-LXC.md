@@ -22,7 +22,7 @@ lxc snapshot dev01 dev01-snapshot-01
 lxc publish dev01/dev01-snapshot-01 --alias dev01-image
 ```
 
-> Para aprender más sobre snapshots de containers, [sigue este link.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#snapshots)
+> Para aprender más sobre snapshots de containers, [sigue este link.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#snapshots)
 
 Ahora, puedes generar un nuevo contenedor basado en la nueva imagen. Será una especie de clon de dev01, llamado desarrollo.
 
@@ -55,4 +55,4 @@ Ahora, puedes crear en el destino un nuevo contenedor "dev02", basado en esa ima
 ## Errores asociados al importar nuevos contenedores
 
 - El pool zfs está completamente lleno con la nueva imagen. Mostrará `No space left on device` (No hay espacio en el dispositivo), a pesar de que / del host tenga suficiente espacio. Verifica esto con `sudo zpool list` y luego ejecuta Aumentando el espacio para contenedores [invalid URL removed]
-- Sin IP en el contenedor (container "ciego de red", ej: no anda apt-get update). Si tienes Docker ademas de LXD: puede que te hayas salteado los cuidados a tener en cuenta, durante la instalación de LXD, [vuelve a revisar esta sección.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#instalar-lxd)
+- Sin IP en el contenedor (container "ciego de red", ej: no anda apt-get update). Si tienes Docker ademas de LXD: puede que te hayas salteado los cuidados a tener en cuenta, durante la instalación de LXD, [vuelve a revisar esta sección.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#instalar-lxd)
