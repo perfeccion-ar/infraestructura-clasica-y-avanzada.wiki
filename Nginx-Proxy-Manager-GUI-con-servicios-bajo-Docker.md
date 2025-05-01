@@ -71,11 +71,11 @@ Una vez dentro ingresamos con las siguientes credenciales:
 Al ingresar por primera vez nos topamos con esta pantalla y completamos los datos que nos pide y cambiamos el password por defecto 
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/d9f4dc58-eb4e-4bd6-ade7-3cf7c4534376" width="70%">
+<img src="https://github.com/user-attachments/assets/d9f4dc58-eb4e-4bd6-ade7-3cf7c4534376" width="100%">
 </div>
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/930423e1-bd49-4830-b040-9e0b83f7b46a" width="70%">
+<img src="https://github.com/user-attachments/assets/930423e1-bd49-4830-b040-9e0b83f7b46a" width="100%">
 </div>
 
 
