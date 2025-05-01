@@ -48,15 +48,15 @@ Para las sesiones online, este es el link permanente, vía Google Meet: www.eim.
 
 # Título
 
-Estas son [las certificaciones que entregamos, y las condiciones para obtenerlas.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Trabajo-pr%C3%A1ctico-de-final-de-curso)
+Estas son [las certificaciones que entregamos, y las condiciones para obtenerlas.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Trabajo-práctico-de-final-de-curso)
 
 ## Temario y apuntes
 
-- [**Programa de estudios, material de estudio, seguimiento clase por clase**](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Infra-clasica-de-sistemas,-y-conceptos-avanzandos-de-Devops/SRE/Infraestructura-cl%C3%A1sica-(Administraci%C3%B3n-de-Sistemas)-y-Avanzada-(Cloud-Engineers,-SRE,-Devops))
+- [**Programa de estudios, material de estudio, seguimiento clase por clase**](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Infraestructura-Clásica-(Administración-de-Sistemas)-y-Avanzada-(Cloud-Engineers,-SRE,-Devops))
 - Apuntes: del lado derecho hay un montón de artículos. El hilo conductor es el enlace anterior. 
   Pero si se pierde o se bloquea en alguna configuración, y no estamos atentos en el canal de Whatsapp, chatee con ellos utilizando NotebookLM, [en este enlace](https://notebooklm.google.com/notebook/53504a37-738a-4feb-bcc4-d96bf9f07d33?original_referer=https:%2F%2Fnotebooklm.google%23&pli=1).
 
-## [Containers LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD) de los alumnos
+## [Containers LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD) de los alumnos
 
 Cada alumno gratuitamente recibe su propia VPS / LXD Container / VM, alojado en nuestros servers "sociales": un poderoso metal contratado en Hetzner para Producción, y un Proxmox alojado en la escuela para ambientes Dev.
 
