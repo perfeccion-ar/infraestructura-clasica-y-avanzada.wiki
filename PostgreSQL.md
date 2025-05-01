@@ -404,16 +404,16 @@ Use Ctrl-C to stop
 
 Entramos ahora a http://ip:3000/productos, y ya podemos cargar datos en la base
 
-<div align="center">
-<img src="https://github.com/user-attachments/assets/31aa7846-7974-4a2e-9f85-75a984738b2d" width="50%">
+<div>
+<img src="https://github.com/user-attachments/assets/31aa7846-7974-4a2e-9f85-75a984738b2d" width="30%">
 </div>
 
-<div align="center">
-<img src="https://github.com/user-attachments/assets/ccff5188-8522-434a-99c5-0e4b8e0a7d79" width="50%">
+<div>
+<img src="https://github.com/user-attachments/assets/ccff5188-8522-434a-99c5-0e4b8e0a7d79" width="30%">
 </div>
 
-<div align="center">
-<img src="https://github.com/user-attachments/assets/56192859-2992-4bac-b6f2-89ff681b208f" width="50%">
+<div>
+<img src="https://github.com/user-attachments/assets/56192859-2992-4bac-b6f2-89ff681b208f" width="30%">
 </div>
 
 <div>
