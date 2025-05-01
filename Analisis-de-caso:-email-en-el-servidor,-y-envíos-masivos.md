@@ -1,4 +1,7 @@
-![image](uploads/242522c29d8566d188878fad0b337d58/image.png)
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/33d31159-c235-4623-a0aa-034ab754d2a3" width="50%">
+</div>
 
 El presente cursado busca independizar al alumno de soluciones contratadas (ej, hosting con Cpanel), y crear él mismo su propia infraestructura. No solo para emprendimientos propios, sino porque realmente marcan una diferencia en entrevistas laborales de empresas grandes.
 
@@ -32,15 +35,21 @@ Pasos generales
 - Loguearse a Gmail
 - Crear una contraseña especial, llamada "contraseña de aplicación", entrando a https://myaccount.google.com/apppasswords
 
-![image](uploads/dacd46d881d359bf90dad023ecf5b89a/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/26cc8a7d-18e9-4014-a38c-e7b1b02a28d2" width="50%">
+</div>
 
 - Entrar a la configuración de Gmail, y activar POP. Este protocolo habilita un server SMTP. Se hace entrando a https://mail.google.com/mail/u/0/#settings/ y luego haciendo click en [Forwarding and POP/IMAP]
 
-![image](uploads/31de169187c929b38e3850ffa7f35d31/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/e2b80c6d-dd8a-4d78-bfa2-22d51cd011db" width="50%">
+</div>
 
 - En **Instrucciones de configuración**, un link lo llevará a la configuración de los valores SMTP. 
 
-![image](uploads/6e48a05e2fdcc4bee0713292a36435ca/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/b4d031cb-8efe-4aa0-9f2c-47ffe51e06e0" width="50%">
+</div>
 
 > Nótese que nos estamos en cierta forma aprovechando de la oportunidad que nos brinda Gmail de setear estos valores en un cliente de correo clásico: como [Thunderbird, Claws Mail y otros](https://es.wikipedia.org/wiki/Anexo:Clientes_de_correo_electr%C3%B3nico).
 
@@ -155,29 +164,43 @@ Vamos a tratar este último caso, usando el generoso cloud *Mailrelay*
 
 Mailrelay comienza pidiendo que verifiquemos que somos dueños del dominio del cual queremos mandar masivamente correos. Solo tras ello, *nos permitirán enviar correos a través de sus server SMTP*
 
-![image](uploads/8cdfb34e2286dedfecb22dd24ae54c7b/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/bda9a8d7-3227-41a2-af25-ebab9b7ea8ee" width="50%">
+</div>
 
 > En este ejemplo, Mailrelay nos pide que demostremos que somos los dueños del dominio eim.esc.edu.ar, seteando en el DNS estas entradas CNAME y TXT
 
 Entramos a nuestro DNS. En mi ejemplo es Hurricane (gratis, dns.he.net). Podría ser también Microsoft 365, Route 53, Cloudflare, etc - e incluso puede ser un DNS contratado en un hosting:
 
-![image](uploads/88cded35d319f05c5106ea4e8ec7c3a2/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/0c697897-2937-4453-8206-79b27502eeb3" width="50%">
+</div>
 
-![image](uploads/f4b155618da354f9a43b982543cbcc91/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/601a5999-9ee8-4c93-be38-e7e20e41609c" width="50%">
+</div>
 
 Generamos entradas TXT y CNAME de acuerdo a las instrucciones del servicio tercerizado de SMTP (Mailrelay)
 
-![image](uploads/df57c27e9c780099199ebfa674e4ebb1/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/3d9cdabb-24f4-4dd4-9272-62ac3b81fbcb" width="50%">
+</div>
 
-![image](uploads/53c9c38ca5b4956e3c11b5a4a813e2f7/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/550aefd1-8110-4fd5-a8ed-11fedab20771" width="50%">
+</div>
 
 Si todo anda bien, habremos demostrado nuestra honorabilidad:
 
-![image](uploads/a62ec0bc3a7a5d16cc2f8e45a2cca77c/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/4fbf1b6e-7d6f-4e75-87de-c71e20f2009b" width="50%">
+</div>
 
 Ya estamos en condiciones de configurar un cliente de correo (Ej: Thunderbird) con los valores SMTP de Mailrelay. Este servicio nos permite 500 correos mensuales gratis.
 
-![image](uploads/0fdb5e802fb2f2a830e83b83e01323e6/image.png)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/41e8501f-060d-4a7e-91bf-8d4bc2c62af2" width="50%">
+</div>
 
 También podemos poner estos valores en nuestro Wordpress o en nuestro Moodle, para que envíen todos los correos que necesiten.
 
