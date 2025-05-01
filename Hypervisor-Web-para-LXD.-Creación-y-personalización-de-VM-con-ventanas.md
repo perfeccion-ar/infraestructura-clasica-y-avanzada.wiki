@@ -1,4 +1,4 @@
-Artículo principal: [LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD)
+Artículo principal: [LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD)
 
 LXD cuenta con una interface básica, muy amable para controlar recursos en VMs (Máquinas virtuales) y containers. 
 
