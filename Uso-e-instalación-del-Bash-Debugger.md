@@ -140,13 +140,13 @@ shell - launch a sub-shell in the middle of execution, this is handy for manipul
 Ejemplo debuggeando un script de limpieza, bajo Byobu
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/2eacea48-06a6-4199-b415-f7af537ffb5f" width="50%">
+<img src="https://github.com/user-attachments/assets/2eacea48-06a6-4199-b415-f7af537ffb5f" width="100%">
 </div>
 
 ## Configurarlo adentro de VSCODE
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/6c46b02e-50f7-437c-96eb-56c84f47e61c" width="50%">
+<img src="https://github.com/user-attachments/assets/6c46b02e-50f7-437c-96eb-56c84f47e61c" width="100%">
 </div>
 
 Para debuggear fácilmente desde Vscode, bashdb debe estar instalado. Lo mismo el paquete shellcheck (ej: sudo apt-get install shellcheck) para tener un lintern (inspección de código).
@@ -220,7 +220,7 @@ Ese archivo se auto generará en .vscode/launch.json - su contenido debería ser
 Aproveche especialmente la última de las configuraciones aquí presentes: aquella en la que se le puede pasar parámetros:
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/33ceeff5-d030-4f6c-92d3-b98f8084ea50" width="50%">
+<img src="https://github.com/user-attachments/assets/33ceeff5-d030-4f6c-92d3-b98f8084ea50" width="100%">
 </div>
 
 ## ¿Y cuando estoy remoto?
