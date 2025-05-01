@@ -71,18 +71,18 @@ Una vez dentro ingresamos con las siguientes credenciales:
 Al ingresar por primera vez nos topamos con esta pantalla y completamos los datos que nos pide y cambiamos el password por defecto 
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/d9f4dc58-eb4e-4bd6-ade7-3cf7c4534376" width="50%">
+<img src="https://github.com/user-attachments/assets/d9f4dc58-eb4e-4bd6-ade7-3cf7c4534376" width="70%">
 </div>
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/930423e1-bd49-4830-b040-9e0b83f7b46a" width="50%">
+<img src="https://github.com/user-attachments/assets/930423e1-bd49-4830-b040-9e0b83f7b46a" width="70%">
 </div>
 
 
 Una vez finalizado con la carga del usuario de Administrador vamos a Hosts -> Proxy Hosts y presionamos el botón verde que dice "Add Proxy host"
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/3af40bd7-c913-4446-8d90-222d618d59a5" width="50%">
+<img src="https://github.com/user-attachments/assets/3af40bd7-c913-4446-8d90-222d618d59a5" width="70%">
 </div>
 
 
@@ -91,13 +91,13 @@ Y cargamos los datos para proxear desde el puerto 5000 del framework web expuest
 > Expuesto (expose) significa expuesto solo para los containers del proyecto. En este caso, el nginx tiene que poder "ver" el 5000 del container gatoser.
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/b3e4eab3-9ee2-4553-b4a6-08d4d63e0042" width="50%">
+<img src="https://github.com/user-attachments/assets/b3e4eab3-9ee2-4553-b4a6-08d4d63e0042" width="70%">
 </div>
 
 Una vez ingresado todo le damos al botón Save y nos aparecerá en la lista de hosts como Online
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/841a90f3-ae4c-4a34-8c5b-af9e4424d1c6" width="50%">
+<img src="https://github.com/user-attachments/assets/841a90f3-ae4c-4a34-8c5b-af9e4424d1c6" width="70%">
 </div>
 
 
@@ -114,7 +114,7 @@ y comprobamos que efectivamente estamos viendo el sitio web proxeado en el puert
 Si queremos agregar una capa SSL, necesitamos que nuestro router soporte IP pública y un subdominio para obtener un certificado gestionado por Let's Encrypt. Luego, solo se trata de ir a la pestaña SSL y activar Let's Encrypt
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/a0d1b962-2dc4-4209-b79c-5710ca220a58" width="50%">
+<img src="https://github.com/user-attachments/assets/a0d1b962-2dc4-4209-b79c-5710ca220a58" width="70%">
 </div>
 
 Otra opción para tener SSL gratis, es dar de alta nuestro dominio en los DNS de Cloudflare, y proxear hacia la ip de nuestro server, dejando que Cloudflare se encargue del 443.
