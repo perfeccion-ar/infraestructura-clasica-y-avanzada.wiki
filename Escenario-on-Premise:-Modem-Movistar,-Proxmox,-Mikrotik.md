@@ -1,0 +1,184 @@
+
+
+
+
+
+
+
+
+
+> TODO: ordenar
+
+Desde abril de 2025, nuestra comunidad cuenta con un ambiente Dev: un Proxmox ubicado en Fundación Islas Malvinas, Mendoza. Se suma al ambiente Prod, con LXD que ya tenemos en Helsinki, bajo Hetzner
+
+Este Proxmox fue instalado como cualquier Linux. Es de hecho por abajo, un Debian, en una PC con Ryzen 7 5600 y 32 GB de RAM
+
+Lo interesante viene a continuación:
+
+## Proxmox Post instalación
+
+Desde el Dashboard, quitar repositorios enterprise, y poner en su lugar los pve-no-suscription
+
+Luego
+
+    sudo apt-get update && sudo apt-get dist-upgrade -y
+
+Y reiniciar
+
+Luego, aplicar scripts de aquí - https://community-scripts.github.io/ProxmoxVE/
+
+## Cómo tomar consola desde la terminal del Proxmox
+
+- En containers
+  - `pct list`
+  - `pct enter <numero de container>`
+
+- En VMs
+  - Detener VM
+  - `qm set 102 -serial0 socket` - se puede hacer desde el GUI
+  - Arrancar VM
+  - `qm terminal 102`
+  - Un enter de más
+  - Pedirá usuario y contraseña. Usar los definidos en la plantilla.
+
+## Armado de la red
+
+Se combinó un Modem Movistar con IP Fija, enlazado a un Mikrotik, y enlazado finalmente al Proxmox. Lautaro Celedon, head de andestech.xyz, nos hizo la configuración inicial. Todo el proceso fue grabado:
+
+- Como configurar VLANs entre un Mikrotik y las VMs de un Proxmox
+- Como natear lo que entra al Mikrotik hacia las VMs
+- Como natear desde el Mikrotik hacia el Proxmox, completando el ciclo
+
+El objeto, como siempre, es que el alumno pueda llegar independientemente a su container / VM, y que todo se encuentre en su propia VLAN.
+
+[Para ver la clase, haga clic en el siguiente enlace](https://youtu.be/6PbrPWVFrwY)
+
+## Diagrama de red original creado por Lautaro Celedon
+
+Mantenerlo fresco.
+
+- Abrir https://draw.io, enlazarlo al usuario de Gitlab.com
+- Pedir permiso, si no lo tiene, para este repo: https://gitlab.com/bunker4/infraestructura-clasica
+- Que draw.io abra este documento, https://gitlab.com/bunker4/infraestructura-clasica/-/blob/main/red%20proxmox.drawio?ref_type=heads
+- Para modificarlo, es posible que necesite más permisos, otorgados por Sergio.
+
+## Imágenes cloud para VM
+
+Otro gran aporte de Lautaro Celedon, para las VMs, fue enseñarnos a que en lugar de instalar las pesadas iso de Linux, podemos emplear imágenes "cloud", mas livianas, mejores para crear templates, clonarlas, etc, sin kernels pesados, pensados para operar sobre hardware real que en realidad no van a tener (porque son VMs)
+
+- [Proxmox VE - How to build an Ubuntu 22.04 Template (Updated Method)](https://www.youtube.com/watch?v=MJgIm03Jxdo)
+- [Como hacerlo para Ubuntu 20](https://codingpackets.com/blog/proxmox-import-and-use-cloud-images/) 
+
+Las imágenes VM son muy útiles cuando necesitamos mucha contención, un escritorio, o un Windows remoto. El mejor ejemplo puede ser el cliente Winbox: necesita Windows, o un Linux con al menos Xorg para levantar. Lo mismo para tener un navegador completo, para configurar por ejemplo, ciertos dashboards como el ngnix-proxy-manager, que no está abierto afuera.
+
+## Containers con Archlinux
+
+Son muy útiles para tener containers de borde (Nginx, Bastión, etc), que tienen que estar lo más actualizados posible. Tras desplegarlos, correr
+
+- pacman-key --init
+- pacman-key --populate archlinux
+- pacman -Sy archlinux-keyring
+- pacman -Syyu
+
+Además, para poder acceder al Archlinux User Repository (AUR), por ejemplo mediante el comando yay, necesitamos correr
+
+    pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay-bin.git && cd yay-bin && env EUID=1000 makepkg -si
+
+Para probar yay, instalar algo simple que esté en AUR:
+
+    yay ccze
+
+## Containers LXC con Archlinux, con Docker adentro
+
+Para contener aún más, conviene que el Proxy Reverse, en este caso provisto por ngnix-proxy-manager, se encuentre también contenido. Lo pondremos bajo docker, pero entendiendo que esto agrega una capa de dificultad. Esencialmente, estamos poniendo un container (Docker) adentro de otro Container (Linux Containers, LXC)
+
+Para lograrlo, nesting debe estar activado desde el host Proxmox. Luego, en el container con Archlinux:
+
+```shell
+pacman -S docker
+mkdir /etc/docker/
+vim /etc/docker/daemon.json
+```
+
+Y adentro
+
+```json
+{
+  "dns": [
+    "8.8.8.8",
+    "8.8.4.4"
+   ]
+}
+```
+
+> No es muy elegante poner los DNS así, [pero lo sugieren en el wiki de Arch.](https://wiki.archlinux.org/title/Docker)
+
+## El Proxy Reverse
+
+Instrumentado en uno de los containers con Arrchlinux, siguiendo los pasos provisto por Gerónimo, descriptos en https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker
+
+## El Bastión
+
+Se establece para instrumentar túneles hacia los "endpoint" (genéricamente, containers o VM finales de los estudiantes). Son una mejor alternativa a las VPNs.
+
+> En mi experiencia, ninguna VPN de ningún cloud es confiable ni estable. Se soluciona poniendo un appliance OpenVPN, pero puede ser costoso para equipos grandes.
+
+El truco consiste esencialmente, en llegar a un puerto ssh compartido por todos, entrar al Bastión, y luego hacer SSH hacia el siguiente destino. Sin embargo, es incómodo. El siguiente paso normalmente es crear un túnel.
+
+Ejemplo de tunel que debería el alumno adaptar a sus necesidades:
+
+https://gitlab.com/bunker4/infraestructura-clasica/-/blob/main/scripts/tunel.sh?ref_type=heads
+
+## Hardening del Bastión
+
+Nos queda mucho trabajo, si lo que queremos es simular toda la infraestructura de una empresa grande o de un Cloud:
+
+- Los estudiantes se conectan desde ips dinámicas, domiciliarias. Lo mismo ocurre con cualquier trabajador remoto. Y deberían llegar "solo" hasta sus containers. En un cloud (por ejemplo Gcloud) esto se solucionaría así.
+
+Obtengo mi ip real
+
+    PUBLIC=$(curl ifconfig.me)
+
+Me logueo con mis credenciales
+
+    gcloud login
+
+Antes de ir al firewall, apunto mi ambiente al proyecto en el que estoy trabajando
+
+    gcloud config set project algun_proyecto
+
+Me fijo si en la regla con mi nombre en el firewall de GCloud, aquella que me deja llegar al Bastión, está actualizada mi ip pública actual
+
+    gcloud compute firewall-rules describe mi_regla_en_el_firewall | grep $PUBLIC
+
+Puedo atrapar esa salida, por ejemplo
+
+```shell
+gcloud compute firewall-rules describe mi_regla_en_el_firewall | grep $PUBLIC
+RES=$(echo $?)
+if [ $RES -eq 0 ]
+then
+   echo "EL FIREWALL ESTA ACTUALIZADO Y TIENE NUESTRA ACTUAL IP REAL"
+else
+   echo "SE ACTUALIZA IP DE EQUIPO EN FIREWALL DE PROYECTO"
+      gcloud compute firewall-rules update mi_regla_en_el_firewall --source-ranges=$PUBLIC/32
+fi
+```
+
+Ahora sí, podemos usar un túnel como el ejemplificado recién, para llegar directamente a los servicios internos: https://gitlab.com/bunker4/infraestructura-clasica/-/blob/main/scripts/tunel.sh?ref_type=heads
+
+Como sea, en nuestro ambiente, debemos (TODO)
+
+- Establecer algún mecanismo de Portknocking, o
+- Validación mediante algún formulario, un curl, etc, para que el mkt (o el Bastión) deje pasar solo ips dinámicas autenticadas.
+
+Además, nos queda:
+
+- Prevenir ataques DoS: Fail2ban en el Bastión, una vez que esté terminado, para evitar brute force attacks, y fail2ban también en el ProxyReverse. Aunque quizás aquí debamos agregar algún WAF opensource: Revisar Kali Purple.
+- Experimentar túneles hacia el 443 del Kubernetes, como se hace en los clouds, para que los ingenieros puedan trabajar con los trucos y wrappers sobre kubectl que quieran (ej: meter Kubelens por el túnel). En gcloud esto se soluciona magníficamente mediante algún comando tipo
+
+```shell
+KUBECONFIG=~/.kube/config gcloud container clusters get-credentials mi_cluster --zone us-central1-a --project miproyecto
+```
+
+Y ahí sí, comenzar a disparar comandos `kubectl`.
