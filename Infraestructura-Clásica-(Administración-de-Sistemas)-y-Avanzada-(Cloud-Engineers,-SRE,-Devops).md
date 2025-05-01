@@ -4,7 +4,7 @@
 - Todos los artículos aquí están liberados
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/9355e564-b20c-457d-baf4-cfafddd09158" width="30%">
+<img src="https://github.com/user-attachments/assets/9355e564-b20c-457d-baf4-cfafddd09158" width="40%">
 </div>
 
 Padawans :baby: corrijan, agreguen ↓↓↓↓↓ todo lo que quieran ↓↓↓↓↓ editando esta página en [**Markdown**](https://markdown.es/sintaxis-markdown/)
