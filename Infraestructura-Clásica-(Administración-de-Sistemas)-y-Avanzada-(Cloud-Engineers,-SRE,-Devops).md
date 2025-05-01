@@ -27,7 +27,7 @@ Padawans :baby: corrijan, agreguen ↓↓↓↓↓ todo lo que quieran ↓↓↓
 - El alumno **debe en sus ratos libres**
   * Mirar estos [conceptos básicos de Linux, WSL y de GIT: vídeos de Fernando Leiva](https://www.youtube.com/@fer_leiva/playlists).
   * Tener a mano estos [conceptos básicos de Redes en Linux: libro en PDF](https://gitlab.com/pancutan/redes-libres)
-  * Mantener al día su CV. Siga estos consejos sobre [conseguir buenos empleos en Linkedin](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Linkedin-consejos)
+  * Mantener al día su CV. Siga estos consejos sobre [conseguir buenos empleos en Linkedin](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Linkedin-Consejos)
 
 ### Profes:
 
@@ -78,14 +78,14 @@ En cada VPS del servidor, los alumnos deben
   - alfaro-services.com.ar -\> /home/oscar/Documentos/sitio1/
 - Configurar al menos dos RDBMS, y un NOSQL: usaremos
   * MongoDB
-    * Apuntes clase sobre [MongoDB, by @cristianchiera](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/MongoDB-en-Ubuntu)
+    * Apuntes clase sobre [MongoDB, by @cristianchiera](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/MongoDB-en-Ubuntu)
   * PostgreSQL
-    * Ver: [Instalación, permisos, pgAdmin. Ejemplo conectando desde una pequeña aplicación en Rails](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/PostgreSQL).
+    * Ver: [Instalación, permisos, pgAdmin. Ejemplo conectando desde una pequeña aplicación en Rails](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/PostgreSQL).
   * MySQL - Ver:
-    * Como hacer [backup de MySQL, y restaurar](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/MySQL:-subir-y-bajar-backups,-hacer-dumps-de-base,-y-restaurar-(inyectar))
-    * Configurar [phpMyadmin](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/phpMyAdmin)
+    * Como hacer [backup de MySQL, y restaurar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/MySQL:-subir-y-bajar-backups,-hacer-dumps-de-base,-y-restaurar-(inyectar))
+    * Configurar [phpMyadmin](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/phpMyAdmin)
 - Administrar la VPS en forma remota con SSH
-- [Subir y bajar archivos mediante](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#copiar-desde-y-hacia-los-containers)
+- [Subir y bajar archivos mediante](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#copiar-desde-y-hacia-los-containers)
   * SCP, winscp, filezilla, Midnight Commander, etc.
   * FTP - es reviejo, pero es un clásico: algún cliente podría necesitarlo para subir sus cosas.
 - Aprender a hacer backups
@@ -94,7 +94,7 @@ En cada VPS del servidor, los alumnos deben
   - de /etc
 - Backups y tareas de mantenimiento más sofisticadas
   * Scripts en Shell
-    * Relacionado: uso e instalación del [Bash Debugger](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Uso-e-instalaci%C3%B3n-del-Bash-Debugger)
+    * Relacionado: uso e instalación del [Bash Debugger](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Uso-e-instalación-del-Bash-Debugger)
   * Scripts en otra cosa: Python, Ruby, PHP, etc
 - Automatizar vía Cron
   - scripts en /etc/cron/cron.daily
@@ -102,14 +102,14 @@ En cada VPS del servidor, los alumnos deben
   - Cronear un comando
   - Cronear un script shell
   - Cronear un backup
-- Storage: [NFS, Ceph](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Storage)
+- Storage: [NFS, Ceph](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Storage)
 - Despliegue de frameworks populares.
 
   Antes de andar dockerizando por ahí, es bueno que usted haga un deploy _en forma convencional_ de algunos frameworks conocidos.
 
   Si bien no son el objetivo de este taller, durante el mismo, para poder probar Bases de Datos y Virtualhosts, configuramos:
-    * Python: [Django](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD,-Virtualhosts-y-Docker#container-2-servicio-con-django)
-    * Ruby: [Rails](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/PostgreSQL#conectarse-desde-un-framework-rails)
+    * Python: [Django](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD,-Virtualhosts-y-Docker#container-2-servicio-con-django)
+    * Ruby: [Rails](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/PostgreSQL#conectarse-desde-un-framework-rails)
     * PHP: Laravel: ¿quien se anima?
 
 - Java: tarde o temprano se encontrarán en la situación de tener que setear el JRE, o el JDK.Antes de pasar a containers, debemos tener algunos conocimientos súper básicos sobre este tema.
@@ -132,16 +132,16 @@ Desde un punto de vista didáctico, antes de Docker, conviene pasar antes por LX
 
 Gracias a LXD, cada alumno **es root en su VPS**: un container LXD que es suyo para siempre.
 
-- Para acceder a los containers, entender como fueron creados, y aprender a subir y a bajar archivos de ellos, [**haga click aquí**](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD).
-- Si tiene su propio server o su propia VPS, y quiere aplicar LXD para separar sus ambientes, también puede ver la clase [en la que hemos configurado el servidor de Oscar](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Ejemplo-VPS-Oscar), con varios containers. Allí combinamos DNS, Apache, Django, Rails y Wordpress. En este otro link encontrará los apuntes para configurar [su propio Proxy Reverso con LXD, Virtualhost y Django.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD,-Virtualhosts-y-Docker)
-- Cada alumno es responsable de su propio container. Si quiere clonarlo, hacerle snapshots o llevarselo a otro server, [siga estos consejos.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#snapshots)
+- Para acceder a los containers, entender como fueron creados, y aprender a subir y a bajar archivos de ellos, [**haga click aquí**](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD).
+- Si tiene su propio server o su propia VPS, y quiere aplicar LXD para separar sus ambientes, también puede ver la clase [en la que hemos configurado el servidor de Oscar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Ejemplo-VPS-Oscar), con varios containers. Allí combinamos DNS, Apache, Django, Rails y Wordpress. En este otro link encontrará los apuntes para configurar [su propio Proxy Reverso con LXD, Virtualhost y Django.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD,-Virtualhosts-y-Docker)
+- Cada alumno es responsable de su propio container. Si quiere clonarlo, hacerle snapshots o llevarselo a otro server, [siga estos consejos.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#snapshots)
 - No publique material con Copyright en su container.
 
 #### Paravirtualización de aplicaciones con Docker
 
-Una vez que domine la creación de containers LXD bajo la línea de comandos, estará en condiciones de continuar a Docker. Puede de hecho, si desea, [meter Docker adentro de los containers LXD.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#docker-adentro-de-lxd)
+Una vez que domine la creación de containers LXD bajo la línea de comandos, estará en condiciones de continuar a Docker. Puede de hecho, si desea, [meter Docker adentro de los containers LXD.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#docker-adentro-de-lxd)
 
-También puede seguir profundizando en infra clásica, aprendiendo a configurar [su propio Hypervisor de containers y máquinas virtuales LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas?redirected_from=Interface-Web,-Hypervisor-simple-caso:-VM-con-ventanas-y-escritorio-gr%C3%A1fico)
+También puede seguir profundizando en infra clásica, aprendiendo a configurar [su propio Hypervisor de containers y máquinas virtuales LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creación-y-personalización-de-VM-con-ventanas)
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/5924ef58-8b76-48cf-892b-b64f98c272e3" width="50%">
@@ -149,8 +149,8 @@ También puede seguir profundizando en infra clásica, aprendiendo a configurar 
 
 ## Actividades
 
-- Conocer la instalación de contenedores [LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD) que tenemos en Hetzner01, un metal contratado en Alemania
-- Configurar adentro lo más básico, con lo que comienzan todos: Stack LAMP, con Linux, Apache, MySQL, PHP, [phpMyadmin](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/phpMyAdmin). El stack mas conocido, más simple de todos, y más fácil de monetizar: [Instalación-de-Wordpress-en-una-VPS/Server-propio,-con-Apache2](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Instalaci%C3%B3n-de-Wordpress-en-una-VPS/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP))
+- Conocer la instalación de contenedores [LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD) que tenemos en Hetzner01, un metal contratado en Alemania
+- Configurar adentro lo más básico, con lo que comienzan todos: Stack LAMP, con Linux, Apache, MySQL, PHP, [phpMyadmin](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/phpMyAdmin). El stack mas conocido, más simple de todos, y más fácil de monetizar: [Instalación-de-Wordpress-en-una-VPS/Server-propio,-con-Apache2](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Página-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP))
 - Por el camino, cada uno se configura su propio servicio DNS, Virtualhost, Base de datos, etc
 - El que pueda, que se haga su primera chamba, vendiendo un sitio o un servicio. Puede auto hosteandose en el server del aula. Ejemplo, puede configurar un Moodle, que es también stack LAMP, [fácil de administrar una vez instalado](https://www.youtube.com/playlist?list=PLVf-PS-3T0Ael\_-BdggwQWpGbSCzmmJLB), y tiene buena salida laboral.
 
@@ -168,9 +168,9 @@ Además del server en Hetzner, se propone como actividad:
 Hay ciertos servicios que no siempre conviene configurarlos en nuestra propia infraestructura. De hecho, conviene tercerizarlos, contratarlos en clouds, o recurrir a servicios especializados. Algunos de ellos son:
 
 * El DNS externo: contratarlo en Hurricane (dns.he.net), en Cloudflare o en duckdns.org - revise el abundante material que tenemos sobre el tema en este wiki
-* Email masivo sin complicarnos con [configurar email service en el servidor](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Analisis-de-caso:-email-en-el-servidor,-y-env%C3%ADos-masivos)
+* Email masivo sin complicarnos con [configurar email service en el servidor](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Analisis-de-caso:-email-en-el-servidor,-y-env%C3%ADos-masivos)
 
-Otra habilidad que debemos saber desarrollar cuando manejamos infraestructura que está repartida en varios datacenters, detrás de firewalls bastiones o clouds, es **aprender crear túneles**. Vea este artículo sobre [cómo acceder a los MySQL del aula mediante túneles](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/T%C3%BAneles,-aplicados-a-MySQL), sin necesidad de exhibir a [phpMyAdmin](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/phpMyAdmin).
+Otra habilidad que debemos saber desarrollar cuando manejamos infraestructura que está repartida en varios datacenters, detrás de firewalls bastiones o clouds, es **aprender crear túneles**. Vea este artículo sobre [cómo acceder a los MySQL del aula mediante túneles](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/T%C3%BAneles,-aplicados-a-MySQL), sin necesidad de exhibir a [phpMyAdmin](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/phpMyAdmin).
 
 ## Infra con Docker, preparación para Clouds
 
@@ -186,7 +186,7 @@ Cada receta de cocina ("docker-compose.yml") irá a este repositorio. Lo mismo l
 
 - Algunas guías propuestas
   - [Curso de Docker para Supercanal](https://gitlab.com/pancutan/capacitacion-para-supercanal-en-docker) - incluye seteo de WSL y trabajar también en Windows
-  - [Tutorial aportado por Catoto](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/home/Tutorial-docker-compose)
+  - [Tutorial aportado por Catoto](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Tutorial-docker-compose)
   - [Material de apoyo extra](https://onedrive.live.com/?id=A72E8B952EF4E78A%2125888&cid=A72E8B952EF4E78A) - by @j.tassi
   - Para docker-compose, SSL, y hosteo de servicios simples, un buen resúmen del Peladonerd: https://www.youtube.com/watch?v=FPzKyWNRWiU&t=425s
 
