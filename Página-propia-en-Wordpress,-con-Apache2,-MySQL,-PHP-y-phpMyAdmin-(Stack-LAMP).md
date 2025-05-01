@@ -4,8 +4,8 @@
 
 > Documento mantenido en
 
-- https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/home
-- https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Instalaci%C3%B3n-de-Wordpress-en-una-VPS/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)
+- https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki
+- https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)
 
 ## Preparación, si es adentro de un container LXD, hacer adentro
 
@@ -136,7 +136,7 @@ mysql> SELECT user, host, plugin FROM mysql.user WHERE user='root';
 
 > Por cierto, para que MySQL exhiba su puerto, requiere ademas de cambiar el `bind-address` a 0.0.0.0 en `/etc/mysql/mysql.conf.d/mysqld.cnf`, y reiniciar con `sudo systemctl mysql restart`
 
-Avanzado: si está realizando esta instalación en container LXD, o adentro de una red local, y quiere conectarse a MySQL desde algún bonito cliente como DBeaver, es posible que no tenga "vista desde afuera" al puerto. Los containers LXD trabajan por defecto protegidos en su red local. En tal caso lea este otro artículo: [Túneles aplicados a MySQL](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/T%C3%BAneles,-aplicados-a-MySQL)
+Avanzado: si está realizando esta instalación en container LXD, o adentro de una red local, y quiere conectarse a MySQL desde algún bonito cliente como DBeaver, es posible que no tenga "vista desde afuera" al puerto. Los containers LXD trabajan por defecto protegidos en su red local. En tal caso lea este otro artículo: [Túneles aplicados a MySQL](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/T%C3%BAneles,-aplicados-a-MySQL)
 
 ## Conexión a MySQL y creación de base para Wordpress
 
@@ -198,7 +198,7 @@ sudo systemctl restart apache2
 
 ## PhpMyAdmin
 
-Si desea tener una amable interface gráfica para manejar sus bases de datos, [siga este enlace.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/phpMyAdmin)
+Si desea tener una amable interface gráfica para manejar sus bases de datos, [siga este enlace.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/phpMyAdmin)
 
 ## DNS
 
@@ -381,4 +381,4 @@ Tras cambiar esos valores, luego reinicie el servidor web. En el caso de Apache,
 
 ## Temas relacionados
 
-Hacer [backup de MySQL y restaurar](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/MySQL:-subir-y-bajar-backups,-hacer-dumps-de-base,-y-restaurar-(inyectar))
+Hacer [backup de MySQL y restaurar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/MySQL:-subir-y-bajar-backups,-hacer-dumps-de-base,-y-restaurar-(inyectar))
