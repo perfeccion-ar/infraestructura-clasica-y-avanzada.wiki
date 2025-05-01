@@ -4,16 +4,16 @@ Instalación de phpMyAdmin en un container LXD con Ubuntu 22
 
 > Si no se siente seguro, y teme romper su configuración actual, pida un snapshot del container a sergio@eim.esc.edu.ar, cuestión de poder volver atrás
 
-Resumen de las partes necesarias del documento [Página propia en Wordpress, con Apache2, MySQL, PHP y phpMyAdmin (Stack LAMP)](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Instalaci%C3%B3n-de-Wordpress-en-una-VPS/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP))
+Resumen de las partes necesarias del documento [Página propia en Wordpress, con Apache2, MySQL, PHP y phpMyAdmin (Stack LAMP)](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP))
 
 ## MySQL
 
-Si no lo ha hecho, ejecute el capítulo [Bases de Datos](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Instalaci%C3%B3n-de-Wordpress-en-una-VPS/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)#base-de-datos) del documento citado, y vuelva aquí.
+Si no lo ha hecho, ejecute el capítulo [Bases de Datos](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)#base-de-datos) del documento citado, y vuelva aquí.
 
 
 ## Apache
 
-Si no lo ha hecho ya, ejecute el capítulo [Apache2, Modulo PHP para Apache, y Modulo MySQL de PHP](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Instalaci%C3%B3n-de-Wordpress-en-una-VPS/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)#apache2-modulo-php-para-apache-y-modulo-mysql-de-php) y vuelva aquí
+Si no lo ha hecho ya, ejecute el capítulo [Apache2, Modulo PHP para Apache, y Modulo MySQL de PHP](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)#apache2-modulo-php-para-apache-y-modulo-mysql-de-php) y vuelva aquí
 
 ## phpMyadmin
 
