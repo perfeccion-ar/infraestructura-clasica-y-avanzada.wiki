@@ -59,7 +59,7 @@ Un resumen **que no reemplaza una atenta lectura de los enlaces anteriores**, co
 
 Relajar reglas iptables de Docker: este paso es necesario no solo si usted ya tiene Docker en el equipo, sino si piensa tenerlo a futuro. En cualquier caso, HAGALO SIEMPRE.
 
-La consecuencia de no hacerlo es esencialmente, que los container LXD (o a veces los container Docker) se queden "ciegos", es decir, no puedan salir a la red externa. Esto es: si hacen por ejemplo un `apt-get update`, un `ping google.com` y no hay respuesta, es muy posible que Docker y LXD se estén peleando por el control de las reglas mangle. Esa es la razón por la que recomiendo no tener Docker en el mismo equipo que LXD, sino "[adentro de un container o instancia de máquina virtual LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#docker-adentro-de-lxd)".
+La consecuencia de no hacerlo es esencialmente, que los container LXD (o a veces los container Docker) se queden "ciegos", es decir, no puedan salir a la red externa. Esto es: si hacen por ejemplo un `apt-get update`, un `ping google.com` y no hay respuesta, es muy posible que Docker y LXD se estén peleando por el control de las reglas mangle. Esa es la razón por la que recomiendo no tener Docker en el mismo equipo que LXD, sino "[adentro de un container o instancia de máquina virtual LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#docker-adentro-de-lxd)".
 
 Por ahora, para prevenir el problema:
 
@@ -431,7 +431,7 @@ lxdpool/containers/adrian01  origin                lxdpool/deleted/images/12cba4
 lxdpool/containers/adrian01  quota                 8G
 ```
 
-También puede efectuar mas ajustes en el modo gráfico, en el enlace [Hypervisor Web para LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas)
+También puede efectuar mas ajustes en el modo gráfico, en el enlace [Hypervisor Web para LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas)
 
 ## Entrar a un container, ejecutar programas
 
@@ -535,11 +535,11 @@ ssh -p 2225 root@37.27.49.225
 root@adrian01: ~ #
 ```
 
-> Como alumno, si no conoce su puerto, haga click aquí y chequee la tabla: https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/home#containers
+> Como alumno, si no conoce su puerto, haga click aquí y chequee la tabla: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki#containers-lxd-de-los-alumnos
 
 ## Brindar servicios simples afuera del servidor
 
-Supongamos que desea arrancar una aplicación simple y mostrarla hacia afuera, a compañeros de trabajo o posibles clientes. Pero no tiene ni siquiera dominio comprado, y no quiere todavía configurar el virtualhosts en el container, ni andar pidiendo al administrador de este grupo que le rutee tráfico desde el puerto 80 del [balanceador - proxy reverso], como hacemos en el ejemplo de [Wordpress.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Instalaci%C3%B3n-de-Wordpress-en-una-VPS/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)#virtualhost) 
+Supongamos que desea arrancar una aplicación simple y mostrarla hacia afuera, a compañeros de trabajo o posibles clientes. Pero no tiene ni siquiera dominio comprado, y no quiere todavía configurar el virtualhosts en el container, ni andar pidiendo al administrador de este grupo que le rutee tráfico desde el puerto 80 del [balanceador - proxy reverso], como hacemos en el ejemplo de [Wordpress.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)#virtualhost) 
 
 Es decir, desea iniciar un Ruby on Rails rápido, Sinatra, Django, Flask, Express.js, etc y que se vea desde afuera. Bien: los ejemplos anteriores de ruteo son perfecto para ello.
 
@@ -632,8 +632,8 @@ Muy parecido a como hacemos con la Infraestructura clásica, el trafico llega a 
 Llamaremos a este container "balanceador" o "dispatcher" o "ingress". En sus VirtualHosts, en lugar de apuntar a carpetas del server físico (en: /var/www/sitio-adrian), proxea hacia las ips internas de los otros contenedores, que están escondidos en sus ips privadas. Los otros contenedores tienen sus propios servers web, como Apaches/Nginx/Tomcat/Rails/Django/etc.
 
 Para ver cómo es la relación entre este container [balanceador - proxy reverso] y el container del alumno, consulte
-- Los apuntes del taller [Instalación de Wordpress en una VPS o Server propio](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Instalaci%C3%B3n-de-Wordpress-en-una-VPS/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP))
-- Cómo hacemos [para mandar trafico del puerto 80 y 443 a los containers LXD, VMs y Docker de los alumnos](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD,-Virtualhosts-y-Docker)
+- Los apuntes del taller [Instalación de Wordpress en una VPS o Server propio](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP))
+- Cómo hacemos [para mandar trafico del puerto 80 y 443 a los containers LXD, VMs y Docker de los alumnos](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD,-Virtualhosts-y-Docker)
 
 ¿Y las bases de datos? ¡Cada container LXD puede tener su MySQL/PostgreSQL! También se puede apuntar desde las aplicaciones a alguna de estas bases de datos, instaladas en el server físico, o contratadas como instancia en algún Cloud (para cuando tenemos muuuucha carga!)
 
@@ -726,7 +726,7 @@ Para borrar la última snapshot del ejemplo:
 
 ## Backup, clonación y acarreo de contenedores a otro servidor
 
-[Siga este artículo.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Snapshot,-clonado-y-acarreo-de-containers-LXC)
+[Siga este artículo.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Backup,-clonado-y-acarreo-de-containers-LXC)
 
 ## Docker adentro de LXD
 
@@ -905,7 +905,7 @@ El servicio se encuentra sirviendo en el puerto 8888. Pero el host real, que nos
 
 Para servirlo hacia afuera, tiene dos opciones:
 
-- Puede proxear con ProxyPassReverse, desde un Apache, Nginx, HAProxy, etc. En cualquiera de esos programas puede crear *Virtualhost* de dominios reales, y, actuando de Dispatcher, o "Balanceador", proxear hacia otro container. Este "Balanceador" puede estar instalado en el host, o en otro container. En este taller ya contamos con un Apache. Si desea construirse uno, [consulte este artículo en el Wiki.](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD,-Virtualhosts-y-Docker)
+- Puede proxear con ProxyPassReverse, desde un Apache, Nginx, HAProxy, etc. En cualquiera de esos programas puede crear *Virtualhost* de dominios reales, y, actuando de Dispatcher, o "Balanceador", proxear hacia otro container. Este "Balanceador" puede estar instalado en el host, o en otro container. En este taller ya contamos con un Apache. Si desea construirse uno, [consulte este artículo en el Wiki.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD,-Virtualhosts-y-Docker)
 
 - Si está apurado y no le preocupa exponer al container como un puerto externo, vuelva al server y habilite, o pida al administrador que habilite, el puerto externo del container (en nuestro ejemplo, el 8888) como un puerto externo del host.
 
@@ -913,7 +913,7 @@ Ejemplo para proxear el 8888 del host al 8888 del container LXD:
 
     lxc config device add CONTAINER puerto-CONTAINER-flask8888 proxy listen=tcp:0.0.0.0:8888 connect=tcp:127.0.0.1:8888
 
-> Atención VMs: Si se trata de reenviar un puerto **hacia una VM**, esta pedirá que *la nateen*. Acuda arriba al capítulo [sobre VMs y nateos](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD#crear-accesos-para-que-puedan-entrar-desde-afuera-del-host-a-un-container--vm)
+> Atención VMs: Si se trata de reenviar un puerto **hacia una VM**, esta pedirá que *la nateen*. Acuda arriba al capítulo [sobre VMs y nateos](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#crear-accesos-para-que-puedan-entrar-desde-afuera-del-host-a-un-container--vm)
 
 Excelente! ahora ya podemos acceder por la ip externa :8888 a un bonito generador de gif animados de gatitos - http://37.27.49.225:8888
 
@@ -923,6 +923,6 @@ Excelente! ahora ya podemos acceder por la ip externa :8888 a un bonito generado
 
 ## Y ahora?
 
-Actividad recomendada: vea el artículo: [Hypervisor Wed para LXD. Creación y personalización de VM con ventanas](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas)
+Actividad recomendada: vea el artículo: [Hypervisor Wed para LXD. Creación y personalización de VM con ventanas](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas)
 
 Dudas, sergio@eim.esc.edu.ar - https://about.me/elbunkersti
