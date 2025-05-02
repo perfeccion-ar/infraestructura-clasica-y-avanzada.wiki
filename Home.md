@@ -26,7 +26,7 @@ A manera de examen "pre universitario", para comenzar a cursar, el aspirante deb
 
 Cuando haya terminado de practicar los videos, solicite una meeting para mostrarnos lo aprendido, los errores con los que se encontró, solicitar ayuda si está bloqueado, etc.
 
-La idea es que vaya adelantando lo básico, y que  practique con nosotros lo que en definitiva se encontrará en el futuro: la "[Entrevista técnica](Linkedin Consejos)".
+La idea es que vaya adelantando lo básico, y que  practique con nosotros lo que en definitiva se encontrará en el futuro: la "[Entrevista técnica](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Linkedin-Consejos)".
 
 ## Cursado
 
