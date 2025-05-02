@@ -36,19 +36,19 @@ Pasos generales
 - Crear una contraseña especial, llamada "contraseña de aplicación", entrando a https://myaccount.google.com/apppasswords
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/26cc8a7d-18e9-4014-a38c-e7b1b02a28d2" width="50%">
+<img src="https://github.com/user-attachments/assets/26cc8a7d-18e9-4014-a38c-e7b1b02a28d2">
 </div>
 
 - Entrar a la configuración de Gmail, y activar POP. Este protocolo habilita un server SMTP. Se hace entrando a https://mail.google.com/mail/u/0/#settings/ y luego haciendo click en [Forwarding and POP/IMAP]
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/e2b80c6d-dd8a-4d78-bfa2-22d51cd011db" width="50%">
+<img src="https://github.com/user-attachments/assets/e2b80c6d-dd8a-4d78-bfa2-22d51cd011db">
 </div>
 
 - En **Instrucciones de configuración**, un link lo llevará a la configuración de los valores SMTP. 
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/b4d031cb-8efe-4aa0-9f2c-47ffe51e06e0" width="50%">
+<img src="https://github.com/user-attachments/assets/b4d031cb-8efe-4aa0-9f2c-47ffe51e06e0">
 </div>
 
 > Nótese que nos estamos en cierta forma aprovechando de la oportunidad que nos brinda Gmail de setear estos valores en un cliente de correo clásico: como [Thunderbird, Claws Mail y otros](https://es.wikipedia.org/wiki/Anexo:Clientes_de_correo_electr%C3%B3nico).
@@ -165,7 +165,7 @@ Vamos a tratar este último caso, usando el generoso cloud *Mailrelay*
 Mailrelay comienza pidiendo que verifiquemos que somos dueños del dominio del cual queremos mandar masivamente correos. Solo tras ello, *nos permitirán enviar correos a través de sus server SMTP*
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/bda9a8d7-3227-41a2-af25-ebab9b7ea8ee" width="50%">
+<img src="https://github.com/user-attachments/assets/bda9a8d7-3227-41a2-af25-ebab9b7ea8ee">
 </div>
 
 > En este ejemplo, Mailrelay nos pide que demostremos que somos los dueños del dominio eim.esc.edu.ar, seteando en el DNS estas entradas CNAME y TXT
@@ -173,33 +173,33 @@ Mailrelay comienza pidiendo que verifiquemos que somos dueños del dominio del c
 Entramos a nuestro DNS. En mi ejemplo es Hurricane (gratis, dns.he.net). Podría ser también Microsoft 365, Route 53, Cloudflare, etc - e incluso puede ser un DNS contratado en un hosting:
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/0c697897-2937-4453-8206-79b27502eeb3" width="50%">
+<img src="https://github.com/user-attachments/assets/0c697897-2937-4453-8206-79b27502eeb3">
 </div>
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/601a5999-9ee8-4c93-be38-e7e20e41609c" width="50%">
+<img src="https://github.com/user-attachments/assets/601a5999-9ee8-4c93-be38-e7e20e41609c">
 </div>
 
 Generamos entradas TXT y CNAME de acuerdo a las instrucciones del servicio tercerizado de SMTP (Mailrelay)
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/3d9cdabb-24f4-4dd4-9272-62ac3b81fbcb" width="50%">
+<img src="https://github.com/user-attachments/assets/3d9cdabb-24f4-4dd4-9272-62ac3b81fbcb">
 </div>
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/550aefd1-8110-4fd5-a8ed-11fedab20771" width="50%">
+<img src="https://github.com/user-attachments/assets/550aefd1-8110-4fd5-a8ed-11fedab20771">
 </div>
 
 Si todo anda bien, habremos demostrado nuestra honorabilidad:
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/4fbf1b6e-7d6f-4e75-87de-c71e20f2009b" width="50%">
+<img src="https://github.com/user-attachments/assets/4fbf1b6e-7d6f-4e75-87de-c71e20f2009b">
 </div>
 
 Ya estamos en condiciones de configurar un cliente de correo (Ej: Thunderbird) con los valores SMTP de Mailrelay. Este servicio nos permite 500 correos mensuales gratis.
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/41e8501f-060d-4a7e-91bf-8d4bc2c62af2" width="50%">
+<img src="https://github.com/user-attachments/assets/41e8501f-060d-4a7e-91bf-8d4bc2c62af2">
 </div>
 
 También podemos poner estos valores en nuestro Wordpress o en nuestro Moodle, para que envíen todos los correos que necesiten.
