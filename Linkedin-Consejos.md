@@ -11,9 +11,10 @@ Ej de perfil: https://www.linkedin.com/in/alonsosergio/
 <div align="center">
 <img src="https://github.com/user-attachments/assets/a0f54f53-6bb1-4419-ac67-adbd7b91fe7b" width="70%">
 </div>
+
 - Publique cada tanto algún pequeño logro
 - Construya algún servicio (ej: no hay SaaS para abogados!). Pida un container en este grupo Perfeccion.ar / Fundación Islas Malvinas y deployelo. Luego linkeelo en su Linkedin.
-- Si ese proyecto ademas tiene código fuente en Github/Gitlab, también linkeelo en Linkedin. De hecho su perfil en esos sitios debería estar siempre actualizado, y en sus proyectos deberían haber commits recientes. Si puede además forkear otros proyectos y hacer pull request al proyecto original con mejoras y traducciones a español, puede lograr de captar el interés de muchos lideres técnicos.
+- Si ese proyecto además tiene código fuente en Github/Gitlab, también linkeelo en Linkedin. De hecho, su perfil en esos sitios debería estar siempre actualizado, y en sus proyectos deberían haber commits recientes. Si puede además forkear otros proyectos y hacer pull request al proyecto original con mejoras y traducciones a español, puede lograr de captar el interés de muchos líderes técnicos.
 - Ponga en Conocimientos y Aptitudes toda tecnología que haya manejado (PHP, Linux, Python, etc) - si no tiene conocimientos sobre ello, hágase un curso en Coursera o en Udemy, o baje uno gratis de aquí: https://docs.google.com/spreadsheets/d/1un-Jo4EVRuHfT5yEM3H2yHTCgZjVh2IR3s9C1E5iDT8/edit#gid=0
 - En Destacado, o en Proyecto, ponga todo enlace hacia proyecto Github/Gitlab donde esté colaborando. Lo mismo notas en blogs, vídeos o galerías de vídeos que haya subido a Youtube. Aproveche para capitalizar allí toda documentación técnica en la que se haya esmerado en escribir.
 - Los exámenes de certificación son caros (ej: Linux, Gcloud, Azure, AWS, etc), pero son un pasaporte seguro a un buen empleo.
