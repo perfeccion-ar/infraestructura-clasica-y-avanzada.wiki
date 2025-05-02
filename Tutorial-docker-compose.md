@@ -363,4 +363,4 @@ Y es que, siguiendo el ejemplo del proyecto con front, base de datos y API, en v
 
 Personalmente esto me parece muy interesante, puesto que evita uno de los grandes problemas que pueden llegar a darse cuando pones cosas en producción: incompatibilidades por problemas de versiones, Sistemas Operativos, etc. Usar Docker Compose para desarrollo es una buena forma de evitar todos esos quebraderos de cabeza.
 
-CATOTO & AI.
+Cristian Chiera
