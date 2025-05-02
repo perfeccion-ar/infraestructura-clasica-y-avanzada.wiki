@@ -12,4 +12,4 @@ LXD, DNS, Cloudflare, diferencia entre
 <img src="https://github.com/user-attachments/assets/ce22bd84-76d5-4eb4-a3da-55fb6f0cd49f" width="100%">
 </div>
 
-Gráfico creado con app.excalidraw.com - Para editarlo, importar [este archivo](https://gitlab.com/bunker4/infraestructura-clasica/-/blob/main/VPS-OSCAR-2024.excalidraw?ref_type=heads).
+Gráfico creado con app.excalidraw.com - Para editarlo, importar [este archivo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/VPS-OSCAR-2024.excalidraw).

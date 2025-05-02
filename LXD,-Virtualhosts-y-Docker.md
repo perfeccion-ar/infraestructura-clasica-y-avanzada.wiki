@@ -20,9 +20,9 @@ Este Apache conviene que esté **también en un container LXD**. Podría estar a
 
 Puesto que uno de los propósitos del taller es estimular en los alumnos la creación de sus propios servidores y VPS, y que ellos mismos algún día puedan hacer auto hosting o "MaaS" (metal-as-a-service), es que ofrezco estos apuntes de mano sobre cómo fue configurado.
 
-Durante el desarrollo de las siguientes líneas, se crearán dos containers: 
+Durante el desarrollo de las siguientes líneas, se crearán dos containers:
 
-El primero es un "balancer" simple con **Apache**. Tiene configurado cada dominio de cada alumno en un achivo separado .conf, y adentro definido cada dominio que traiga el alumno en un VirtualHost aparte. Cada Virtualhost apunta mediante Proxy Reverse al container LXD del alumno. 
+El primero es un "balancer" simple con **Apache**. Tiene configurado cada dominio de cada alumno en un achivo separado .conf, y adentro definido cada dominio que traiga el alumno en un VirtualHost aparte. Cada Virtualhost apunta mediante Proxy Reverse al container LXD del alumno.
 
 El segundo es un container de ejemplo, que tendrá **Django**. Este container estará "escondido" en su propia red, y solo recibirá tráfico del "Balancer". Finalmente, el container con Django tiene un dominio registrado en nic.ar, llamado ecoplatonica.com.ar, con DNS gratuitos proporcionados por Cloudflare. Si no tiene un dominio, obtenga un subdominio gratuito en duckdns.org (ejemplo, catoto.duckdns.org) y apuntelo a este server, 37.27.49.225
 
@@ -174,7 +174,7 @@ Editamos `myproject/settings.py` y dejamos esta línea así
 ALLOWED_HOSTS = ["*"]
 ```
 
-Ahora arrancamos Django. Pero si no queremos que se cierre al cerrar la terminal, conviene dejarlo corriendo bajo algún multiplexador de terminal, como byobu
+Ahora arrancamos Django. Pero si no queremos que se cierre al cerrar la terminal, conviene dejarlo corriendo bajo algún multiplexador de terminal, como [Byobu](https://github.com/pancutan/byobu-cheatsheet)
 
 ```shell
 python manage.py runserver 0.0.0.0:8000

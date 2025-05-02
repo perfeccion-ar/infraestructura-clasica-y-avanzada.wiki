@@ -48,9 +48,9 @@ El objeto, como siempre, es que el alumno pueda llegar independientemente a su c
 
 Mantenerlo fresco.
 
-- Abrir https://draw.io, enlazarlo al usuario de Gitlab.com
-- Pedir permiso, si no lo tiene, para este repo: https://gitlab.com/bunker4/infraestructura-clasica
-- Que draw.io abra este documento, https://gitlab.com/bunker4/infraestructura-clasica/-/blob/main/red%20proxmox.drawio?ref_type=heads
+- Abrir https://draw.io, enlazarlo al usuario de Github.com
+- Pedir permiso, si no lo tiene, para este repo: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada
+- Que draw.io abra este documento, https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/red%20proxmox.drawio
 - Para modificarlo, es posible que necesite más permisos, otorgados por Sergio.
 
 ## Imágenes cloud para VM
@@ -58,7 +58,7 @@ Mantenerlo fresco.
 Otro gran aporte de Lautaro Celedon, para las VMs, fue enseñarnos a que en lugar de instalar las pesadas iso de Linux, podemos emplear imágenes "cloud", mas livianas, mejores para crear templates, clonarlas, etc, sin kernels pesados, pensados para operar sobre hardware real que en realidad no van a tener (porque son VMs)
 
 - [Proxmox VE - How to build an Ubuntu 22.04 Template (Updated Method)](https://www.youtube.com/watch?v=MJgIm03Jxdo)
-- [Como hacerlo para Ubuntu 20](https://codingpackets.com/blog/proxmox-import-and-use-cloud-images/) 
+- [Como hacerlo para Ubuntu 20](https://codingpackets.com/blog/proxmox-import-and-use-cloud-images/)
 
 Las imágenes VM son muy útiles cuando necesitamos mucha contención, un escritorio, o un Windows remoto. El mejor ejemplo puede ser el cliente Winbox: necesita Windows, o un Linux con al menos Xorg para levantar. Lo mismo para tener un navegador completo, para configurar por ejemplo, ciertos dashboards como el ngnix-proxy-manager, que no está abierto afuera.
 
@@ -118,7 +118,7 @@ El truco consiste esencialmente, en llegar a un puerto ssh compartido por todos,
 
 Ejemplo de tunel que debería el alumno adaptar a sus necesidades:
 
-https://gitlab.com/bunker4/infraestructura-clasica/-/blob/main/scripts/tunel.sh?ref_type=heads
+https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
 
 ## Hardening del Bastión
 
@@ -152,13 +152,13 @@ then
    echo "EL FIREWALL ESTA ACTUALIZADO Y TIENE NUESTRA ACTUAL IP REAL"
 else
    echo "SE ACTUALIZA IP DE EQUIPO EN FIREWALL DE PROYECTO"
-      gcloud compute firewall-rules update mi_regla_en_el_firewall --source-ranges=$PUBLIC/32
+   gcloud compute firewall-rules update mi_regla_en_el_firewall --source-ranges=$PUBLIC/32
 fi
 ```
 
-Ahora sí, podemos usar un túnel como el ejemplificado recién, para llegar directamente a los servicios internos: https://gitlab.com/bunker4/infraestructura-clasica/-/blob/main/scripts/tunel.sh?ref_type=heads
+Ahora sí, podemos usar un túnel como el ejemplificado recién, para llegar directamente a los servicios internos: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
 
-Como sea, en nuestro ambiente, debemos (TODO)
+Como sea, en nuestro ambiente, debemos (TODO):
 
 - Establecer algún mecanismo de Portknocking, o
 - Validación mediante algún formulario, un curl, etc, para que el mkt (o el Bastión) deje pasar solo ips dinámicas autenticadas.

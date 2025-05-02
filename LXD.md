@@ -92,7 +92,7 @@ A menos que usemos root todo el tiempo, lo cual no es aconsejable, debemos agreg
 
 Deberíamos *volver a loguearnos*, para disponer de los permisos de ese grupo.
 
-Los containers LXD necesitarán un storage pool donde "vivir". Pero si hacemos `lxc storage list` no veremos ninguno creado. 
+Los containers LXD necesitarán un storage pool donde "vivir". Pero si hacemos `lxc storage list` no veremos ninguno creado.
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/77cadd06-93dc-4b2f-812f-7e48e7bd7147" width="50%">
@@ -114,7 +114,7 @@ Trate de no usar "default" para el nombre del pool, porque es demasiado genéric
 $ lxd init
 Would you like to use LXD clustering? (yes/no) [default=no]: no
 
-Do you want to configure a new storage pool? (yes/no) [default=yes]: 
+Do you want to configure a new storage pool? (yes/no) [default=yes]:
 
 Name of the new storage pool [default=default]: zfspool
                                                 ↑↑↑↑↑↑↑ (lea abajo)
@@ -135,9 +135,9 @@ Size in GiB of the new loop device (1GiB minimum) [default=30GiB]: 100
 
 Would you like to connect to a MAAS server? (yes/no) [default=no]: no
 
-Would you like to create a new local network bridge? (yes/no) [default=yes]: yes 
+Would you like to create a new local network bridge? (yes/no) [default=yes]: yes
 
-What should the new bridge be called? [default=lxdbr0]: lxdbr0 
+What should the new bridge be called? [default=lxdbr0]: lxdbr0
 
 What IPv4 address should be used? (CIDR subnet notation, “auto” or “none”) [default=auto]: auto
 
@@ -153,7 +153,7 @@ Address to bind LXD to (not including port) [default=all]: all
 
 Port to bind LXD to [default=8443]: 8443
 
-Would you like stale cached images to be updated automatically? (yes/no) [default=yes]: 
+Would you like stale cached images to be updated automatically? (yes/no) [default=yes]:
 
 Would you like a YAML "lxd init" preseed to be printed? (yes/no) [default=no]: no
 ```
@@ -161,7 +161,7 @@ Would you like a YAML "lxd init" preseed to be printed? (yes/no) [default=no]: n
 Si ahora listamos los pools veremos
 
 ```shell
-$ lxc storage list                      
+$ lxc storage list
 +---------+--------+--------------------------------------------+-------------+---------+---------+
 |  NAME   | DRIVER |                   SOURCE                   | DESCRIPTION | USED BY |  STATE  |
 +---------+--------+--------------------------------------------+-------------+---------+---------+
@@ -326,9 +326,9 @@ $ lxc launch ubuntu:22.04 adrian01
 
 $ lxc list
 
-+-------------------------------------+---------+-----------------------+------+-----------------+-----------+                                                                                 
-|                NAME                 |  STATE  |         IPV4          | IPV6 |      TYPE       | SNAPSHOTS |                                                                                 
-+-------------------------------------+---------+-----------------------+------+-----------------+-----------+                                                                                 
++-------------------------------------+---------+-----------------------+------+-----------------+-----------+
+|                NAME                 |  STATE  |         IPV4          | IPV6 |      TYPE       | SNAPSHOTS |
++-------------------------------------+---------+-----------------------+------+-----------------+-----------+
 | adrian01                            | RUNNING | 10.19.29.234 (eth0)   |      | CONTAINER       | 0         |
 +-------------------------------------+---------+-----------------------+------+-----------------+-----------+
 ```
@@ -349,9 +349,9 @@ Ahora la ip deberia haber cambiado:
 ```shell
 $ lxc list
 
-+-------------------------------------+---------+-----------------------+------+-----------------+-----------+                                                                                 
-|                NAME                 |  STATE  |         IPV4          | IPV6 |      TYPE       | SNAPSHOTS |                                                                                 
-+-------------------------------------+---------+-----------------------+------+-----------------+-----------+                                                                                 
++-------------------------------------+---------+-----------------------+------+-----------------+-----------+
+|                NAME                 |  STATE  |         IPV4          | IPV6 |      TYPE       | SNAPSHOTS |
++-------------------------------------+---------+-----------------------+------+-----------------+-----------+
 | adrian01                            | RUNNING | 10.19.29.100 (eth0)   |      | CONTAINER       | 0         |
 +-------------------------------------+---------+-----------------------+------+-----------------+-----------+
 ```
@@ -447,7 +447,7 @@ También podríamos entrar con `lxc exec`
     root@hetzner01 ~ # lxc exec adrian01 bash
     root@adrian01:~#
 
-Dónde estamos parados? 
+Dónde estamos parados?
 
     root@adrian01:~# pwd
     /root
@@ -473,8 +473,8 @@ Truco, ejecutar algo en un container sin necesidad de entrar, ejemplo, `top`. En
 ```
 Tasks:  34 total,   1 running,  33 sleeping,   0 stopped,   0 zombie
 
-    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                                                                                                                                                                
-    271 mysql     20   0 2640920 404616  17216 S   1.0   0.6  80:44.14 mysqld                                                                                                                                                                 
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    271 mysql     20   0 2640920 404616  17216 S   1.0   0.6  80:44.14 mysqld
       1 root      20   0  166108   8468   5276 S   0.0   0.0   0:07.49 systemd
 ```
 
@@ -484,7 +484,7 @@ Necesitamos que el alumno desde su casa pueda entrar a su container, por su prop
 
 Usaremos por lo tanto llaves públicas:
 
-Valga el siguiente ejemplo: para entrar, Adrian, como alumno, en la compu de su casa, genera llaves con `ssh-keygen -t rsa -b 4096`. 
+Valga el siguiente ejemplo: para entrar, Adrian, como alumno, en la compu de su casa, genera llaves con `ssh-keygen -t rsa -b 4096`.
 
 Atención: si Adrian tiene
 
@@ -523,7 +523,7 @@ lxc config device add adrian01 port-adrian01-ssh2225 proxy listen=tcp:0.0.0.0:22
 
 ```shell
 lxc config device add adrian01-vm ssh_proxy_for_adrian01-vm proxy listen=tcp:37.27.49.225:2233 connect=tcp:0.0.0.0:22 nat=true
-``` 
+```
 
 > Nuevamente, puede ver más métodos para acceder a los containers y a las instancias (VM) LXD, accediendo al excelente video de Stéphane Graber, presente en https://youtu.be/TmGvbXfwJEA?t=798 - "Accessing services running in LXD instances"
 
@@ -539,7 +539,7 @@ root@adrian01: ~ #
 
 ## Brindar servicios simples afuera del servidor
 
-Supongamos que desea arrancar una aplicación simple y mostrarla hacia afuera, a compañeros de trabajo o posibles clientes. Pero no tiene ni siquiera dominio comprado, y no quiere todavía configurar el virtualhosts en el container, ni andar pidiendo al administrador de este grupo que le rutee tráfico desde el puerto 80 del [balanceador - proxy reverso], como hacemos en el ejemplo de [Wordpress.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)#virtualhost) 
+Supongamos que desea arrancar una aplicación simple y mostrarla hacia afuera, a compañeros de trabajo o posibles clientes. Pero no tiene ni siquiera dominio comprado, y no quiere todavía configurar el virtualhosts en el container, ni andar pidiendo al administrador de este grupo que le rutee tráfico desde el puerto 80 del [balanceador - proxy reverso], como hacemos en el ejemplo de [Wordpress.](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)#virtualhost)
 
 Es decir, desea iniciar un Ruby on Rails rápido, Sinatra, Django, Flask, Express.js, etc y que se vea desde afuera. Bien: los ejemplos anteriores de ruteo son perfecto para ello.
 
@@ -582,7 +582,7 @@ scp -P 2225 root@37.27.49.225:/root/backup.tar.gz .
 ```
 
 4. Inversamente, quiero subir algo, ejemplo, al /root/.
- 
+
 > Una mejor practica es subir al /tmp del servidor, para allí descomprimir y escoger tranquilo lo que voy a restaurar. El /tmp/ por cierto, se borra en cada reinicio.
 
 ```shell
@@ -714,7 +714,7 @@ Podemos volver atrás en cualquier momento, a la última snapshot
 
 Si en cambio hubiéramos querido hacer
 
-   lxc restore pancutan-tests antes-de-instalar-phpmyadmin                          
+   lxc restore pancutan-tests antes-de-instalar-phpmyadmin
 
 > *Error: Snapshot "antes-de-instalar-phpmyadmin" cannot be restored due to subsequent snapshot(s). Set zfs.remove_snapshots to override*
 
@@ -738,7 +738,7 @@ Fuentes:
 Las instancias de máquinas virtuales LXD, los contenedores LXD y los contenedores Docker tienen diferentes propósitos.
 
 - En tanto que las instancias y los contenedores son Linux completos, capaces de correr varios servicios (ej: Apache y MySQL a la vez), Docker sirve para contener mejor aplicaciones pequeñas y atómicas (ej: solo Flask).
-- Además, si ese Flask se vé muy exigido, y se muere por falta de memoria, se muere el container Docker también. Está bien, es el comportamiento esperado, sobre todo si están orquestados bajo Swarm o bajo Kubernetes. 
+- Además, si ese Flask se vé muy exigido, y se muere por falta de memoria, se muere el container Docker también. Está bien, es el comportamiento esperado, sobre todo si están orquestados bajo Swarm o bajo Kubernetes.
 - No obstante, ese comportamiento puede ser confuso para principiantes. Los containers LXD en cambio seguirán operando incluso si un Apache, un Flask, MySQL, etc, no arrancan o se caen.
 
 ### Opción 1
@@ -784,14 +784,14 @@ lxc storage list
 +---------+--------+--------------------------------------------+-------------+---------+---------+
 ```
 
-Creamos entonces un pool formateado con BTRFS, con algún tamaño. 
+Creamos entonces un pool formateado con BTRFS, con algún tamaño.
 
 ```shell
 lxc storage create btrfspool btrfs size=100GB
 
 Storage pool btrfspool created
 
-lxc storage list                  
+lxc storage list
 +-----------+--------+----------------------------------------------+-------------+---------+---------+
 |   NAME    | DRIVER |                    SOURCE                    | DESCRIPTION | USED BY |  STATE  |
 +-----------+--------+----------------------------------------------+-------------+---------+---------+
@@ -895,11 +895,11 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 sudo systemctl restart docker
 ```
 
-Ya puede usar Docker! - ejemplo de uso. Adentro del container instalamos este pequeño servicio en Flask procedente de [nuestro tutorial de Docker](https://gitlab.com/pancutan/capacitacion-para-supercanal-en-docker)
+Ya puede usar Docker! - ejemplo de uso. Adentro del container instalamos este pequeño servicio en Flask procedente de [nuestro tutorial de Docker](https://github.com/pancutan/capacitacion-para-supercanal-en-docker)
 
     docker run --rm --name contenedor-michos -p 8888:5000 pancutan/mi-imagen-catnip:3
 
-El servicio se encuentra sirviendo en el puerto 8888. Pero el host real, que nos hace en cierta forma de firewall, no lo dejará pasar. 
+El servicio se encuentra sirviendo en el puerto 8888. Pero el host real, que nos hace en cierta forma de firewall, no lo dejará pasar.
 
 ## Mi servicio no se "ve" hacia afuera del servidor!
 

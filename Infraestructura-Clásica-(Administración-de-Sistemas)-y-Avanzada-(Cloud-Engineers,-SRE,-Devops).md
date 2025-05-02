@@ -21,22 +21,22 @@ Padawans :baby: corrijan, agreguen ↓↓↓↓↓ todo lo que quieran ↓↓↓
     - [Docker en Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
   - En el caso que su hardware sea incompatible con Linux: \*\*Compu con Windows 10/11\*\* - debe instalar
     - **Visual Code Editor** y **Windows Terminal** instalado desde Microsoft Store
-    - Preferentemente, con Docker y Ubuntu bajo WSL (hay varios tutoriales en Internet sobre eso, o puede usar [el mío, pag 19 a la 26](https://gitlab.com/bunker4/infraestructura-clasica/-/blob/main/Capacitaci%C3%B3n-Supercanal-Docker.pdf?ref_type=heads))
+    - Preferentemente, con Docker y Ubuntu bajo WSL (hay varios tutoriales en Internet sobre eso, o puede usar [el mío, pag 19 a la 26](https://github.com/pancutan/capacitacion-para-supercanal-en-docker))
     - Última opción: Powershell, que incluye un cliente SSH decente, con SCP, ssh-keygen, etc.
     - Y agregue GIT para Windows (instalado todo full!) y si tiene potencia, Docker Desktop.
 - El alumno **debe en sus ratos libres**
   * Mirar estos [conceptos básicos de Linux, WSL y de GIT: vídeos de Fernando Leiva](https://www.youtube.com/@fer_leiva/playlists).
-  * Tener a mano estos [conceptos básicos de Redes en Linux: libro en PDF](https://gitlab.com/pancutan/redes-libres)
+  * Tener a mano estos [conceptos básicos de Redes en Linux: libro en PDF](https://github.com/pancutan/redes-libres)
   * Mantener al día su CV. Siga estos consejos sobre [conseguir buenos empleos en Linkedin](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Linkedin-Consejos)
 
 ### Profes:
 
 Los profes mantienen los siguientes elementos para dar las clases
 
-- [Repositorio con código, ejemplos y documentación extra en pdf](https://gitlab.com/bunker4/infraestructura-clasica)
-- **Server físico ubicado en Hetzner, Helsinki (37.27.49.225)**. Contiene [LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD). Lo usaremos en modalidad self-hosting para desplegar infra clásica, sin recurrir a Cpanel ni a Plesk.
+- [Repositorio con código, scripts y diagramas](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada)
+- **Server físico ubicado en Hetzner, Helsinki (37.27.49.225)**. Contiene [LXD](hhttps://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD). Lo usaremos en modalidad self-hosting para desplegar infra clásica, sin recurrir a Cpanel ni a Plesk.
 - Server físico ubicado en Fundación Islas Malvinas, accesible vía https://bunker4.perfeccion.ar:10050 - es **un Proxmox instalado detrás de un Mikrotik, y de un modem Movistar**. Propósito:
-  - Sirve para aprender a desplegar manualmente Swarm, LXD, Kubernetes gratis, como Entorno de Pruebas o "Dev". También serán útiles los conceptos de Home Lab y ruteo desde el modem casero de Movistar: reenvío de puertos, cuidados, diferencias entre Bridge y NAT. [Vea el video aquí](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Escenario-on-premise:-Modem-Movistar,-Proxmox,-Mikrotik,-).
+  - Sirve para aprender a desplegar manualmente Swarm, LXD, Kubernetes gratis, como Entorno de Pruebas o "Dev". También serán útiles los conceptos de Home Lab y ruteo desde el modem casero de Movistar: reenvío de puertos, cuidados, diferencias entre Bridge y NAT. [Vea el video aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik).
 - Google Cloud, gratis por tres meses, luego Sergio lo banca - https://console.cloud.google.com - este entorno será para
   - Mostrar despliegue de VMs en Cloud
   - Crear Kubernetes otra vez, pero _Productivo_
@@ -45,7 +45,7 @@ Los profes mantienen los siguientes elementos para dar las clases
 
 ## Herramientas básicas que veremos todo el tiempo
 
-- Un multiplexador de Terminal: (Screen, Tmux) pero se prefiere [Byobu](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Byobu-Shell) que es el más fácil.
+- Un multiplexador de Terminal: (Screen, Tmux) pero se prefiere [Byobu](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Byobu-Shell) que es el más fácil de usar.
 - SSH y sus GUI: Filezilla, winscp, mc (Midnight Commander)
 - Pastebin, snippets
 - El comando Git!
@@ -65,7 +65,7 @@ Imagen: Tux y Savannah
 En cada VPS del servidor, los alumnos deben
 
 - Configurar Apache (o un Nginx), un stack LAMP (Linux, Apache, PHP, MySQL)
-- Instalar un CMS (ej: [Wordpress](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/Instalaci%C3%B3n-de-Wordpress-en-una-VPS/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)), Joomla, etc).
+- Instalar un CMS (ej: [Wordpress](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)), Joomla, etc).
 - Crear usuarios (adduser), establecer permisos
   * Para los usuarios (chown),
   * Para Apache (usuario www-data)
@@ -119,7 +119,7 @@ En cada VPS del servidor, los alumnos deben
   - Ejecutarla ajustando la memoria (ej: Xmx)
   - Instalar un web server de Java, como Tomcat
   - Desplegar adentro
-    -  Algún war, ej: Jenkins 
+    -  Algún war, ej: Jenkins
     - Algún framework, ej: Spring
 
 ### Infraestructura clásica, pero mas avanzada
@@ -161,7 +161,7 @@ Además del server en Hetzner, se propone como actividad:
 - Configurar el modem router de Movistar para tener nuestro propio server casero
 - Reenviar puertos: 80 (HTTP), 443 (HTTPS), SSH (22), e Hypervisor Proxmox (8006)
 - Si no tenemos ip fija ni dominio, jugar con DDNS, de la mano de duckdns.org
-- El mini server puede tener solo Linux, o algo mas completo, como [LXD](https://gitlab.com/bunker4/infraestructura-clasica/-/wikis/LXD), o Proxmox, que es un especie de VMWare vSphere gratis
+- El mini server puede tener solo Linux, o algo mas completo, como [LXD](hhttps://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD), o Proxmox, que es un especie de VMWare vSphere gratis
 
 ### Infraestructura híbrida
 
@@ -174,18 +174,19 @@ Otra habilidad que debemos saber desarrollar cuando manejamos infraestructura qu
 
 ## Infra con Docker, preparación para Clouds
 
+Aprenderemos a:
+
 - Generar imágenes, subirlas al Hub
-- docker-compose para pequeños proyectos
-- Casos en los cuales se despliega configuraciones sumamente complejas con unos simples comandos:
-  * Gitlab-CE propio (que de otra forma hubiera requerido de saber bastante de Ruby)
-  * Jenkins (que hubiera requerido de instalar montones de cosas como Java y Tomcat)
+- Usar docker-compose en pequeños proyectos
+- Desplegar configuraciones sumamente complejas, con apenasunos simples comandos. Ejemplo
+  * Gitlab-CE propio. Muy útil en las empresas.
+  * Jenkins
+  * etc
 
-Cada receta de cocina ("docker-compose.yml") irá a este repositorio. Lo mismo los manifiestos Kubernetes. La idea es que los alumnos puedan llevárselas donde quieran, y puedan desplegar rápidamente en cualquier empresa.
-
-> Para una empresa, no tener que salir a contratar Gitlab para grupos ni JenkinsX, supone una gran ventaja en términos de precios y privacidad de datos.
+Cada receta de cocina ("docker-compose.yml") irá a este repositorio. Lo mismo los manifiestos Kubernetes. La idea es que los alumnos puedan llevárselas donde quieran, y que puedan desplegar rápidamente en cualquier empresa.
 
 - Algunas guías propuestas
-  - [Curso de Docker para Supercanal](https://gitlab.com/pancutan/capacitacion-para-supercanal-en-docker) - incluye seteo de WSL y trabajar también en Windows
+  - [Curso de Docker para Supercanal](https://github.com/pancutan/capacitacion-para-supercanal-en-docker) - incluye seteo de WSL y trabajar también en Windows
   - [Tutorial aportado por Catoto](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Tutorial-docker-compose)
   - [Material de apoyo extra](https://onedrive.live.com/?id=A72E8B952EF4E78A%2125888&cid=A72E8B952EF4E78A) - by @j.tassi
   - Para docker-compose, SSL, y hosteo de servicios simples, un buen resúmen del Peladonerd: https://www.youtube.com/watch?v=FPzKyWNRWiU&t=425s

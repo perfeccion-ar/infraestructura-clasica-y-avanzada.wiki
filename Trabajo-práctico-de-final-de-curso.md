@@ -60,20 +60,20 @@ Algunos de estos stacks los hemos visto, y otros, para no sobrecargar, no. Pero 
   - Odoo
   - etc
 - Otros stacks fácilmente desplegables, que ya vienen con base de datos, y que son lindos para mostrar a los compañeros una vez desplegados:
-  - Gitlab
+  - Gitlab-CE
   - Bitbucket
   - Youtrack
   - Jenkins
 
 ## Presentación
 
-El alumno puede usar VPS propia, o un container LXD / Proxmox asignado por el profesor, en los tiempos libres que se asignan a tal fin. Se recomienda contratar una VPS barata, propia, si desea recibirse lo antes posible y no lidiar con [nuestras capas de seguridad](https://gitlab.com/bunker4/infraestructura-clasica/-/blob/main/scripts/tunel.sh?ref_type=heads).
+El alumno puede usar VPS propia, o un container LXD / Proxmox asignado por el profesor, en los tiempos libres que se asignan a tal fin. Se recomienda contratar una VPS barata, propia, si desea recibirse lo antes posible y no lidiar con [nuestras capas de seguridad](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh).
 
 El sistema tiene que estar desplegado públicamente, no solo "corriendo en la máquina personal".
 
 Para la entrega de este trabajo práctico debe cumplir con los siguientes requisitos:
 
-- Debe entregarse funcionando, es decir, que puedan verse ambos contenedores entre sí (ej: sistema Front y/o Backend, con la base de datos). 
+- Debe entregarse funcionando, es decir, que puedan verse ambos contenedores entre sí (ej: sistema Front y/o Backend, con la base de datos).
 - Se debe presentar subido a un repositorio en Github / Gitlab / Bitbucket, etc.
 - El profesor debe tener permiso Dev para subir parches a alguna rama, en forma asíncrónica. No hace falta nivel Owner (permisos máximos) - Permiso Maintainer puede ser también, si el alumno no tiene experiencia mergueando a Main y necesita ayuda.
 - Debe tener documentación en Markdown (README.md), con instrucciones de deploy.
