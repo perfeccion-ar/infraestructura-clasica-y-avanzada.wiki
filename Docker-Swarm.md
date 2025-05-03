@@ -5,3 +5,8 @@ TO-DO
 </div>
 
 Trabajando en server Dev en base a https://www.youtube.com/watch?v=bvUZuANQdhI
+
+Docker-compose para ejemplo con Wordpress no disponible. Posibles sustitutos:
+
+- https://github.com/sskender/wordpress-docker?utm_source=chatgpt.com
+- https://gitlab.com/pancutan/perfeccion.ar/-/blob/master/docker-compose.yml?ref_type=heads#L319-366 (cerrado, de sergio)
