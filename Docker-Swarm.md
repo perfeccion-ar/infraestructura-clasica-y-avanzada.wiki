@@ -7,5 +7,5 @@ Pasos:
 1. Teoría: https://www.youtube.com/watch?v=bvUZuANQdhI
 2. Práctica: docker-compose para ejemplo con Wordpress no disponible. Posibles sustitutos:
 
-  - https://github.com/sskender/wordpress-docker?utm_source=chatgpt.com
-  - https://gitlab.com/pancutan/perfeccion.ar/-/blob/master/docker-compose.yml?ref_type=heads#L319-366 (cerrado, de sergio)
+  - https://github.com/sskender/wordpress-docker, con MySQL
+  - https://gitlab.com/pancutan/perfeccion.ar/-/blob/master/docker-compose.yml?ref_type=heads#L319-366, con MariaDB (cerrado, de sergio)
