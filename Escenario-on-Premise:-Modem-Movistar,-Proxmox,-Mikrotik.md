@@ -162,6 +162,7 @@ Como sea, en nuestro ambiente, debemos (TODO):
 
 - Establecer algún mecanismo de Portknocking, o
 - Validación mediante algún formulario, un curl, etc, para que el mkt (o el Bastión) deje pasar solo ips dinámicas autenticadas.
+Idea: https://www.keycloak.org
 
 Además, nos queda:
 
