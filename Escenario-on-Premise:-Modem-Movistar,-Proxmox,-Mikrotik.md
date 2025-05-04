@@ -62,6 +62,23 @@ Otro gran aporte de Lautaro Celedon, para las VMs, fue enseñarnos a que en luga
 
 Las imágenes VM son muy útiles cuando necesitamos mucha contención, un escritorio, o un Windows remoto. El mejor ejemplo puede ser el cliente Winbox: necesita Windows, o un Linux con al menos Xorg para levantar. Lo mismo para tener un navegador completo, para configurar por ejemplo, ciertos dashboards como el ngnix-proxy-manager, que no está abierto afuera.
 
+## Containers con Ubuntu 24
+
+Se deja una template con Ubuntu 24 actualizada
+
+Tras clonarla, ejecutar
+
+    dpkg-reconfigure locales
+
+Elegir en_EN o es_AR por defecto
+
+La hora por defecto está en UTC-0
+
+    date 
+    Sun May  4 22:17:46 UTC 2025
+
+Usar `dpkg-reconfigure tzdata` si desea otra hora.
+
 ## Containers con Archlinux
 
 Son muy útiles para tener containers de borde (Nginx, Bastión, etc), que tienen que estar lo más actualizados posible. Tras desplegarlos, correr
@@ -81,7 +98,7 @@ Para probar yay, instalar algo simple que esté en AUR:
 
 ## Containers LXC con Archlinux, con Docker adentro
 
-Para contener aún más, conviene que el Proxy Reverse, en este caso provisto por ngnix-proxy-manager, se encuentre también contenido. Lo pondremos bajo docker, pero entendiendo que esto agrega una capa de dificultad. Esencialmente, estamos poniendo un container (Docker) adentro de otro Container (Linux Containers, LXC)
+Para contener aún más, conviene que el Proxy Reverse, en este caso provisto por ngnix-proxy-manager, se encuentre también contenido. Lo pondremos bajo Docker, pero entendiendo que esto agrega una capa de dificultad. Esencialmente, estamos poniendo un container (Docker) adentro de otro Container (Linux Containers, LXC)
 
 Para lograrlo, nesting debe estar activado desde el host Proxmox. Luego, en el container con Archlinux:
 
