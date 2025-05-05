@@ -82,7 +82,7 @@ Si quiero borrarlo y hacerlo de nuevo, pero con un puerto 8080 como punto de ent
 
 ```shell
 docker service rm web
-docker service create --name web --replicas 5 --publish 8080:80 --replicas 5 ngnix
+docker service create --name web --replicas 5 --publish 8080:80 nginx
 ```
 
 root@Swarm-Master:~# docker service ls
