@@ -2,21 +2,13 @@
 <img src="https://github.com/user-attachments/assets/bb7f5660-1cfb-4d3f-8b4c-e8ac0aa63b42" width="70%">
 </div>
 
-Pasos:
+Experiencia 2025.05.04
 
-1. Teoría: https://www.youtube.com/watch?v=bvUZuANQdhI
-2. Práctica: docker-compose para ejemplo con Wordpress no disponible. Posibles sustitutos:
-
-  - https://github.com/sskender/wordpress-docker, con MySQL
-  - https://gitlab.com/pancutan/perfeccion.ar/-/blob/master/docker-compose.yml?ref_type=heads#L319-366, con MariaDB (cerrado, de sergio)
-
-## Experiencia 2025.05.04
-
-- Creados 3 CT: 1 Master y dos worker swarm
+- Creados 3 CT: 1 Master y dos worker Swarm
 
 ## Problema encontrado
 
-Si bien con el nesting es suficiente para tener docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red. Especialmente con Ubuntu.
+Si bien con el nesting es suficiente para tener Docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red. Especialmente con Ubuntu.
 
 De modo que se sigue un camino parecido al planteado aquí, con un Debian - https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9
 
@@ -135,5 +127,25 @@ pvro1w4rpzjzcvaw6g38m5csd     SwarmNode02    Ready     Active                   
 
 Conceptos clave:
 
-- Los stacks agrupan servicios.
-- Los servicios agrupan containers.
+- Los stacks agrupan servicios. Ejemplos
+  - Departamento de Finanzas
+  - Procesamientos OLAP
+  - Stack de infraestructura
+
+- Los servicios agrupan containers. Ejemplos
+  - Servicio Front
+  - Servicio Back
+  - Servicios del stack de infraestructura: Jenkins, Gitlab-ce, Youtrack, etc.
+
+
+Pasos:
+
+1. Teoría: https://www.youtube.com/watch?v=bvUZuANQdhI
+2. Práctica
+
+Tras haber conseguido andar los nginx de prueba, trabajaremos con docker-compose y Wordpress
+
+El ejemplo del video no está disponible. Posibles sustitutos:
+
+  - https://github.com/sskender/wordpress-docker, con MySQL
+  - https://gitlab.com/pancutan/perfeccion.ar/-/blob/master/docker-compose.yml?ref_type=heads#L319-366, con MariaDB (cerrado, de sergio)
