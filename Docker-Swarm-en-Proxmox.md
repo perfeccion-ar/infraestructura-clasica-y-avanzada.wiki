@@ -30,7 +30,7 @@ Swarm Master:
 root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/docker.sh)"
 ```
 
-En el asistente se escoge 
+2. En el asistente se escoge 
 
 - Avanzado
 - Se pone un nombre
@@ -41,9 +41,9 @@ Las opciones de red parecen confundirlo, dejarlas para cuando termine.
 
 Arrancará encendida: se apaga
 
-Se ajusta la red: DNS Servers 8.8.8.8, y VLAN.
+3. Se ajusta la red: DNS Servers 8.8.8.8, y VLAN.
 
-Se toma nota del ID y se edita `/etc/pve/lxc/110.conf` - que estas líneas estén así:
+4. Se toma nota del ID y se edita `/etc/pve/lxc/110.conf` - que estas líneas estén así:
 
 ```shell
 features: keyctl=1,nesting=1
@@ -52,7 +52,7 @@ unprivileged: 0
 
 > Ideas para hardenear no el LXC Container, sino el Docker, aquí: https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9#set-userns-remap
 
-4. Se enciende el container, se entra a él
+5. Se enciende el container, se entra a él
 
     pct start 110
     pct enter 110
@@ -61,8 +61,7 @@ Tiramos un `ping google.com` - si no anda, puede ser porque ha ignorado 8.8.8.8 
 
 Si tras reiniciar, esa configuración no queda persistirla, utilizar resolvconf como se detalla en https://serverfault.com/a/1162618
 
-
-6. Iniciamos Swarm. Importante porque hasta entonces no estará disponible ingress_sbox
+6. Iniciamos un Swarm. Importante porque hasta entonces no estará disponible ingress_sbox
 
 ```shell
 root@Swarm-Master:~# docker swarm init
@@ -87,7 +86,7 @@ overall progress: 3 out of 3 tasks
 verify: Service msd81cq3zsqn4o30twneepkll converged
 ```
 
-Controlar (debe aparecer el log!)
+9. Controlar (debe aparecer el log!)
 
 ```shell
 root@docker:~# docker service logs web
@@ -102,23 +101,23 @@ root@docker:~# curl localhost:8080 | grep Welcome
 <h1>Welcome to nginx!</h1>
 ```
 
-El ip_forward no sobrevivirá a un reinicio, de modo que conviene convertirlo en servicio. [Seguir estas instrucciones para dejarlo fijo](https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9#make-it-permanent).
+10. El ip_forward no sobrevivirá a un reinicio, de modo que conviene convertirlo en servicio. [Siga estas instrucciones para dejarlo fijo](https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9#make-it-permanent).
+
+Además, [esta versión del script de arranque parece más sólida](https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9?permalink_comment_id=4853698#gistcomment-4853698).
 
 ## Workers 
 
-To add a worker to this swarm, run the following command:
-
-    docker swarm join --token SWMTKN-1-3q5******************************************************** 192.168.89.194:2377
-
-To add a manager to this swarm, run 'docker swarm join-token manager' and follow the instructions.
-```
-
-Swarm Nodos
+Sí se perdieron los tokens para los workers ( o más Managers), hacer
 
 ```shell
-root@SwarmNode01:~# docker swarm join --token SWMTKN-1-3q5cn363j9wgbah9vujo85e5q2u909bsyluhxrzgps6pht09si-73dcqcvk5ajdkq0zfezlnjvx5 192.168.89.194:2377
-This node joined a swarm as a worker.
+docker swarm join-token worker
+docker swarm join-token manager
 ```
+
+Agregue más workers mediante `docker swarm join` - ajuste la ip al final del comando
+
+    docker swarm join --token ******************************************* 192.168.89.194:2377
+
 
 ¿Nodos operando?
 
@@ -130,42 +129,10 @@ d6q4xv333a6bwiam6uidyr3th     SwarmNode01    Ready     Active                   
 pvro1w4rpzjzcvaw6g38m5csd     SwarmNode02    Ready     Active                          26.1.3
 ```
 
+<hr>
+# Aprendizaje de Docker Swarm
+
 Conceptos clave:
 
 - Los stacks agrupan servicios.
 - Los servicios agrupan containers.
-
-## Servicios
-
-Si queremos usar servicios sin pasar por el stack, en forma rápida, imperativa, se puede por ejemplo haciendo:
-
-```shell
-root@Swarm-Master:~# docker service create --name web --replicas 5 nginx
-slavkiox7bkgska9p2ism19hr
-overall progress: 0 out of 5 tasks 
-overall progress: 1 out of 5 tasks 
-overall progress: 5 out of 5 tasks 
-1/5: running   [==================================================>] 
-2/5: running   [==================================================>] 
-3/5: running   [==================================================>] 
-4/5: running   [==================================================>] 
-5/5: running   [==================================================>] 
-verify: Service slavkiox7bkgska9p2ism19hr converged
-
-root@Swarm-Master:~# docker service logs web                                                                                                                          
-web.2.x6fvph1bsysy@Swarm-Master    | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration                                 
-web.2.x6fvph1bsysy@Swarm-Master    | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
-
-[etc]
-```
-
-Si quiero borrarlo y hacerlo de nuevo, pero con un puerto 8080 como punto de entrada:
-
-```shell
-docker service rm web
-docker service create --name web --replicas 5 --publish 8080:80 nginx
-```
-
-root@Swarm-Master:~# docker service ls
-ID             NAME      MODE         REPLICAS   IMAGE          PORTS
-9r5y4xogs10t   web       replicated   1/1        nginx:latest   *:8080->80/tcp
