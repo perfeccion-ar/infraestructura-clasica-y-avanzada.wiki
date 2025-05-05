@@ -12,12 +12,11 @@ Pasos:
 
 ## Experiencia 2025.05.04
 
-- Creada una template con Ubuntu 24.04 en server Proxmox Bunker4.perfeccion.ar
 - Creados 3 CT: 1 Master y dos worker swarm
 
 ## Problema encontrado
 
-Si bien con el nesting es suficiente para tener docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red.
+Si bien con el nesting es suficiente para tener docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red. Especialmente con Ubuntu,
 
 De modo que se sigue un camino parecido al planteado aquí https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9
 
@@ -25,7 +24,15 @@ De modo que se sigue un camino parecido al planteado aquí https://gist.github.c
 
 Swarm Master:
 
-1. Se apaga, y se toma nota del ID
+1. Se baja una imagen especial de Debian, desde https://community-scripts.github.io/ProxmoxVE/scripts?id=docker mediante este comando en la terminal del proxmox
+
+```shell
+root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/docker.sh)"
+```
+
+En el asistente se escoge Container 0 (privilegiado), 2048 MB de RAM, 2 cores, 8.8.8.8 para DNS Server IP
+
+1. Arrancará encendida: se apaga, y se toma nota del ID
 
 ```shell
 root@bunker4:~# pct list
@@ -33,14 +40,18 @@ VMID       Status     Lock         Name
 110        running                 SwarmMaster
 ```
 
-2. Se activa en el Options → Features del container las opciones keyctl y nesting
+2. Se controla en el archivo .conf, ejemplo, `vim /etc/pve/lxc/110.conf` - que estas líneas estén así:
 
-![image](https://github.com/user-attachments/assets/272154de-577a-48b9-b156-d1ccec76b7ce)
-
-3. Se edita este archivo vim `/etc/pve/lxc/110.conf` - estas lineas deben quedar así
-
+```shell
     unprivileged: 0
     features: keyctl=1,nesting=1
+```
+
+Además, esta línea me gusta así, para entrar directamente al container desde la terminal del Proxmox, sin pasar por el login
+
+```shell
+cmode: shell
+```
 
 > Ideas para hardenear no el LXC Container, sino el Docker, aquí: https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9#set-userns-remap
 
@@ -48,14 +59,6 @@ VMID       Status     Lock         Name
 
     pct start 110
     pct enter 110
-
-5. Se instala Docker. Escogeremos Docker-ce por sobre el paquete "listo", docker.io
-
-```shell
-root@Swarm-Master:~# curl -fsSL https://get.docker.com -o get-docker.sh
-root@Swarm-Master:~# chmod +x get-docker.sh
-root@Swarm-Master:~# ./get-docker.sh
-```
 
 6. Iniciamos Swarm. Importante porque hasta entonces no estará disponible ingress_sbox
 
@@ -68,6 +71,8 @@ Swarm initialized: current node (kw4b9ichmb65x4ew8cix64uvl) is now a manager.
 
     nsenter --net=/run/docker/netns/ingress_sbox sysctl -w net.ipv4.ip_forward=1
 
+> Si se demora el swarm en arrancar, se espera unos segundos mas antes de lanzar ese comando
+
 8. Armamos un service de prueba
 
 ```shell
@@ -78,6 +83,21 @@ overall progress: 3 out of 3 tasks
 2/3: running   [==================================================>] 
 3/3: running   [==================================================>] 
 verify: Service msd81cq3zsqn4o30twneepkll converged
+```
+
+Controlar (debe aparecer el log!)
+
+```shell
+root@docker:~# docker service logs web
+```
+
+Además
+
+```shell
+root@docker:~# curl localhost:8080 | grep Welcome
+
+<title>Welcome to nginx!</title>
+<h1>Welcome to nginx!</h1>
 ```
 
 To add a worker to this swarm, run the following command:
