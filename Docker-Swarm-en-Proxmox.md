@@ -14,16 +14,71 @@ Pasos:
 
 - Creada una template con Ubuntu 24.04 en server Proxmox Bunker4.perfeccion.ar
 - Creados 3 CT: 1 Master y dos worker swarm
-- Se trabaja con docker.io - de acuerdo  alguna IA, presentaría más funcionalidades que el docker-ce bajado desde docker.com
 
-## Comandos empleados
+## Problema encontrado
+
+Si bien con el nesting es suficiente para tener docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red.
+
+De modo que se sigue un camino parecido al planteado aquí https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9
+
+## Comandos empleados: cuidar el orden
 
 Swarm Master:
 
+1. Se apaga, y se toma nota del ID
+
 ```shell
-root@Swarm-Master:~# apt install docker.io
+root@bunker4:~# pct list
+VMID       Status     Lock         Name                
+110        running                 SwarmMaster
+```
+
+2. Se activa en el Options → Features del container las opciones keyctl y nesting
+
+![image](https://github.com/user-attachments/assets/272154de-577a-48b9-b156-d1ccec76b7ce)
+
+3. Se edita este archivo vim `/etc/pve/lxc/110.conf` - estas lineas deben quedar así
+
+    unprivileged: 0
+    features: keyctl=1,nesting=1
+
+> Ideas para hardenear no el LXC Container, sino el Docker, aquí: https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9#set-userns-remap
+
+4. Se enciende el container, se entra a él
+
+    pct start 110
+    pct enter 110
+
+5. Se instala Docker. Escogeremos Docker-ce por sobre el paquete "listo", docker.io
+
+```shell
+root@Swarm-Master:~# curl -fsSL https://get.docker.com -o get-docker.sh
+root@Swarm-Master:~# chmod +x get-docker.sh
+root@Swarm-Master:~# ./get-docker.sh
+```
+
+6. Iniciamos Swarm. Importante porque hasta entonces no estará disponible ingress_sbox
+
+```shell
 root@Swarm-Master:~# docker swarm init
 Swarm initialized: current node (kw4b9ichmb65x4ew8cix64uvl) is now a manager.
+```
+
+7. Activamos el forward
+
+    nsenter --net=/run/docker/netns/ingress_sbox sysctl -w net.ipv4.ip_forward=1
+
+8. Armamos un service de prueba
+
+```shell
+root@SwarmMaster:~# docker service create --name web --replicas 3 --publish 8080:80 nginx
+msd81cq3zsqn4o30twneepkll
+overall progress: 3 out of 3 tasks 
+1/3: running   [==================================================>] 
+2/3: running   [==================================================>] 
+3/3: running   [==================================================>] 
+verify: Service msd81cq3zsqn4o30twneepkll converged
+```
 
 To add a worker to this swarm, run the following command:
 
