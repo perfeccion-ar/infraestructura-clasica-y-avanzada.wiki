@@ -25,7 +25,7 @@ root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/communit
 2. En el asistente se escoge 
 
 - Avanzado
-- Se pone un nombre
+- Se pone un nombre, ejemplo: MasterSwarm (sino queda "docker")
 - Se escoge Container 0 (privilegiado),
 - 2048 MB de RAM, 2 cores.
 
