@@ -16,37 +16,38 @@ Pasos:
 
 ## Problema encontrado
 
-Si bien con el nesting es suficiente para tener docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red. Especialmente con Ubuntu,
+Si bien con el nesting es suficiente para tener docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red. Especialmente con Ubuntu.
 
-De modo que se sigue un camino parecido al planteado aquí https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9
+De modo que se sigue un camino parecido al planteado aquí, con un Debian - https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9
 
 ## Comandos empleados: cuidar el orden
 
 Swarm Master:
 
-1. Se baja una imagen especial de Debian, desde https://community-scripts.github.io/ProxmoxVE/scripts?id=docker mediante este comando en la terminal del proxmox
+1. Se baja una imagen especial de Debian, desde https://community-scripts.github.io/ProxmoxVE/scripts?id=docker mediante este comando en la terminal del Proxmox
 
 ```shell
 root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/docker.sh)"
 ```
 
-En el asistente se escoge Container 0 (privilegiado), 2048 MB de RAM, 2 cores. LAs opciones de red parecen confundirlo, dejarlo para cuando termine.
+En el asistente se escoge 
+
+- Avanzado
+- Se pone un nombre
+- Se escoge Container 0 (privilegiado),
+- 2048 MB de RAM, 2 cores.
+
+Las opciones de red parecen confundirlo, dejarlas para cuando termine.
 
 Arrancará encendida: se apaga
 
-Se ajusta la red, DNS 8.8.8.8, y VLAN.
+Se ajusta la red: DNS Servers 8.8.8.8, y VLAN.
 
 Se toma nota del ID y se edita `/etc/pve/lxc/110.conf` - que estas líneas estén así:
 
 ```shell
-unprivileged: 0
 features: keyctl=1,nesting=1
-```
-
-Además, esta línea me gusta así, para entrar directamente al container desde la terminal del Proxmox, sin pasar por el login
-
-```shell
-cmode: shell
+unprivileged: 0
 ```
 
 > Ideas para hardenear no el LXC Container, sino el Docker, aquí: https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9#set-userns-remap
@@ -55,6 +56,11 @@ cmode: shell
 
     pct start 110
     pct enter 110
+
+Tiramos un `ping google.com` - si no anda, puede ser porque ha ignorado 8.8.8.8 en los DNS Servers, e insiste en tomar el DNS de la VLAN (TODO: arreglar eso). Corregir en /etc/resolv.conf
+
+Si tras reiniciar, esa configuración no queda persistirla, utilizar resolvconf como se detalla en https://serverfault.com/a/1162618
+
 
 6. Iniciamos Swarm. Importante porque hasta entonces no estará disponible ingress_sbox
 
@@ -95,6 +101,10 @@ root@docker:~# curl localhost:8080 | grep Welcome
 <title>Welcome to nginx!</title>
 <h1>Welcome to nginx!</h1>
 ```
+
+El ip_forward no sobrevivirá a un reinicio, de modo que conviene convertirlo en servicio. [Seguir estas instrucciones para dejarlo fijo](https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9#make-it-permanent).
+
+## Workers 
 
 To add a worker to this swarm, run the following command:
 
