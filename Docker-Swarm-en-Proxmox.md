@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/user-attachments/assets/bb7f5660-1cfb-4d3f-8b4c-e8ac0aa63b42" width="50%">
+<img src="https://github.com/user-attachments/assets/bb7f5660-1cfb-4d3f-8b4c-e8ac0aa63b42" width="70%">
 </div>
 
 Pasos:
@@ -30,21 +30,17 @@ Swarm Master:
 root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/docker.sh)"
 ```
 
-En el asistente se escoge Container 0 (privilegiado), 2048 MB de RAM, 2 cores, 8.8.8.8 para DNS Server IP
+En el asistente se escoge Container 0 (privilegiado), 2048 MB de RAM, 2 cores. LAs opciones de red parecen confundirlo, dejarlo para cuando termine.
 
-1. Arrancará encendida: se apaga, y se toma nota del ID
+Arrancará encendida: se apaga
 
-```shell
-root@bunker4:~# pct list
-VMID       Status     Lock         Name                
-110        running                 SwarmMaster
-```
+Se ajusta la red, DNS 8.8.8.8, y VLAN.
 
-2. Se controla en el archivo .conf, ejemplo, `vim /etc/pve/lxc/110.conf` - que estas líneas estén así:
+Se toma nota del ID y se edita `/etc/pve/lxc/110.conf` - que estas líneas estén así:
 
 ```shell
-    unprivileged: 0
-    features: keyctl=1,nesting=1
+unprivileged: 0
+features: keyctl=1,nesting=1
 ```
 
 Además, esta línea me gusta así, para entrar directamente al container desde la terminal del Proxmox, sin pasar por el login
