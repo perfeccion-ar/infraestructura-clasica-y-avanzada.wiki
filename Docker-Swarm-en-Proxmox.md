@@ -130,7 +130,7 @@ pvro1w4rpzjzcvaw6g38m5csd     SwarmNode02    Ready     Active                   
 ```
 
 <hr>
-# Aprendizaje de Docker Swarm
+## Aprendizaje de Docker Swarm
 
 Conceptos clave:
 
