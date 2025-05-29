@@ -124,6 +124,14 @@ pvro1w4rpzjzcvaw6g38m5csd     SwarmNode02    Ready     Active                   
 ```
 
 <hr>
+## Portainer
+
+Instalado mediante  https://docs.portainer.io/start/install-ce/server/swarm/linux
+
+Pero accedido al 9000, no al 9443. O más bien, hecho Proxy Forward simple, sin https, porque Portainer se genera un certificado allí.
+
+![image](https://github.com/user-attachments/assets/fcfbb44c-ddfc-442d-ac11-2b4168ceecfc)
+
 
 ## Aprendizaje de Docker Swarm
 
@@ -156,6 +164,6 @@ El ejemplo del video no está disponible. Posibles sustitutos:
 
 Escenario: ¿cómo hace el programador para desplegar sin tener acceso al cluster?
 
-- En su forma simple: con Pontainer
+- En su forma simple: con Portainer
 - Luego: Jenkins, Gitlab-ci, etc
   
