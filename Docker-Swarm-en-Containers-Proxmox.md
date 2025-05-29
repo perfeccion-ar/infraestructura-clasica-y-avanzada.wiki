@@ -46,12 +46,14 @@ unprivileged: 0
 
 5. Se enciende el container, se entra a él
 
-    pct start 110
-    pct enter 110
+```shell
+pct start 110
+pct enter 110
+```
 
 Tiramos un `ping google.com` - si no anda, puede ser porque ha ignorado 8.8.8.8 en los DNS Servers, e insiste en tomar el DNS de la VLAN (TODO: arreglar eso). Corregir en /etc/resolv.conf
 
-Si tras reiniciar, esa configuración no queda persistirla, utilizar resolvconf como se detalla en https://serverfault.com/a/1162618
+Si tras reiniciar, esa configuración no queda, persistirla. Utilizar resolvconf como se detalla en https://serverfault.com/a/1162618
 
 6. Iniciamos un Swarm. Importante porque hasta entonces no estará disponible ingress_sbox
 
