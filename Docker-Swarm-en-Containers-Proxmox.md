@@ -140,7 +140,7 @@ Conceptos clave:
   - Servicios del stack de infraestructura: Jenkins, Gitlab-ce, Youtrack, etc.
 
 
-Pasos:
+TODO:
 
 1. Teoría: https://www.youtube.com/watch?v=bvUZuANQdhI
 2. Práctica
@@ -151,3 +151,11 @@ El ejemplo del video no está disponible. Posibles sustitutos:
 
   - https://github.com/sskender/wordpress-docker, con MySQL
   - https://gitlab.com/pancutan/perfeccion.ar/-/blob/master/docker-compose.yml?ref_type=heads#L319-366, con MariaDB (cerrado, de sergio)
+
+3. Revisar el CI/CD
+
+Escenario: ¿cómo hace el programador para desplegar sin tener acceso al cluster?
+
+- En su forma simple: con Pontainer
+- Luego: Jenkins, Gitlab-ci, etc
+  
