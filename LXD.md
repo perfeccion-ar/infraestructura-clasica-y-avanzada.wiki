@@ -899,7 +899,11 @@ Ya puede usar Docker! - ejemplo de uso. Adentro del container instalamos este pe
 
     docker run --rm --name contenedor-michos -p 8888:5000 pancutan/mi-imagen-catnip:3
 
-El servicio se encuentra sirviendo en el puerto 8888. Pero el host real, que nos hace en cierta forma de firewall, no lo dejará pasar.
+El servicio se encuentra sirviendo en el puerto 8888. Pero el host real, que nos hace en cierta forma de firewall, no lo dejará pasar. Requiere que haya un proxy LXD reenviando, o bien desde 0.0.0.0 (todas las interfaces del host real) o mas prudente, la ip del bridge lxbrd0 para que solamente el proxy forward pueda llegar. En el ejemplo del lxbrd0, si la ip fuera 10.19.29.1, la configuración desde el LXD del host sería
+
+    lxc config device add contenedor-michos port-8888 proxy listen=tcp:10.19.29.1:8888 connect=tcp:127.0.0.1:8888
+
+> Ejemplo empleado en container certificados
 
 ## Mi servicio no se "ve" hacia afuera del servidor!
 
