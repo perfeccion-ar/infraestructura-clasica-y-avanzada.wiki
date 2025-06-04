@@ -175,7 +175,22 @@ fi
 
 Ahora sí, podemos usar un túnel como el ejemplificado recién, para llegar directamente a los servicios internos: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
 
-Como sea, en nuestro ambiente, debemos (TODO):
+## Permisos limitados en el Bastión
+
+El Bastión se supone que es solo un área de trasbordo, una zona desmilitarizada, sin permisos de sudo. Nadie esta en el grupo sudo (Debian, Ubuntu) ni en el wheel (RedHat, Arch)
+
+Esto es un problema si algún estudiante quiere troubleshootear algo que esté ocurriendo en su container: un servicio que no anda, un firewall a nivel container que no lo deja pasar, etc.
+
+Por lo tanto, lo que hice allí fue
+
+1. Instalar `sudo`
+2. Crear un grupo `padawans`
+3. Ponerlos a todos en el grupo `padawans`
+4. En `/etc/sudoers`, le puse permitir a todos los `padawans`, que puedan hacer `sudo ping` y `sudo nmap`. Lo hice con el comando `visudo`, más seguro para editar ese archivo.
+
+## To Do
+
+Como sea, en nuestro ambiente, debemos:
 
 - Establecer algún mecanismo de Portknocking, o
 - Validación mediante algún formulario, un curl, etc, para que el mkt (o el Bastión) deje pasar solo ips dinámicas autenticadas.
@@ -191,3 +206,5 @@ KUBECONFIG=~/.kube/config gcloud container clusters get-credentials mi_cluster -
 ```
 
 Y ahí sí, comenzar a disparar comandos `kubectl`.
+
+Sergio
