@@ -133,21 +133,21 @@ Se establece para instrumentar túneles hacia los "endpoint" (genéricamente, co
 
 El truco consiste esencialmente, en llegar a un puerto ssh compartido por todos, entrar al Bastión, y luego hacer SSH hacia el siguiente destino. Sin embargo, es incómodo. El siguiente paso normalmente es crear un túnel.
 
-Ejemplo de tunel que debería el alumno adaptar a sus necesidades:
+Ejemplo de túnel que debería el alumno adaptar a sus necesidades:
 
 https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
 
-## Hardening del Bastión
+## Idea original de los túneles del Bastión
 
-Nos queda mucho trabajo, si lo que queremos es simular toda la infraestructura de una empresa grande o de un Cloud:
+La idea del Bastión la pude ver en una de las empresas para las cuales trabajé. Ellos usaban Gcloud, pero el ejemplo igual nos sirve para nuestro túnel. Los usuarios administradores (Devops, SRE, Infra, etc) se conectan desde ips dinámicas, domiciliarias. Y llegan "solo" hasta sus containers o hasta los servicios contratados (Kubernetes, MySQL, etc)
 
-- Los estudiantes se conectan desde ips dinámicas, domiciliarias. Lo mismo ocurre con cualquier trabajador remoto. Y deberían llegar "solo" hasta sus containers. En un cloud (por ejemplo Gcloud) esto se solucionaría así.
+La secuencia de pasos es, en general, la siguiente:
 
 Obtengo mi ip real
 
     PUBLIC=$(curl ifconfig.me)
 
-Me logueo con mis credenciales
+Me logueo con mis credenciales al cloud. Todos los clouds tienen algún comando para ello. En el caso de Google Cloud:
 
     gcloud login
 
