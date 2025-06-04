@@ -124,9 +124,12 @@ pvro1w4rpzjzcvaw6g38m5csd     SwarmNode02    Ready     Active                   
 ```
 
 <hr>
+
 ## Portainer
 
 Instalado mediante  https://docs.portainer.io/start/install-ce/server/swarm/linux
+
+Listo en 
 
 Pero accedido al 9000, no al 9443. O más bien, hecho Proxy Forward simple, sin https, porque Portainer se genera un certificado allí.
 
