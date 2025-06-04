@@ -188,6 +188,8 @@ Por lo tanto, lo que hice allí fue
 3. Ponerlos a todos en el grupo `padawans`
 4. En `/etc/sudoers`, le puse permitir a todos los `padawans`, que puedan hacer `sudo ping` y `sudo nmap`. Lo hice con el comando `visudo`, más seguro para editar ese archivo.
 
+![image](https://github.com/user-attachments/assets/6d298950-98a0-44fe-b530-1d2e338cf96d)
+
 ## To Do
 
 Como sea, en nuestro ambiente, debemos:
