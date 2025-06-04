@@ -129,16 +129,25 @@ pvro1w4rpzjzcvaw6g38m5csd     SwarmNode02    Ready     Active                   
 
 Instalado mediante  https://docs.portainer.io/start/install-ce/server/swarm/linux
 
-Listo en 
+Listo en container Swarm Master
 
 Pero accedido al 9000, no al 9443. O más bien, hecho Proxy Forward simple, sin https, porque Portainer se genera un certificado allí.
 
 ![image](https://github.com/user-attachments/assets/fcfbb44c-ddfc-442d-ac11-2b4168ceecfc)
 
+Para desplegar como un simple CI/CD, a modo de simple ArgoCD (kubernetes)
+
+![image](https://github.com/user-attachments/assets/44182d2f-f20b-42a1-be3f-3102988d744b)
 
 ## Aprendizaje de Docker Swarm
 
-Conceptos clave:
+## Lazydocker
+
+![image](https://github.com/user-attachments/assets/41fbaca0-6cb8-4ba9-b227-2f3a5114aff2)
+
+Bajado desde https://github.com/jesseduffield/lazydocker/releases
+
+## Conceptos clave sobre Swarm
 
 - Los stacks agrupan servicios. Ejemplos
   - Departamento de Finanzas
