@@ -117,7 +117,7 @@ Vamos ahora al SSL. En esta pantalla puede ver que hemos activado el modo "Flexi
 
 Podemos agregar una capa extra de seguridad, bajando y configurando los certificados de Cloudflare también en nuestro servidor web, de modo que también el tráfico interno con Cloudflare quede cifrado. Pero a menos que sea necesario para cumplir alguna regulación muy estricta, solo generará un overhead innecesario en nuestro servidor.
 
-si todo anda bien, ahora haciendo click en el candado, podremos ver como https funciona correctamente:
+Si todo anda bien, ahora haciendo click en el candado, podremos ver como https funciona correctamente:
 
 ![image](https://github.com/user-attachments/assets/9d3eaa96-ec40-4a90-a05c-fa6ab5858350)
 
