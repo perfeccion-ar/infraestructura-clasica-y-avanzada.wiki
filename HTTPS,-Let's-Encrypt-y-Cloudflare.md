@@ -58,9 +58,9 @@ La siguiente configuración se ejemplifica con Apache, aunque con Nginx es muy s
 </VirtualHost>
 ```
 
-## Opción gratis
+## Opciones gratis
 
-En el ejemplo anterior los certificados fueron adquiridos a la empresa RapidSSL. Sin embargo, la autoridad de certificación LetsEncrypt nos puede dar certificados gratis. No es lo más honorable para una empresa seria (por ejemplo, que se dedique a las finanzas), pero funcionan bien.
+En el ejemplo anterior, los certificados fueron adquiridos a la empresa RapidSSL. Sin embargo, la autoridad de certificación LetsEncrypt nos puede dar certificados gratis. No es lo más honorable para una empresa seria (por ejemplo, que se dedique a las finanzas), pero funcionan bien.
 
 Tras adquirirlos, el cambio que se realiza en las líneas anteriores serían las siguientes
 
@@ -93,4 +93,32 @@ Este comando ajustará las líneas anteriores, si hace falta.
 Cuando se usa Docker, a veces conviene usar algunos proyectos automatizados que ya traen al certbot. Los más conocidos son JWilder Proxy, y Nginx-Proxy Manager.
 
 De este último tenemos documentación, e incluso un video, en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker
+
+## Cloudflare
+
+Cloudflare también puede proveernos certificados gratis. Sin embargo, con esta compañía normalmente se aprovecha su servicio gratuito de Proxy y de defensa contra ataques DoS. Esencialmente, dejamos que Cloudflare maneje el DNS, que se ponga adelante en las peticiones http 80, que entregue certificado y gestione el https 443, que haga de caché, y que solo vaya a nuestro servidor (en adelante "endpoint") solo cuando haga falta.
+
+A continuación se muestran las pantallas relevantes que se ajustan para un escenario simple como el descrito:
+
+![image](https://github.com/user-attachments/assets/3aabf7ce-7884-48bc-a1c3-74e851fbea0d)
+
+1. Damos de alta un dominio en Cloudflare. Por ejemplo "capacitacionesamerica.com.ar"
+2. Vamos al menú Registros
+3. Tomamos nota de los servidores NS que nos han asignado. Esos DNS los ponemos en el registrar donde hemos reservado el diminio. En el caso de dominios .ar, se hace en www.nic.ar. Es decir, los "delegamos".
+4. Esperamos la propagación de los DNS y agregamos tantos registros A, que apunten al lugar donde tenemos nuestro server.
+
+5. 6. y 7. Ejemplos, tanto el dominio capacitacionesamerica.com.ar, como los subdominios cursos.capacitacionesamerica.com.ar y www.capacitacionesamerica.com.ar, van todos a la ip (registro A) 37.27.49.225, donde tenemos nuestro server.
+
+Si presta atención, verá que hemos activado el modo proxy.
+
+![image](https://github.com/user-attachments/assets/9a9c6e29-00eb-441b-987b-ee762c9aa575)
+
+Vamos ahora al SSL. En esta pantalla puede ver que hemos activado el modo "Flexible". La descripción es correcta: "Habilitar el cifrado **solo entre sus visitantes y Cloudflare**. Esto evitará las advertencias de seguridad del navegador, pero todas las conexiones entre Cloudflare y su origen se realizan a través de HTTP."
+
+Podemos agregar una capa extra de seguridad, bajando y configurando los certificados de Cloudflare también en nuestro servidor web, de modo que también el tráfico interno con Cloudflare quede cifrado. Pero a menos que sea necesario para cumplir alguna regulación muy estricta, solo generará un overhead innecesario en nuestro servidor.
+
+si todo anda bien, ahora haciendo click en el candado, podremos ver como https funciona correctamente:
+
+![image](https://github.com/user-attachments/assets/9d3eaa96-ec40-4a90-a05c-fa6ab5858350)
+
 
