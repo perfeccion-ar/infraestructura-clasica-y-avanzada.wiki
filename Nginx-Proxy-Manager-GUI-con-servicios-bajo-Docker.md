@@ -1,5 +1,11 @@
 Actualización Enero 2025: [demostración completa en video de como setear Nginx Proxy Manager](https://drive.google.com/file/d/1pBuRWcn40l5zb02mtBmSnkQ2Kt9IPm7H/view?usp=sharing)
 
+Relacionado:
+
+- [Configuración de VPS de Oscar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Ejemplo-VPS-Oscar)
+- [HTTPS, Let's Encrypt y Cloudflare](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/HTTPS,-Let's-Encrypt-y-Cloudflare)
+- [Página propia en Wordpress, con Apache2, MySQL, PHP y phpMyAdmin (Stack LAMP)](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP))
+
 En este artículo vamos a cubrir como hacer un Nginx facil de administrar con GUI integrado y con servicios web bajo Docker / Docker Compose , como ej. tenemos un sitio web con gif de gatitos y nos piden que lo despleguemos a producción como ejercicio de Docker 
 
 <div align="center">
