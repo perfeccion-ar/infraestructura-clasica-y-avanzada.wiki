@@ -107,7 +107,7 @@ A continuación se muestran las pantallas relevantes que se ajustan para un esce
 3. Tomamos nota de los servidores NS que nos han asignado. Esos DNS los ponemos en el registrar donde hemos reservado el diminio. En el caso de dominios .ar, se hace en www.nic.ar. Es decir, los "delegamos".
 4. Esperamos la propagación de los DNS y agregamos tantos registros A, que apunten al lugar donde tenemos nuestro server.
 
-5. 6. y 7. Ejemplos, tanto el dominio capacitacionesamerica.com.ar, como los subdominios cursos.capacitacionesamerica.com.ar y www.capacitacionesamerica.com.ar, van todos a la ip (registro A) 37.27.49.225, donde tenemos nuestro server.
+5, 6, y 7. Ejemplos, tanto el dominio capacitacionesamerica.com.ar, como los subdominios cursos.capacitacionesamerica.com.ar y www.capacitacionesamerica.com.ar, van todos a la ip (registro A) 37.27.49.225, donde tenemos nuestro server.
 
 Si presta atención, verá que hemos activado el modo proxy.
 
