@@ -4,7 +4,12 @@
 
 # Proxy Reverso simple, con Apache 2 bajo LXD, apuntado a un Django
 
-Relacionado: [configuración de VPS de Oscar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Ejemplo-VPS-Oscar)
+Relacionado: 
+
+- [Configuración de VPS de Oscar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Ejemplo-VPS-Oscar)
+- [HTTPS, Let's Encrypt y Cloudflare](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/HTTPS,-Let's-Encrypt-y-Cloudflare)
+- [Nginx Proxy Manager GUI con servicios bajo Docker](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker)
+- [Página propia en Wordpress, con Apache2, MySQL, PHP y phpMyAdmin (Stack LAMP)](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP))
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/bc689fcc-823b-418f-a0e4-53c95f84cdba" width="100%">
