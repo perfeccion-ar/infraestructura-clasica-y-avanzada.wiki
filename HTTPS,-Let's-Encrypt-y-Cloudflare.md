@@ -115,7 +115,7 @@ Si presta atención, verá que hemos activado el modo proxy.
 
 Vamos ahora al SSL. En esta pantalla puede ver que hemos activado el modo "Flexible". La descripción es correcta: "Habilitar el cifrado **solo entre sus visitantes y Cloudflare**. Esto evitará las advertencias de seguridad del navegador, pero todas las conexiones entre Cloudflare y su origen se realizan a través de HTTP."
 
-Podemos agregar una capa extra de seguridad, bajando y configurando los certificados de Cloudflare también en nuestro servidor web, de modo que también el tráfico interno con Cloudflare quede cifrado. Pero a menos que sea necesario para cumplir alguna regulación muy estricta, solo generará un overhead innecesario en nuestro servidor.
+Podemos agregar una capa extra de seguridad, bajando y configurando los certificados de Cloudflare también en nuestro servidor web, de modo que también el tráfico interno con entre nuestro web server y Cloudflare quede cifrado. Pero a menos que sea necesario para cumplir alguna regulación muy estricta, solo generará un overhead innecesario en nuestro servidor.
 
 Si todo anda bien, ahora haciendo click en el candado, podremos ver como https funciona correctamente:
 
