@@ -6,15 +6,15 @@ Artículos relacionados
 - https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker
 - https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)
 
-En los tres artículos implementamos de alguna forma un servidor web, en el puerto 80, configuramos un virtualhost con algún dominio, servimos una página web o reenviamos a un container (LXD o DOcker) que termina por entregar el resto de la información.
+En los tres artículos implementamos un servidor web, en el puerto 80, configuramos un virtualhost con algún dominio, servimos una página web o reenviamos a un container (LXD o Docker) que termina por entregar el resto de la información.
 
-Sin embargo, un problema subyace: estamos sirviendo por el puerto 80 solo http. Esto es un problema, porque navegadores modernos advertirán a los usuarios que nuestro tráfico no es confiable. Y nuestros sitios no serán SEO compatibles, con lo cual Google nos penalizará en los resultados.
+Sin embargo, un problema subyace: estamos sirviendo por el puerto 80 **solo http**. Esto es un problema, porque navegadores modernos advertirán a los usuarios que nuestro tráfico no es confiable. Y nuestros sitios no serán SEO compatible, con lo cual Google nos penalizará en los resultados.
 
 Hay varias formas de entregar información cifrada de tipo SSL por el puerto 443 (https). Pero para ello necesitamos certificados digitales firmados.
 
 ## Método tradicional: pagando
 
-Normalmente los certificados SSL se pagan. Se adquieren por un tiempo en distintos proveedores, y se renuevan. Toda empresa sería los contrata así. No son baratos y hay que desconfiar de las ofertas, porque pueden variar de año a año. Son mas caros cuando se los contrata con wildcards (*), es decir, que cubran `*.midominio.com`
+Normalmente los certificados SSL se pagan. Se adquieren por un tiempo en distintos proveedores, y se renuevan. Toda empresa sería los contrata así. No son baratos y hay que desconfiar de las ofertas, porque pueden variar de año a año. Son más caros cuando se los contrata con wildcards (*), es decir, que cubran `*.midominio.com`
 
 La configuración es bastante sencilla: tras pagarlos, se bajan, y se los menciona en un segundo apartado referido a "que hacer" cuando la petición llega por 443.
 
