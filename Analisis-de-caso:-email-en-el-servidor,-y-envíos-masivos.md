@@ -24,6 +24,8 @@ El primero de los casos, se resuelve más o menos simple: instalamos un Postfix,
 
 Aquí tiene una configuración básica pero efectiva: https://phoenixnap.com/kb/linux-mail-command
 
+Puede ayudarse con Webmin en algunas configuraciones. Webmin se puede preinstalar en algunas vps, como las de Contabo.
+
 ## Método 2, sin spam
 
 Otra opción es usar el servidor SMTP de nuestra cuenta en Gmail, para que nuestros programas, ejemplo Wordpress, puedan enviar a través de él.
