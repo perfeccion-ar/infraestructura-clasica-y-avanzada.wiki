@@ -938,7 +938,10 @@ alias lxcstats="printf \"%-20s %-8s %-5s %-5s %-s\n\" name status mem disk cpu-t
 
 Y uselo así
 
-    lxcstats | column -t
+    lxcstats
+
+![image](https://github.com/user-attachments/assets/8fbd4137-eebe-4f43-b5f6-44e4c719bd4e)
+
 
 ## Y ahora?
 
