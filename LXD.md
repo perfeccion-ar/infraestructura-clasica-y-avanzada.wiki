@@ -927,7 +927,7 @@ Excelente! ahora ya podemos acceder por la ip externa :8888 a un bonito generado
 
 ## Consumo: cual de mis containers consume más?
 
-PRepare este alias
+Prepare este alias
 
 ```shell
 alias lxcstats="printf \"%-20s %-8s %-5s %-5s %-s\n\" name status mem disk cpu-time; lxc list status=running --format=json | \
