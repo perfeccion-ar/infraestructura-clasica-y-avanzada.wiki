@@ -4,7 +4,11 @@ Desde abril de 2025, nuestra comunidad cuenta con un ambiente Dev: un Proxmox ub
 
 Este Proxmox fue instalado como cualquier Linux. Es de hecho por abajo, un Debian, en una PC con Ryzen 7 5600 y 32 GB de RAM
 
-Lo interesante viene a continuación:
+El propósito es usarlo para cubrir todos los escalones que van desde lo básico hasta el Cloud
+
+![image](https://github.com/user-attachments/assets/8d9804fd-8602-487a-990a-77d5f60bb235)
+
+Algunas notas y aprendizajes dispersos, que dejamos por aquí:
 
 ## Proxmox Post instalación
 
