@@ -925,6 +925,21 @@ Excelente! ahora ya podemos acceder por la ip externa :8888 a un bonito generado
 <img src="https://github.com/user-attachments/assets/23d4fb04-33b5-491d-af64-2647de5ca0e3" width="50%">
 </div>
 
+## Consumo: cual de mis containers consume más?
+
+PRepare este alias
+
+```shell
+alias lxcstats="printf \"%-20s %-8s %-5s %-5s %-s\n\" name status mem disk cpu-time; lxc list status=running --format=json | \
+  jq  -r '.[] | \"\(.name) \(.status) \(.state.memory.usage) \(.state.disk.root.usage) \(.state.cpu.usage)\"' | \
+  numfmt --field=3,4 --to=iec|\
+  printf '%-20s %-8s %-5s %-5s %(%-dd %-Hh %-Mm )T\n' \$(</dev/stdin)"
+```
+
+Y uselo así
+
+    lxcstats | column -t
+
 ## Y ahora?
 
 Actividad recomendada: vea el artículo: [Hypervisor Wed para LXD. Creación y personalización de VM con ventanas](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas)
