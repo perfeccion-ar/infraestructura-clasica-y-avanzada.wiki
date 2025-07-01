@@ -36,6 +36,18 @@ Luego, aplicar scripts de aquí - https://community-scripts.github.io/ProxmoxVE/
   - Un enter de más
   - Pedirá usuario y contraseña. Usar los definidos en la plantilla.
 
+### Errores conocidos en Proxmox
+
+Si la interface del Proxmox no responde, todos los componentes se ven grisados, con un ?, conectarse y hacer
+
+```shell
+$ ssh -p 10221 root@bunker4.perfeccion.ar
+
+root@bunker4:~# systemctl restart pveproxy
+root@bunker4:~# systemctl restart pvedaemon
+root@bunker4:~# systemctl restart pvestatd
+```
+
 ## Armado de la red
 
 Se combinó un Modem Movistar con IP Fija, enlazado a un Mikrotik, y enlazado finalmente al Proxmox. Lautaro Celedon, head de andestech.xyz, nos hizo la configuración inicial. Todo el proceso fue grabado:
@@ -193,6 +205,8 @@ Por lo tanto, lo que hice allí fue
 4. En `/etc/sudoers`, le puse permitir a todos los `padawans`, que puedan hacer `sudo ping` y `sudo nmap`. Lo hice con el comando `visudo`, más seguro para editar ese archivo.
 
 ![image](https://github.com/user-attachments/assets/6d298950-98a0-44fe-b530-1d2e338cf96d)
+
+
 
 ## To Do
 
