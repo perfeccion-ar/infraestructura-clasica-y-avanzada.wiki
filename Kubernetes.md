@@ -62,16 +62,28 @@ No proporcionamos -salvo excepciones- accesos desde el modem de la escuela, dire
 
 - Un container nginx-proxy-manager para hostear dominios (virtualhost) y reenviar mediante ProxyForward el tráfico http a los containers de los alumnos. Vea el artículo [aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker).
 
-Así, un alumno puede tener sus dominios alumno.com.ar, alumno.duckdns.org, etc, hosteado en su container. Sirve para asombrar mamás y líderes técnicos durante entrevistas, por igual. Hay abundan
+Así, un alumno puede tener sus dominios alumno.com.ar, alumno.duckdns.org, etc, hosteado en su container. Sirve para asombrar mamás y líderes técnicos durante entrevistas, por igual. 
 
-- Un bastión donde el alumno se loguea, salta a su container, se auto hostea, se hace puentes, etc. Más detalles sobre como lo implementamos, [aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#el-basti%C3%B3n).  
+- Un bastión donde el alumno se loguea, salta a su container, lo administra, protege, se auto hostea, se hace puentes, etc. Más detalles sobre como lo implementamos, [aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#el-basti%C3%B3n).  
 
-Para manejar esta técnica, se enseña en dos pasos
+Focalicémonos en el bastión. Para manejar esta técnica, se enseña en dos pasos
 
 1. El alumno se loguea con SSH, desde su casa al Bastión. Allí no puede hacer casi nada (no tiene sudo ni root). Está bien, por eso es un bastión. Es como una zona DMZ (está en su propia y limitada VLAN), o más bien un puesto de aduanas. Desde allí, salta nuevamente por SSH a su container, donde tiene sudo, sus herramientas, sus bases de datos, frameworks, etc. También puede instalar kubectl, como dijimos, el propósito de este artículo, para llegar al Master Microk8s Kubernetes.
 
 2. El alumno usa el Bastión como puente para llegar a su container, o incluso directamente al Kubernetes. Muy útil para conectarse desde herramientas gráficas, como MySQL Workbench, PgAdmin4, Kubelens, etc
 
+Empecemos por la primera
+
+Alguno de los administradores (Sergio, Javier, Lautaro) o alguno de los Padawans avanzados (Gero Concina) crea un usuario limitado, bajo el grupo padawans en el Bastión. El alumno puede accederlo desde su casa así
+
+    ssh -p 10224 sergio@bunker4.perfeccion.ar
+
+> Puede usar una consola con cualquier Linux, o Powershell. Si su computadora es demasiado limitada, consultenos en el grupo de Whatsapp (solicitar acceso a sergio@eim.esc.edu.ar). Tenemos bastante práctica con Linux super livianos, WSL, y toda clase de distros.
+
+
+
+
+<img width="478" height="128" alt="image" src="https://github.com/user-attachments/assets/2610e30f-3020-4096-bc4c-0fd9ac45fce6" />
 
 
 https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
