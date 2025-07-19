@@ -42,6 +42,38 @@ Creamos un CT (Container)
 
 <img width="712" height="280" alt="image" src="https://github.com/user-attachments/assets/a4b49109-2bfe-4c6e-b8f2-ef9e956b32ac" />
 
+Usaremos Ubuntu 24, más que todo porque es un standard bastante conocido
 
+<img width="725" height="543" alt="image" src="https://github.com/user-attachments/assets/b69be221-fe0e-4e47-ad9a-cee74c2cac75" />
+
+<img width="559" height="161" alt="image" src="https://github.com/user-attachments/assets/7dd59503-8b22-4ec2-8fd7-98a9ff7615e2" />
+
+Para este ejemplo, valores mínimos. Cuota de RAM limitada a 512 MB. Apenas necesitamos que corra kubectl y alguna que otra herramienta de troubleshooting. No instalaremos frameworks ni servidores web como hacen habitualmente nuestros muchachos.
+
+<img width="559" height="161" alt="image" src="https://github.com/user-attachments/assets/4241495e-c984-4bbf-812d-1d21542fc340" />
+
+<img width="711" height="367" alt="image" src="https://github.com/user-attachments/assets/8dcf7222-a106-41cb-8727-c6a645156f4f" />
+
+<img width="711" height="367" alt="image" src="https://github.com/user-attachments/assets/89ffb333-bf17-43b3-afbe-d132141b5b33" />
+
+## Acceder al container creado
+
+No proporcionamos -salvo excepciones- accesos desde el modem de la escuela, directos a los containers de los alumnos. En su lugar, utilizamos dos trucos muy empleados en las empresas
+
+- Un container nginx-proxy-manager para hostear dominios (virtualhost) y reenviar mediante ProxyForward el tráfico http a los containers de los alumnos. Vea el artículo [aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker).
+
+Así, un alumno puede tener sus dominios alumno.com.ar, alumno.duckdns.org, etc, hosteado en su container. Sirve para asombrar mamás y líderes técnicos durante entrevistas, por igual. Hay abundan
+
+- Un bastión donde el alumno se loguea, salta a su container, se auto hostea, se hace puentes, etc. Más detalles sobre como lo implementamos, [aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#el-basti%C3%B3n).  
+
+Para manejar esta técnica, se enseña en dos pasos
+
+1. El alumno se loguea con SSH, desde su casa al Bastión. Allí no puede hacer casi nada (no tiene sudo ni root). Está bien, por eso es un bastión. Es como una zona DMZ (está en su propia y limitada VLAN), o más bien un puesto de aduanas. Desde allí, salta nuevamente por SSH a su container, donde tiene sudo, sus herramientas, sus bases de datos, frameworks, etc. También puede instalar kubectl, como dijimos, el propósito de este artículo, para llegar al Master Microk8s Kubernetes.
+
+2. El alumno usa el Bastión como puente para llegar a su container, o incluso directamente al Kubernetes. Muy útil para conectarse desde herramientas gráficas, como MySQL Workbench, PgAdmin4, Kubelens, etc
+
+
+
+https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
 
 
