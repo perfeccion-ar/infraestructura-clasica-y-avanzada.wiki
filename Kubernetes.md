@@ -20,11 +20,11 @@ Solicite acceso, si no lo tiene, a una versión limitada de este Dashboard, para
 
 Además, 
 
-- En (1) puede ver al master Kubernetes que hemos armado con microk8s
+- En (1) puede ver al master Kubernetes que hemos armado con microk8s. Como nota de color, es una VM liviana: así como Amazon tiene sus "AMI", nosotros, en lugar de utilizar una iso clásica, [usamos una imagen cloud mucho más liviana, generada por Lautaro Celedon](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#im%C3%A1genes-cloud-para-vm=
 - En (2) puede ver algunos containers de alumnos
 - En (3) puede ver al Bastión
 
-Lo ideal es que el alumno **no tenga acceso SSH ni consola PVE al masterk8s**. Es decir, se busca que tenga la misma limitación que si contrata un AKS, un EKS o un GKS: Kubernetes contratados en el Cloud, donde técnicamente, no es necesario, ni deben llegar ni al Master ni a los nodos Workers, más que con la utilidad kubectl.
+Lo ideal es que el alumno **no tenga acceso SSH ni consola PVE al masterk8s**. Es decir, se busca que tenga la misma limitación que si contrata un AKS, un EKS o un GKS: Kubernetes contratados en el Cloud, donde técnicamente, no es necesario, ni deben llegar ni al Master más que con la utilidad kubectl, ni a los nodos Workers. Nodos en los que, por otro lado, no hay mucho para hacer cuando se acceden: los crea y los destruye el Cloud.
 
 Entendiendo esto, el alumno accederá con kubectl a la API de nuestro Master Microk8s, de dos formas
 
@@ -32,9 +32,13 @@ Entendiendo esto, el alumno accederá con kubectl a la API de nuestro Master Mic
 
 2. Desde su casa, mediante el túnel. También mediante kubectl, o mediante alguna herramienta gráfica como KubeLens
 
+<img width="1400" height="853" alt="image" src="https://github.com/user-attachments/assets/aba516c0-5081-4b03-9501-10da1565b5ce" />
+
 ## Acceso al Microk8s desde el container
 
-Solicite la creación, si no lo tiene, de un container en el grupo. Los pasos que haremos no son muy especiales:
+Si aún no lo tiene, solicite la creación de su container en el grupo de Whatsapp (ver condiciones de ingreso [aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki#condiciones-de-ingreso).
+
+Por si usted quisiera repetir nuestros pasos (en su propio Debian Proxmox), de nuestro lado realizaremos lo siguiente:
 
 Creamos un CT (Container)
 
@@ -48,7 +52,7 @@ Usaremos Ubuntu 24, más que todo porque es un standard bastante conocido
 
 <img width="559" height="161" alt="image" src="https://github.com/user-attachments/assets/7dd59503-8b22-4ec2-8fd7-98a9ff7615e2" />
 
-Para este ejemplo, valores mínimos. Cuota de RAM limitada a 512 MB. Apenas necesitamos que corra kubectl y alguna que otra herramienta de troubleshooting. No instalaremos frameworks ni servidores web como hacen habitualmente nuestros muchachos.
+Para este ejemplo, asignamos valores mínimos. Cuota de RAM limitada a 512 MB, porque apenas necesitamos que corra kubectl y alguna que otra herramienta de troubleshooting. No instalaremos frameworks ni servidores web como hacen habitualmente nuestros muchachos.
 
 <img width="559" height="161" alt="image" src="https://github.com/user-attachments/assets/4241495e-c984-4bbf-812d-1d21542fc340" />
 
@@ -56,7 +60,7 @@ Para este ejemplo, valores mínimos. Cuota de RAM limitada a 512 MB. Apenas nece
 
 <img width="711" height="367" alt="image" src="https://github.com/user-attachments/assets/89ffb333-bf17-43b3-afbe-d132141b5b33" />
 
-El administrador creará ademas, adentro del container, un usuario para el alumno, siguiendo el ejemplo, **sergio** con nivel de sudo, mediante los viejos comandos de Debian / Ubuntu `sudo adduser sergio` y `sudo adduser sergio sudo`
+El administrador creará además, adentro del container, un usuario para el alumno, siguiendo el ejemplo, **sergio** con nivel de sudo, mediante los viejos comandos de Debian / Ubuntu `sudo adduser sergio` y `sudo adduser sergio sudo`
 
 ## Acceder al container creado
 
@@ -72,7 +76,7 @@ Focalicémonos en el bastión. Para manejar esta técnica, se enseña en dos pas
 
 1. El alumno se loguea con SSH, desde su casa al Bastión. Allí no puede hacer casi nada (no tiene sudo ni root). Está bien, por eso es un bastión. Es como una zona DMZ (está en su propia y limitada VLAN), o más bien un puesto de aduanas. Desde allí, salta nuevamente por SSH a su container, donde tiene sudo, sus herramientas, sus bases de datos, frameworks, etc. También puede instalar kubectl, como dijimos, el propósito de este artículo, para llegar al Master Microk8s Kubernetes.
 
-2. El alumno usa el Bastión como puente para llegar a su container, o incluso directamente al Kubernetes. Muy útil para conectarse desde herramientas gráficas, como MySQL Workbench, PgAdmin4, Kubelens, etc
+2. El alumno usa el Bastión como puente para llegar a su container, o incluso directamente al Kubernetes. Muy útil para conectarse desde herramientas gráficas, como MySQL Workbench, PgAdmin4, Kubelens, etc.
 
 Empecemos por la primera
 
@@ -100,7 +104,7 @@ c. Ahora el alumno debe proveerse el cliente Kubernetes **kubectl**. En el conta
 
 Sin embargo, en el sitio oficial, tenemos varios métodos muy fáciles de seguir, para varias distribuciones basadas en Debian, Redhat, SuSE, etc.
 
-Siguiendo las instrucciones en esa web, adentro del  container (no en el Bastión, preste atención!), seguiremos algúnas instrucciones:
+Siguiendo las instrucciones en esa web, adentro del  container (no en el Bastión, ¡preste atención!), seguiremos algunas instrucciones:
 
 Fuente: https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
