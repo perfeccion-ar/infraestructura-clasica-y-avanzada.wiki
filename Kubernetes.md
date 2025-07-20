@@ -56,6 +56,8 @@ Para este ejemplo, valores mínimos. Cuota de RAM limitada a 512 MB. Apenas nece
 
 <img width="711" height="367" alt="image" src="https://github.com/user-attachments/assets/89ffb333-bf17-43b3-afbe-d132141b5b33" />
 
+El administrador creará ademas, adentro del container, un usuario para el alumno, siguiendo el ejemplo, **sergio** con nivel de sudo, mediante los viejos comandos de Debian / Ubuntu `sudo adduser sergio` y `sudo adduser sergio sudo`
+
 ## Acceder al container creado
 
 No proporcionamos -salvo excepciones- accesos desde el modem de la escuela, directos a los containers de los alumnos. En su lugar, utilizamos dos trucos muy empleados en las empresas
@@ -74,17 +76,62 @@ Focalicémonos en el bastión. Para manejar esta técnica, se enseña en dos pas
 
 Empecemos por la primera
 
-Alguno de los administradores (Sergio, Javier, Lautaro) o alguno de los Padawans avanzados (Gero Concina) crea un usuario limitado, bajo el grupo padawans en el Bastión. El alumno puede accederlo desde su casa así
+a. Alguno de los administradores (Sergio, Javier, Lautaro) o alguno de los Padawans avanzados (Gero Concina) crea un usuario limitado, bajo el grupo padawans en el Bastión. El alumno puede accederlo desde su casa así
 
     ssh -p 10224 sergio@bunker4.perfeccion.ar
 
-> Puede usar una consola con cualquier Linux, o Powershell. Si su computadora es demasiado limitada, consultenos en el grupo de Whatsapp (solicitar acceso a sergio@eim.esc.edu.ar). Tenemos bastante práctica con Linux super livianos, WSL, y toda clase de distros.
-
-
-
-
 <img width="478" height="128" alt="image" src="https://github.com/user-attachments/assets/2610e30f-3020-4096-bc4c-0fd9ac45fce6" />
 
+> Puede usar una consola con cualquier Linux, o Powershell. Si su computadora es demasiado limitada, consultenos en el grupo de Whatsapp (solicitar acceso a sergio@eim.esc.edu.ar). Tenemos bastante práctica con Linux super livianos, WSL, y toda clase de distros.
+
+b. Ahora el alumno puede "saltar" desde el Bastión, a su container
+
+    ssh sergio@IP_DEL_CONTAINER
+
+<img width="595" height="233" alt="image" src="https://github.com/user-attachments/assets/4e489f10-7db8-45f4-8fa6-5bcfd3e6ec2d" />
+
+¡Preste atención a los prompts! No es lo mismo:
+
+Su casa: Algo así como `C:\Users\juan>` (Powershell)
+El bastión: `[sergio@archlinux-bastion ~]$` (Sergio sin privilegios en el Bastión)
+El container: `sergio@sergio01:~$` (Sergio con plenos poderes en su container)
+
+c. Ahora el alumno debe proveerse el cliente Kubernetes **kubectl**. En el container de ejemplo, con Ubuntu, debido a que no tiene squashfs, no tiene posibilidad de usar el cómodo **snapd** para lanzar el clásico `snap install kubectl`. 
+
+Sin embargo, en el sitio oficial, tenemos varios métodos muy fáciles de seguir, para varias distribuciones basadas en Debian, Redhat, SuSE, etc.
+
+Siguiendo las instrucciones en esa web, adentro del  container (no en el Bastión, preste atención!), seguiremos algúnas instrucciones:
+
+Fuente: https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
+
+> Atención a las versiones. Entre a esa dirección y chequee si han cambiado.
+
+```shell
+sudo apt-get update
+
+sudo apt-get install -y apt-transport-https ca-certificates curl gnupg
+
+sudo mkdir -p -m 755 /etc/apt/keyrings
+
+curl -fsSL https://pkgs.k8s.io/core:/stable:/v1.33/deb/Release.key | sudo gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring
+
+sudo chmod 644 /etc/apt/keyrings/kubernetes-apt-keyring.gpg
+
+echo 'deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/v1.33/deb/ /' | sudo tee /etc/apt/sources.list.d/kubernetes.list
+
+sudo chmod 644 /etc/apt/sources.list.d/kubernetes.list
+```
+
+Ahora sí, instale **kubectl**
+
+    sudo apt-get install -y kubectl
+
+Cada tanto vuelva a ese artículo, actualicé el número de versión, y lance
+
+```shell
+sudo apt-get update
+sudo apt-get install -y kubectl
+```
 
 https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
 
