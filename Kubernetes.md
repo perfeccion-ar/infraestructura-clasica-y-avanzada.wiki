@@ -126,7 +126,7 @@ Ahora sí, instale **kubectl**
 
     sudo apt-get install -y kubectl
 
-Cada tanto vuelva a ese artículo, actualicé el número de versión, y lance
+Cada tanto vuelva a ese artículo, actualice el número de versión, y lance
 
 ```shell
 sudo apt-get update
