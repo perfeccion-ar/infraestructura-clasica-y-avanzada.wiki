@@ -152,7 +152,7 @@ La consecuencia ha sido que el cluster ha generado un archivo `config` (sin exte
 
 Observe el contenido:
 
-![alt text](kubeconfig-file.png)
+<img width="414" height="538" alt="image" src="https://github.com/user-attachments/assets/dbd2e3ee-11eb-4640-8d68-135576a19766" />
 
 - (1) Un nombre de contexto, por si el archivo `~/.kube/config` tiene varios contextos adentro, ej: Desarrollo, Producción, Staging
 - (2) El contexto por defecto hacia donde estamos lanzando comandos: **mucho cuidado con borrar cosas en el contexto equivocado!!**
