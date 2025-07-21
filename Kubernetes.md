@@ -1,7 +1,7 @@
 Para el cursado de Kubernetes, establecemos tres ambientes
 
 - Dev: en la propia máquina de los alumnos. Puede ser microk8s, minikube, etc. Por la simpleza en su instalación, no lo hemos desarrollado (todavía) aquí.
-- Staging: en el Proxmox del Grupo, que mantenemos en bunker4.perfeccion.ar
+- Staging: en el Proxmox del Grupo, que mantenemos en bunker4.perfeccion.ar - **este artículo está dedicado a este ambiente.**
 - Producción: en algún cluster que levantamos a demanda, y de a ratos con AWS (Javier) o Gcloud (Sergio)
 
 <div align="center">
@@ -18,7 +18,7 @@ Aquí puede la dirección http del PVE del Proxmox. Es decir, puede ver al "Hype
 
 Solicite acceso, si no lo tiene, a una versión limitada de este Dashboard, para poder acceder a su container.
 
-Además, 
+Además,
 
 - En (1) puede ver al master Kubernetes que hemos armado con microk8s. Como nota de color, es una VM liviana: así como Amazon tiene sus "AMI", nosotros, en lugar de utilizar una iso clásica, [usamos una imagen cloud mucho más liviana, generada por Lautaro Celedon](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#im%C3%A1genes-cloud-para-vm=
 - En (2) puede ver algunos containers de alumnos
@@ -68,9 +68,10 @@ No proporcionamos -salvo excepciones- accesos desde el modem de la escuela, dire
 
 - Un container nginx-proxy-manager para hostear dominios (virtualhost) y reenviar mediante ProxyForward el tráfico http a los containers de los alumnos. Vea el artículo [aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker).
 
-Así, un alumno puede tener sus dominios alumno.com.ar, alumno.duckdns.org, etc, hosteado en su container. Sirve para asombrar mamás y líderes técnicos durante entrevistas, por igual. 
+Así, un alumno puede tener sus dominios alumno.com.ar, alumno.duckdns.org, etc, hosteado en su container. Sirve para asombrar mamás y líderes técnicos durante entrevistas, por igual.
 
-- Un bastión donde el alumno se loguea, salta a su container, lo administra, protege, se auto hostea, se hace puentes, etc. Más detalles sobre como lo implementamos, [aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#el-basti%C3%B3n).  
+- Un bastión donde el alumno se loguea. No tiene casi ningún derecho ahí adentro. Solo lo usa para saltar o puentearse hacia su container.
+- En su container, el alumno lo administra, lo protege, se auto hostea, se hace puentes, etc. Es decir, **hace lo que quiera**, incluso escaneos de seguridad. El límete es no molestar a los demás estudiantes. Más detalles sobre como lo implementamos, [aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#el-basti%C3%B3n).
 
 Focalicémonos en el bastión. Para manejar esta técnica, se enseña en dos pasos
 
@@ -100,15 +101,13 @@ Su casa: Algo así como `C:\Users\juan>` (Powershell)
 El bastión: `[sergio@archlinux-bastion ~]$` (Sergio sin privilegios en el Bastión)
 El container: `sergio@sergio01:~$` (Sergio con plenos poderes en su container)
 
-c. Ahora el alumno debe proveerse el cliente Kubernetes **kubectl**. En el container de ejemplo, con Ubuntu, debido a que no tiene squashfs, no tiene posibilidad de usar el cómodo **snapd** para lanzar el clásico `snap install kubectl`. 
+c. Ahora el alumno debe proveerse el cliente Kubernetes **kubectl**. En el container de ejemplo, con Ubuntu, debido a que no tiene squashfs, no tiene posibilidad de usar el cómodo **snapd** para lanzar el clásico `snap install kubectl`.
 
 Sin embargo, en el sitio oficial, tenemos varios métodos muy fáciles de seguir, para varias distribuciones basadas en Debian, Redhat, SuSE, etc.
 
-Siguiendo las instrucciones en esa web, adentro del  container (no en el Bastión, ¡preste atención!), seguiremos algunas instrucciones:
+Seguiremos las instrucciones en esa web. Las ejecutaremos, adentro del container (no en el Bastión, ¡preste atención!). Atención a las versiones. Entre a esa dirección y chequee si han cambiado.
 
-Fuente: https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
-
-> Atención a las versiones. Entre a esa dirección y chequee si han cambiado.
+Resúmen, que no reemplaza la lectura de https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
 ```shell
 sudo apt-get update
@@ -137,6 +136,194 @@ sudo apt-get update
 sudo apt-get install -y kubectl
 ```
 
+## Conexión al cluster
+
+### El archivo de contexto
+
+Para conectarnos, necesitamos un *archivo de contextos* con el contexto del cluster del aula.
+
+ El administrador ha entrado al microk8s, y ha disparado esta orden
+
+    cap@master-mk8s:~$ microk8s config > config
+
+La consecuencia ha sido que el cluster ha generado un archivo `config` (sin extensión). Contiene todo lo necesario para conectarse, y tradicionalmente si situa en la carpeta ~/.kube/
+
+> Los Kubernetes contratados en los clouds (EKS, AKS, GKS, etc) también nos proveen un archivo `config` - de otra manera, no tenemos forma de conectarnos.
+
+Observe el contenido:
+
+![alt text](kubeconfig-file.png)
+
+- (1) Un nombre de contexto, por si el archivo `~/.kube/config` tiene varios contextos adentro, ej: Desarrollo, Producción, Staging
+- (2) El contexto por defecto hacia donde estamos lanzando comandos: **mucho cuidado con borrar cosas en el contexto equivocado!!**
+- (3) El servidor Master donde escucha la API Kubernetes. Modificaremos este valor más adelante.
+- (4) El usuario con permisos RBAC para conectarse al cluster - seremos generosos y le daremos por ahora, permisos de admin al alumno sobre todo el cluster. Si a alguien le borran sus containers, no hay problema: de seguro ha sido cuidadoso y tiene sus manifiestos y el backup de sus volúmenes a salvo.
+
+### El alumno conectándose al cluster
+
+Examinemos esta secuencia de pasos para conectarnos en su forma más primitiva al Microk8s: entramos al Bastión, y de ahí saltamos al container.
+
+![alt text](conexion-al-container-tras-pasar-por-bastion.png)
+
+
+El alumno recibe en forma privada el archivo `config` por parte de alguno de los administradores, y lo instala en su home, carpeta `~/.kube/` - es decir, lo pone en `~/.kube/config`
+
+Comprueba luego la conexión al cluster ejecutando cualquier comando. Ejemplo:
+
+![alt text](primera-conexion-usando-el-config-file.png)
+
+### Múltiples contextos: cuidados a tener cuenta
+
+#### Truco 1: varios config file
+
+Es normal que los Devops y SRE se conecten a multiples contextos todo el tiempo. Diariamente re deployan, escalan, destruyen y levantan pods y namespaces. Diariamente aplican configuraciones nuevas. ¿Cómo hacen para no confundirse, y lanzar un comando peligroso en el contexto equivocado?
+
+Hay varios trucos en Internet para ello. Puesto que se pueden tener muchos archivos de contexto, un truco simple es hacer mención explícita al contexto, asi
+
+    kubectl --kubeconfig .kube/config get nodes
+
+Por defecto, kubectl busca el contexto en `.kube/config` - pero podemos indicar otro archivo. Así, podemos tener varios archivos, ejemplo: `config.aula`, `config.aws`, `config.production`, etc
+
+#### Truco 2: Varios contextos en un solo archivo `config`
+
+Otro truco muy usado, es tener varios contextos en el mismo archivo `~/.kube/config`. Lo siguientes comandos nos permiten cambiar entre ellos
+
+- `kubectl config current-context`
+- `kubectl config get-contexts`
+- `kubectl config use-context`
+- `kubectl --context=microk8s get nodes` (lanzar una orden haciendo referencia explícita al contexto)
+
+![alt text](cambiar-manualmente-entre-contextos.png)
+
+Nuestro buen amigo, Pablo Fredrikson, en su video [Entendiendo KUBECONFIG y CONTEXTOS](https://youtu.be/zQ_6FNtUlnM?list=PLqRCtm0kbeHA5M_E_Anwu-vh4NWlgrOY_&t=154) tiene varios trucos para gestionar aún más agilmente los contextos,
+
+![alt text](pablo-contextos.png)
+
+## Túneles
+
+En lugar de conectarnos al Bastión, y luego a nuestro container para poder lanzar comandos kubectl, podemos lanzar comandos desde nuestro propio sistema operativo. Y además podemos usar KubeLens como wrapper de kubectl.
+
+Antes de conectarse con kubectl, conviene crear un primer túnel SSH.
+
+
+
+### Túnel SSH por consola
+
+Comenzamos instalando primero crear dos llaves, dos relaciones de confianza.
+
+a. Entre nuestra máquina y el Bastión
+b. Entre el Bastión y el Container
+
+En la siguiente captura de pantalla podemos ver el proceso:
+
+![alt text](llaves-para-el-bastion-y-el-container.png)
+
+1. Compruebo credenciales: me conecto, como ya habíamos hecho, al Bastión
+
+```shell
+ssh -p 10224 sergio@bunker4.perfeccion.ar
+```
+
+2. Salgo. Genero llaves si no las tengo, con `ssh-keygen -t ed25519` - las publico en el bastión, con:
+
+```shell
+ssh-copy-id -p 10224 sergio@bunker4.perfeccion.ar
+```
+
+3. Me conecto nuevamente al Bastión. Ahora no me pedirá contraseña
+
+```shell
+ssh -p 10224 sergio@bunker4.perfeccion.ar
+```
+
+4. Repito los pasos entre el Bastión y el Container: genero llaves en mi usuario del Bastión, si no las tuviera, con `ssh-keygen -t ed25519`
+5. Copio las llaves en el Container destino
+6. Me conecto, ya sin necesidad de contraseña, al Container
+
+Ya tengo todo listo. Antes de tunelear al kubectl, probemos conectarnos por ssh
+
+```shell
+ssh -v sergio@bunker4.perfeccion.ar -nN -p 10224 -L127.0.0.1:50000:10.10.153.2:22 sleep 3600
+```
+
+Este comando abrirá localmente un túnel entre un puerto local 50000 y el 22 (ssh) del container. Se quedará esperando 3600 segundos. Podemos cortarlo en cualquier momento con Ctrl + C
+
+Si ahora hacemos `ssh -p 50000 sergio@localhost` llegamos directo al Container. Pero el Container también nos pedirá contraseña: no hay relación transitiva aquí. Si B confía en A, y C confía en B, no implica que C confíe en A.
+
+De modo que enviamos nuestras llaves locales también al container, con `sh-copy-id -p 50000 sergio@localhost`
+
+![alt text](relacion-transitiva-solucion.png)
+
+### Túnel para el kubectl por consola
+
+Creamos un nuevo túnel
+
+```shell
+ssh -v sergio@bunker4.perfeccion.ar -nN -p 10224 -L127.0.0.1:50001:10.10.152.3:16443 sleep 3600
+```
+
+Como se puede ver, ha cambiado el destino final:
+
+- Ya no es el container 10.10.153.2 escuchando en el puerto 22
+- Sino que es el Master Microk8s 10.10.153.3 escuchando, como salía en el certificado ~/.kube/config, en el 16443
+- También cambiamos el puerto local: para no usar el 50000 que puede estar usado por el otro túnel, usamos 50001.
+
+Si hemos instalado `kubectl` en nuestra compu local, ya podríamos conectarnos al cluster. Pero hay que hacer dos pequeños hacks:
+
+- Nos traemos el archivo `~/.kube/config` que tenemos funcionando en nuestro container. Vamos a esta línea:
+
+    `server: https://10.10.152.3:16443`
+
+No, no la cambiamos, como creeríamos, por server: `https://localhost:50001` - resulta que los certificados que emite el master Microk8s no están firmados para ser usados desde localhost. El error sería
+
+    Unable to connect to the server: tls: failed to verify certificate: x509: certificate is valid for kubernetes, kubernetes.default, kubernetes.default.svc, kubernetes.default.svc.cluster, kubernetes.default.svc.cluster.local, not localhost
+
+Entonces, ponemos un nombre de dominio que no sea localhost.
+
+    server: https://kubernetes:50001
+
+¿Y adonde se encuentra ese host `kubernetes`? - pues gracias a un viejo truco, que consiste en interceptar la resolución DNS en el archivo `/etc/hosts` (o el archivo `C:\WINDOWS\SYSTEM32\DRIVERS\ETC\HOSTS` en Windows) podemos apuntar el host "`kubernetes`" hacia localhost. De modo que abrimos ese archivo, y ponemos
+
+    127.0.0.1 kubernetes
+
+Listo! - Los dos túneles pueden coexistir sin problemas
+
+![alt text](dos-tuneles.png)
+
+### Gestionar varios túneles
+
+Si ya hemos creado las llaves en los pasos anteriores, y anda todo bien, conviene utilizar algún gestor de túneles. Sobre todo cuando tenemos muchos ambientes o no queremos lanzar órdenes en ambientes sensibles.
+
+Para ello, en Linux todavía anda muy bien el viejo gSTM (Gnome SSH Tunnel Manager). En Archlinux es muy fácil instalarlo:
+
+![alt text](yay-gstm.png)
+
+Aquí podemos ver dos túneles en verde, activos, y uno apagado, en rojo. Ademas podemos ver abajo la instrucción que gSTM piensa lanzar, por si queremos corregirla.
+
+![alt text](gstm.png)
+
+Ejemplo de cómo configuré el tunnel por SSH al container:
+
+![alt text](gstm-tunnel-ssh.png)
+
+Ejemplo de cómo configuré el tunnel a la API del Microk8s
+
+![alt text](gstm-tunnel-al-microk8s.png)
+
+## Lens
+
+Ya podemos usar una interface avanzada para controlar nuestros clusters. Kubernetes Lens es la mas conocida. Un video de Pablo nuevamente nos cuenta sus apreciaciones: https://www.youtube.com/watch?v=DFMKcR4BqwM
+
+Ademas, hay dos productos basados en Kubernetes Lens que no requieren licencia: una es OpenLens, y la otra el FreeLens. Mirando en sus últimos commits en github, esta última está más actualizada.
+
+Si se tiene Garuda, Manjaro, o cualquier distro basada en Archlinux, probar cualquiera de las tres es muy fácil.
+
+![alt text](sabores-de-lens.png)
+
+FreeLens corriendo:
+
+![alt text](freelens.png)
+
+# TODO: mandar al terminator este comando, mostrar captura de pantalla, mostrar algún truco con variables de entorno para switchear en forma segura de contexto
+
 https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
-
-
