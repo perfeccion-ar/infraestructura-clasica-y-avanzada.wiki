@@ -42,7 +42,7 @@ Por si usted quisiera repetir nuestros pasos (en su propio Debian Proxmox), de n
 
 Creamos un CT (Container)
 
-<img width="1439" height="265" alt="image" src="https://github.com/user-attachments/assets/7fab688c-7d18-4fa5-8883-f8f5c562ed51" />
+<img alt="image" src="https://github.com/user-attachments/assets/7fab688c-7d18-4fa5-8883-f8f5c562ed51" />
 
 <img width="712" height="280" alt="image" src="https://github.com/user-attachments/assets/a4b49109-2bfe-4c6e-b8f2-ef9e956b32ac" />
 
@@ -322,7 +322,7 @@ Si se tiene Garuda, Manjaro, o cualquier distro basada en Archlinux, probar cual
 
 FreeLens corriendo:
 
-<img width="1700" height="880" alt="image" src="https://github.com/user-attachments/assets/c9a7481a-37d8-4706-80a0-e39fa4e05316" />
+<img alt="image" src="https://github.com/user-attachments/assets/c9a7481a-37d8-4706-80a0-e39fa4e05316" />
 
 # TODO: mandar al terminator este comando, mostrar captura de pantalla, mostrar algún truco con variables de entorno para switchear en forma segura de contexto
 
