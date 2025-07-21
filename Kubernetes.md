@@ -325,3 +325,4 @@ FreeLens corriendo:
 
 <img alt="image" src="https://github.com/user-attachments/assets/84e36f1d-b284-405e-a5ef-0a9df3f9fb44" />
 
+<img alt="image" src="https://github.com/user-attachments/assets/93465373-63c2-4a50-9741-0e51920c0667" />
