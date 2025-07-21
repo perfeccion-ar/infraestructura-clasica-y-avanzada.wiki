@@ -204,8 +204,6 @@ En lugar de conectarnos al Bastión, y luego a nuestro container para poder lanz
 
 Antes de conectarse con kubectl, conviene crear un primer túnel SSH.
 
-
-
 ### Túnel SSH por consola
 
 Comenzamos instalando primero crear dos llaves, dos relaciones de confianza.
@@ -289,6 +287,9 @@ Listo! - Los dos túneles pueden coexistir sin problemas
 
 <img width="858" height="537" alt="image" src="https://github.com/user-attachments/assets/7d8677ba-200f-44ab-9528-febf5e9ca3f5" />
 
+Tip: una vez que los comandos me funcionan sin errores de sintaxis, tiendo a dejarlos listos para lanzar en Terminator
+
+<img width="1207" height="959" alt="image" src="https://github.com/user-attachments/assets/8d77a08b-2035-4874-96f6-9fb41f9f7f35" />
 
 ### Gestionar varios túneles
 
