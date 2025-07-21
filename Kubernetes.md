@@ -196,7 +196,7 @@ Otro truco muy usado, es tener varios contextos en el mismo archivo `~/.kube/con
 
 Nuestro buen amigo, Pablo Fredrikson, en su video [Entendiendo KUBECONFIG y CONTEXTOS](https://youtu.be/zQ_6FNtUlnM?list=PLqRCtm0kbeHA5M_E_Anwu-vh4NWlgrOY_&t=154) tiene varios trucos para gestionar aún más agilmente los contextos,
 
-<img width="1524" height="842" alt="image" src="https://github.com/user-attachments/assets/5532cd98-df2c-4c59-9049-c71d9458a52f" />
+<img alt="image" src="https://github.com/user-attachments/assets/5532cd98-df2c-4c59-9049-c71d9458a52f" />
 
 ## Túneles
 
