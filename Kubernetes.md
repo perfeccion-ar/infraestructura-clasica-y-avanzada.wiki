@@ -289,7 +289,7 @@ Listo! - Los dos túneles pueden coexistir sin problemas
 
 Tip: una vez que los comandos me funcionan sin errores de sintaxis, tiendo a dejarlos listos para lanzar [bajo algún script, tipo tunel.sh](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh), o bajo Terminator
 
-<img width="1207" height="959" alt="image" src="https://github.com/user-attachments/assets/8d77a08b-2035-4874-96f6-9fb41f9f7f35" />
+<img alt="image" src="https://github.com/user-attachments/assets/8d77a08b-2035-4874-96f6-9fb41f9f7f35" />
 
 ### Gestionar varios túneles
 
