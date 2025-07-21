@@ -287,7 +287,7 @@ Listo! - Los dos túneles pueden coexistir sin problemas
 
 <img width="858" height="537" alt="image" src="https://github.com/user-attachments/assets/7d8677ba-200f-44ab-9528-febf5e9ca3f5" />
 
-Tip: una vez que los comandos me funcionan sin errores de sintaxis, tiendo a dejarlos listos para lanzar en Terminator
+Tip: una vez que los comandos me funcionan sin errores de sintaxis, tiendo a dejarlos listos para lanzar [bajo algún script, tipo tunel.sh](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh), o bajo Terminator
 
 <img width="1207" height="959" alt="image" src="https://github.com/user-attachments/assets/8d77a08b-2035-4874-96f6-9fb41f9f7f35" />
 
@@ -325,6 +325,3 @@ FreeLens corriendo:
 
 <img alt="image" src="https://github.com/user-attachments/assets/c9a7481a-37d8-4706-80a0-e39fa4e05316" />
 
-# TODO: mandar al terminator este comando, mostrar captura de pantalla, mostrar algún truco con variables de entorno para switchear en forma segura de contexto
-
-https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
