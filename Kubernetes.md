@@ -323,5 +323,5 @@ Si se tiene Garuda, Manjaro, o cualquier distro basada en Archlinux, probar cual
 
 FreeLens corriendo:
 
-<img alt="image" src="https://github.com/user-attachments/assets/c9a7481a-37d8-4706-80a0-e39fa4e05316" />
+<img alt="image" src="https://github.com/user-attachments/assets/84e36f1d-b284-405e-a5ef-0a9df3f9fb44" />
 
