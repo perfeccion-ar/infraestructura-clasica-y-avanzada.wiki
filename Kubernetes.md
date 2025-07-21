@@ -32,7 +32,7 @@ Entendiendo esto, el alumno accederá con kubectl a la API de nuestro Master Mic
 
 2. Desde su casa, mediante el túnel. También mediante kubectl, o mediante alguna herramienta gráfica como KubeLens
 
-<img width="1400" height="853" alt="image" src="https://github.com/user-attachments/assets/aba516c0-5081-4b03-9501-10da1565b5ce" />
+<img alt="image" src="https://github.com/user-attachments/assets/aba516c0-5081-4b03-9501-10da1565b5ce" />
 
 ## Acceso al Microk8s desde el container
 
