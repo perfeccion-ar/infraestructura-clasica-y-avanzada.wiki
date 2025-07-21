@@ -163,14 +163,13 @@ Observe el contenido:
 
 Examinemos esta secuencia de pasos para conectarnos en su forma más primitiva al Microk8s: entramos al Bastión, y de ahí saltamos al container.
 
-![alt text](conexion-al-container-tras-pasar-por-bastion.png)
-
+<img width="845" height="616" alt="image" src="https://github.com/user-attachments/assets/fcd463e9-bebf-4e05-ba11-689765cf20b0" />
 
 El alumno recibe en forma privada el archivo `config` por parte de alguno de los administradores, y lo instala en su home, carpeta `~/.kube/` - es decir, lo pone en `~/.kube/config`
 
 Comprueba luego la conexión al cluster ejecutando cualquier comando. Ejemplo:
 
-![alt text](primera-conexion-usando-el-config-file.png)
+<img width="592" height="139" alt="image" src="https://github.com/user-attachments/assets/93faec34-e6be-46ac-b5ab-2c1360e14dcd" />
 
 ### Múltiples contextos: cuidados a tener cuenta
 
@@ -193,11 +192,11 @@ Otro truco muy usado, es tener varios contextos en el mismo archivo `~/.kube/con
 - `kubectl config use-context`
 - `kubectl --context=microk8s get nodes` (lanzar una orden haciendo referencia explícita al contexto)
 
-![alt text](cambiar-manualmente-entre-contextos.png)
+<img width="857" height="881" alt="image" src="https://github.com/user-attachments/assets/c73147c8-3cbb-474c-aebd-30929b6d4cfc" />
 
 Nuestro buen amigo, Pablo Fredrikson, en su video [Entendiendo KUBECONFIG y CONTEXTOS](https://youtu.be/zQ_6FNtUlnM?list=PLqRCtm0kbeHA5M_E_Anwu-vh4NWlgrOY_&t=154) tiene varios trucos para gestionar aún más agilmente los contextos,
 
-![alt text](pablo-contextos.png)
+<img width="1524" height="842" alt="image" src="https://github.com/user-attachments/assets/5532cd98-df2c-4c59-9049-c71d9458a52f" />
 
 ## Túneles
 
@@ -216,7 +215,7 @@ b. Entre el Bastión y el Container
 
 En la siguiente captura de pantalla podemos ver el proceso:
 
-![alt text](llaves-para-el-bastion-y-el-container.png)
+<img width="826" height="1314" alt="image" src="https://github.com/user-attachments/assets/404d27c9-cbe2-4c4d-a12b-d9592eea112d" />
 
 1. Compruebo credenciales: me conecto, como ya habíamos hecho, al Bastión
 
@@ -252,7 +251,7 @@ Si ahora hacemos `ssh -p 50000 sergio@localhost` llegamos directo al Container. 
 
 De modo que enviamos nuestras llaves locales también al container, con `sh-copy-id -p 50000 sergio@localhost`
 
-![alt text](relacion-transitiva-solucion.png)
+<img width="782" height="743" alt="image" src="https://github.com/user-attachments/assets/d098daff-e107-433e-a141-22bdd37391fa" />
 
 ### Túnel para el kubectl por consola
 
@@ -288,7 +287,8 @@ Entonces, ponemos un nombre de dominio que no sea localhost.
 
 Listo! - Los dos túneles pueden coexistir sin problemas
 
-![alt text](dos-tuneles.png)
+<img width="858" height="537" alt="image" src="https://github.com/user-attachments/assets/7d8677ba-200f-44ab-9528-febf5e9ca3f5" />
+
 
 ### Gestionar varios túneles
 
@@ -296,19 +296,19 @@ Si ya hemos creado las llaves en los pasos anteriores, y anda todo bien, convien
 
 Para ello, en Linux todavía anda muy bien el viejo gSTM (Gnome SSH Tunnel Manager). En Archlinux es muy fácil instalarlo:
 
-![alt text](yay-gstm.png)
+<img width="403" height="201" alt="image" src="https://github.com/user-attachments/assets/8f3dfa87-8392-49c7-a530-ba6888b4bc45" />
 
 Aquí podemos ver dos túneles en verde, activos, y uno apagado, en rojo. Ademas podemos ver abajo la instrucción que gSTM piensa lanzar, por si queremos corregirla.
 
-![alt text](gstm.png)
+<img width="800" height="434" alt="image" src="https://github.com/user-attachments/assets/1702127c-cac4-4d0d-b497-532b3364bc38" />
 
 Ejemplo de cómo configuré el tunnel por SSH al container:
 
-![alt text](gstm-tunnel-ssh.png)
+<img width="726" height="603" alt="image" src="https://github.com/user-attachments/assets/4c289e1c-ced4-4422-ac2a-db2d68e495bd" />
 
 Ejemplo de cómo configuré el tunnel a la API del Microk8s
 
-![alt text](gstm-tunnel-al-microk8s.png)
+<img width="726" height="603" alt="image" src="https://github.com/user-attachments/assets/6e33e52c-94f6-40fb-a5fb-aa14f2c399e0" />
 
 ## Lens
 
@@ -318,11 +318,11 @@ Ademas, hay dos productos basados en Kubernetes Lens que no requieren licencia: 
 
 Si se tiene Garuda, Manjaro, o cualquier distro basada en Archlinux, probar cualquiera de las tres es muy fácil.
 
-![alt text](sabores-de-lens.png)
+<img width="414" height="239" alt="image" src="https://github.com/user-attachments/assets/df22b3df-b388-46d7-a034-3827cc2c5dfa" />
 
 FreeLens corriendo:
 
-![alt text](freelens.png)
+<img width="1700" height="880" alt="image" src="https://github.com/user-attachments/assets/c9a7481a-37d8-4706-80a0-e39fa4e05316" />
 
 # TODO: mandar al terminator este comando, mostrar captura de pantalla, mostrar algún truco con variables de entorno para switchear en forma segura de contexto
 
