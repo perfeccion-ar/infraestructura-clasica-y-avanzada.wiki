@@ -1,3 +1,5 @@
+> Explicación de este artículo, en vídeo: https://www.youtube.com/watch?v=R7wTeHts8Qg
+
 Para el cursado de Kubernetes, establecemos tres ambientes
 
 - Dev: en la propia máquina de los alumnos. Puede ser microk8s, minikube, etc. Por la simpleza en su instalación, no lo hemos desarrollado (todavía) aquí.
