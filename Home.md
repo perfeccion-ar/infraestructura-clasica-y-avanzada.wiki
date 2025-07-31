@@ -30,7 +30,7 @@ La idea es que vaya adelantando lo básico, y que  practique con nosotros lo que
 
 ## Cursado
 
-Comenzamos aproximadamente en Marzo de cada año, y nos reunimos presencialmente y online dos veces, cada dos o tres semanas, según disponibilidad de los miembros.
+Comenzamos aproximadamente en Agosto de cada año, y nos reunimos presencialmente y online dos veces, cada dos o tres semanas, según disponibilidad de los miembros.
 
 Durante los encuentros aprendemos a crear nuestros propios ambientes, a instalar servidores caseros, VPS y Cloud. Instalamos servicios, los automatizamos con Python y Bash, y los administramos:
 
