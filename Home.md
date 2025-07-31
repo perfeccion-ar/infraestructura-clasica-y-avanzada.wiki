@@ -30,10 +30,11 @@ La idea es que vaya adelantando lo básico, y que  practique con nosotros lo que
 
 ## Cursado
 
-Comenzamos aproximadamente en Agosto de cada año, y nos reunimos presencialmente y online dos veces, cada dos o tres semanas, según disponibilidad de los miembros.
+Nos reunimos una vez por semana online, y otra vez por semana presencialmente, según disponibilidad de los miembros. El cursado dura aproximadamente un año y medio. En Agosto de 2025 debería comenzar una nueva comisión.
 
-Durante los encuentros aprendemos a crear nuestros propios ambientes, a instalar servidores caseros, VPS y Cloud. Instalamos servicios, los automatizamos con Python y Bash, y los administramos:
+Durante los encuentros aprendemos a crear nuestros propios ambientes, a instalar servidores caseros, VPS y Cloud. Hacemos, en definitiva, autohosting. También instalamos servicios, los automatizamos con Python y Bash, y los administramos:
 
+- Entrevista contando lo que hacemos: https://www.youtube.com/watch?v=DBK5ASmBQvw
 - Presentación en [CafeDev 16-05-2024](https://www.eventbrite.com.ar/e/devcafe-mendoza-tickets-861261685887)  - [Click aquí para acceder a las diapositivas](https://docs.google.com/presentation/d/1ZV_O8MCMwJ0S8QLnJKu9B0a1M6-1VF-P0iYpzX--Lr4/edit?usp=sharing)
 - Presentación en [Andes Tech Festival 10-10-2024](https://www.eventbrite.com.ar/e/andes-tech-festival-tickets-1022681597187?aff=ebdssbdestsearch) - [Click aquí para acceder a las diapositivas](https://docs.google.com/presentation/d/1B9JpC7eAKHpGicATZOaPUS5fOfBhiTnC/edit?usp=sharing&ouid=109031625076744985252&rtpof=true&sd=true)
 
