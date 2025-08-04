@@ -258,7 +258,7 @@ De modo que enviamos nuestras llaves locales también al container, con `sh-copy
 Creamos un nuevo túnel
 
 ```shell
-ssh -v sergio@bunker4.perfeccion.ar -nN -p 10224 -L127.0.0.1:50001:10.10.152.3:16443 sleep 3600
+ssh -v sergio@bunker4.perfeccion.ar -nN -p 10224 -L127.0.0.1:50001:10.10.152.2:16443 sleep 3600
 ```
 
 Como se puede ver, ha cambiado el destino final:
@@ -271,7 +271,7 @@ Si hemos instalado `kubectl` en nuestra compu local, ya podríamos conectarnos a
 
 - Nos traemos el archivo `~/.kube/config` que tenemos funcionando en nuestro container. Vamos a esta línea:
 
-    `server: https://10.10.152.3:16443`
+    `server: https://10.10.152.2:16443`
 
 No, no la cambiamos, como creeríamos, por server: `https://localhost:50001` - resulta que los certificados que emite el master Microk8s no están firmados para ser usados desde localhost. El error sería
 
