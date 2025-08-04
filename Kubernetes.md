@@ -301,9 +301,9 @@ Para ello, en Linux todavía anda muy bien el viejo gSTM (Gnome SSH Tunnel Manag
 
 <img width="403" height="201" alt="image" src="https://github.com/user-attachments/assets/8f3dfa87-8392-49c7-a530-ba6888b4bc45" />
 
-Aquí podemos ver dos túneles en verde, activos, y uno apagado, en rojo. Ademas podemos ver abajo la instrucción que gSTM piensa lanzar, por si queremos corregirla.
+Aquí podemos ver el túnel hacia el Microk8s, activo, en verde. Ademas podemos ver abajo la instrucción que gSTM piensa lanzar, por si queremos corregirla o probarla lanzandola manualmente.
 
-<img width="800" height="434" alt="image" src="https://github.com/user-attachments/assets/1702127c-cac4-4d0d-b497-532b3364bc38" />
+<img width="748" height="1116" alt="image" src="https://github.com/user-attachments/assets/a2a7b834-ccad-438f-9803-7bf63aadefe6" />
 
 Ejemplo de cómo configuré el tunnel por SSH al container:
 
