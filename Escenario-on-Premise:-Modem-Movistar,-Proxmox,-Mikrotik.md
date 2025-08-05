@@ -27,13 +27,22 @@ Luego, aplicar scripts de aquí - https://community-scripts.github.io/ProxmoxVE/
 - En containers
   - `pct list`
   - `pct enter <numero de container>`
+  - Para que el container no pida contraseña (atacharse) - es decir:
 
-- En VMs
+<img width="658" height="250" alt="image" src="https://github.com/user-attachments/assets/71cdb0bf-0661-4cdb-94ef-866dccf7d3a6" />
+
+... activar Console mode como *shell*
+
+<img width="432" height="399" alt="image" src="https://github.com/user-attachments/assets/cb8a1839-85a9-49df-949c-b6f37d8e3f46" />
+
+
+
+## Cómo tomar consola en VMs
   - Detener VM
   - `qm set 102 -serial0 socket` - se puede hacer desde el GUI
   - Arrancar VM
   - `qm terminal 102`
-  - Un enter de más
+  - Un enter de más - esto a veces confunde.
   - Pedirá usuario y contraseña. Usar los definidos en la plantilla.
 
 ### Errores conocidos en Proxmox
