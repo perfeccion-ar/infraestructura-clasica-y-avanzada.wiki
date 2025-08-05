@@ -25,9 +25,10 @@ Luego, aplicar scripts de aquí - https://community-scripts.github.io/ProxmoxVE/
 ## Cómo tomar consola desde la terminal del Proxmox
 
 - En containers
-  - `pct list`
-  - `pct enter <numero de container>`
-  - Para que el container no pida contraseña (atacharse) - es decir:
+  - Desde el shell del Proxmox
+    - `pct list`
+    - `pct enter <numero de container>`
+  - Desde el PVE (Proxmox Virtual Environment, el Hypervisor), y para que que el container no pida contraseña (atacharse) - es decir:
 
 <img width="658" height="250" alt="image" src="https://github.com/user-attachments/assets/71cdb0bf-0661-4cdb-94ef-866dccf7d3a6" />
 
