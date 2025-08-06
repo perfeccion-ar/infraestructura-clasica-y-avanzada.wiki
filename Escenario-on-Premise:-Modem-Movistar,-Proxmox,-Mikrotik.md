@@ -218,6 +218,52 @@ Por lo tanto, lo que hice allí fue
 
 ![image](https://github.com/user-attachments/assets/6d298950-98a0-44fe-b530-1d2e338cf96d)
 
+## Visual Studio Code
+
+Se puede acceder al container cómodamente desde un Visual Studio Code 
+
+Opción uno: crear un tunel y desplegarse usando el plugin SSH (desarrollar)
+Opción dos: si tiene una compu con pocos recursos, quizas convenga levantar un Visual Code Server en el container, y consumirlo con un navegador desde su computadora
+
+Para el segundo caso, los pasos consisten en loguearse al container (creando un túnel ssh), o pasando por el bastión, y luego saltando al container.
+
+Una vez adentro del container, invocar estos comandos con un usuario (no usar root):
+
+```shell
+sudo apt update
+sudo apt upgrade -y
+curl -fsSL https://code-server.dev/install.sh | sh
+```
+
+Crear el directorio de configuración:
+
+```shell
+mkdir -p ~/.config/code-server
+```
+
+Crear el archivo de configuración:
+
+```shell
+vim ~/.config/code-server/config.yaml
+```
+
+Añadir la siguiente configuración al archivo:
+
+```yaml
+bind-addr: 127.0.0.1:8080
+auth: password
+password: TU_CONTRASEÑA_SEGURA
+```
+
+Ejecutar
+
+```shell
+sudo systemctl daemon-reload
+sudo systemctl enable --now code-server.service
+sudo systemctl status code-server
+```
+
+Ahora solo resta hacerse un tunel hacia el puerto 8080 del container, y entrar en el navegador local como http://localhost:Puerto_local
 
 
 ## To Do
