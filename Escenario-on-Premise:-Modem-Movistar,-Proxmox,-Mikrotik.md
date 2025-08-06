@@ -163,6 +163,8 @@ Ejemplo de túnel que debería el alumno adaptar a sus necesidades:
 
 https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/scripts/tunel.sh
 
+Si para generar sus túneles, en lugar de un script desea entrar con un amigable gestionador de túneles, [siga este link](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#gestionar-varios-t%C3%BAneles): 
+
 ## Idea original de los túneles del Bastión
 
 La idea del Bastión la pude ver en una de las empresas para las cuales trabajé. Ellos usaban Gcloud, pero el ejemplo igual nos sirve para nuestro túnel. Los usuarios administradores (Devops, SRE, Infra, etc) se conectan desde ips dinámicas, domiciliarias. Y llegan "solo" hasta sus containers o hasta los servicios contratados (Kubernetes, MySQL, etc)
