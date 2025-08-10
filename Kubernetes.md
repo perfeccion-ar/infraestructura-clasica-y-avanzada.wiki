@@ -324,3 +324,7 @@ FreeLens corriendo:
 Observabilidad:
 
 Requiere de correr `microk8s enable observability` en la VM con Microk8s. Luego, FreeLens simplemente encontrará al Prometheus.
+
+## Manifiestos
+
+Favor de concentrar los manifiestos [en este repositorio](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s). Solicite acceso a sergio@eim.esc.edu.ar si desea hacer un pull request, o forkee.
