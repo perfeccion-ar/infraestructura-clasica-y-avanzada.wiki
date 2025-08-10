@@ -313,7 +313,7 @@ Si ya tenemos seteado el túnel, y el archivo host, podemos simplemente usar k9s
 
 Una vez instalado, pulse 0 (cero) para ver todo los namespaces:
 
-<img width="1446" height="810" alt="image" src="https://github.com/user-attachments/assets/72f7a6a1-7db2-44c0-b653-5e8beb99eb93" />
+<img width="1454" height="687" alt="image" src="https://github.com/user-attachments/assets/499ca408-85f6-4d76-a308-e3194d87af2e" />
 
 
 ### Lens
