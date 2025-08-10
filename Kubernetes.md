@@ -305,9 +305,20 @@ Aquí podemos ver el túnel hacia la API del Microk8s, activo, en verde. Ademas 
 
 <img width="748" height="1116" alt="image" src="https://github.com/user-attachments/assets/a2a7b834-ccad-438f-9803-7bf63aadefe6" />
 
-## Lens
+## Interfaces interactivas para administrar y monitorear Kubernetes
 
-Ya podemos usar una interface avanzada para controlar nuestros clusters. Kubernetes Lens es la mas conocida. Un video de Pablo nuevamente nos cuenta sus apreciaciones: https://www.youtube.com/watch?v=DFMKcR4BqwM
+### K9s
+
+Si ya tenemos seteado el túnel, y el archivo host, podemos simplemente usar k9s. En Archlinux se instala con yay k9s
+
+Una vez instalado, pulse 0 (cero) para ver todo los namespaces:
+
+<img width="1446" height="810" alt="image" src="https://github.com/user-attachments/assets/72f7a6a1-7db2-44c0-b653-5e8beb99eb93" />
+
+
+### Lens
+
+Una herramientas mas completa es Kubernetes Lens. Un video de Pablo nuevamente nos cuenta sus apreciaciones: https://www.youtube.com/watch?v=DFMKcR4BqwM
 
 Ademas, hay dos productos basados en Kubernetes Lens que no requieren licencia: una es OpenLens, y la otra el FreeLens. Mirando en sus últimos commits en github, esta última está más actualizada.
 
