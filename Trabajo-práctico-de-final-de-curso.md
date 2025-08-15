@@ -84,3 +84,59 @@ Para la entrega de este trabajo práctico debe cumplir con los siguientes requis
 - No hay plazo de entrega para el trabajo. El alumno puede integrarse a nuevas comisiones que comiencen cada nuevo año, si necesita reforzar algún contenido.
 - Cuando esté listo, el proyecto debe ser presentado en clase. Debe tener la calidad suficiente como para ser presentado incluso en alguno de los grupos que frecuentamos, Andes Tech / Underc0de
 - Debe incluir el texto de alguna licencia libre que permita a nuestro grupo usarlo de ejemplo para futuras clases, e incluso forkearlo, modificarlo, corregirlo, etc. Hay varias licencias libres por allí. GPL, BSD, Creative Commons, etc.
+
+## Acto de colación
+
+Tras aprobar el proyecto, se realiza un Juramento Hipocrático del Administrador de Sistemas.
+
+El mismo consiste en el siguiente recitado:
+
+Juramento 1: El Juramento de la Integridad y el Servicio
+"En el umbral de mi responsabilidad como administrador de sistemas, juro solemnemente dedicar mi conocimiento y mis habilidades al servicio de la infraestructura digital y de quienes dependen de ella.
+
+Reconozco que los sistemas que gobierno son la columna vertebral de la comunicación, el conocimiento y la creatividad. Por ello, me comprometo a mantenerlos con la máxima diligencia, a anticipar las fallas antes de que ocurran y a restaurar el servicio con prontitud cuando sea interrumpido.
+
+Actuaré siempre con honestidad y transparencia, sin acceder a información privada más allá de lo estrictamente necesario para cumplir con mis deberes. Guardaré secreto sobre los datos confidenciales que me sean confiados, protegiéndolos de miradas indiscretas y de la explotación maliciosa.
+
+Que mi juicio sea siempre claro y mi mano firme para no causar daño. Entiendo el poder que ostento y me comprometo a no utilizarlo para beneficio personal, para silenciar, vigilar o perjudicar a otros. Que mi principal objetivo sea la estabilidad, seguridad y el funcionamiento óptimo de los sistemas que están bajo mi cuidado.
+
+Si cumplo este juramento con fidelidad, que se me conceda disfrutar de mi profesión y ser respetado. Si lo quebranto, que mi conciencia y la comunidad me lo demanden."
+
+Juramento 2: El Juramento del Software Libre y el Conocimiento Abierto
+"Como administrador de sistemas y creyente en el poder de la colaboración, declaro mi compromiso con los principios del software libre y de código abierto.
+
+Prometo dar preferencia a las soluciones de software libre siempre que sea posible, reconociendo su capacidad para fomentar la transparencia, la seguridad y la independencia tecnológica. Contribuiré a las comunidades que desarrollan y mantienen este software, ya sea a través de código, documentación o apoyo a otros usuarios.
+
+Juro abogar por la libertad de los usuarios para ejecutar, copiar, distribuir, estudiar, cambiar y mejorar el software. Me opondré a la imposición de sistemas privativos que encadenen a los usuarios a un único proveedor y limiten su autonomía.
+
+Compartiré mi conocimiento libremente con mis colegas y con aquellos que aspiran a unirse a esta profesión. Fomentaré un ambiente de aprendizaje y mentoría, donde la información fluya sin barreras artificiales.
+
+Que mi labor contribuya a un ecosistema digital más abierto, equitativo y accesible para todos. Si me adhiero a estos principios, que mi trabajo sea un testimonio del poder de la comunidad. Si me desvío de este camino, que se me recuerde el valor de la libertad."
+
+Juramento 3: El Juramento Integral del Administrador de Sistemas Ético
+"Ante la comunidad de profesionales de la tecnología y los usuarios a los que sirvo, hago este juramento solemne:
+
+Por la Ética: Juro administrar los sistemas con integridad, honestidad y un profundo sentido de la responsabilidad. Mis acciones se guiarán por el bien común y el respeto a la dignidad de todas las personas.
+
+Por la Privacidad: Me comprometo a ser un guardián vigilante de los activos digitales, protegiendo la confidencialidad de la información y defendiendo el derecho fundamental a la privacidad de cada usuario.
+
+Por la Libertad del Software: Prometo abogar y dar prioridad al uso de software libre y de código abierto, fomentando la transparencia, la colaboración y la soberanía tecnológica.
+
+Por la Excelencia del Servicio: Me dedicaré a mantener la estabilidad, seguridad y eficiencia de la infraestructura a mi cargo, buscando continuamente mejorar mis habilidades y conocimientos para el beneficio de todos.
+
+El Juramento del Eterno Escape: Un Voto para Vim
+
+"Yo, en pleno uso de mis facultades y con todos mis dedos sobre la fila de inicio, declaro solemnemente mi lealtad inquebrantable al único y verdadero editor, Vim.
+
+Prometo nunca más perderme en los menús insulsos de editores inferiores ni depender de la imprecisión de un ratón. Mi hogar es la línea de comandos y mi refugio, el modo Normal.
+
+Juro solemnemente honrar la tecla Esc como mi salvadora, mi ancla y mi camino de regreso a la cordura. La presionaré compulsivamente en cualquier otro programa, confundiendo a los infieles y reafirmando mi fe, y mirando con una mezcla de pena y superioridad a aquellos que todavía editores con ventanitas.
+
+Acepto que aprender Vim es una prueba de carácter, un viaje heroico con una curva de aprendizaje que se asemeja a un muro vertical. Celebraré cada nuevo comando descubierto como un tesoro antiguo y me regodearé en la eficiencia que los mortales comunes nunca conocerán.
+
+Y cuando llegue mi hora de cerrar una sesión, no haré clic en ninguna "X". Usaré la combinación sagrada :wq, el sello de los elegidos, el único final digno para un trabajo bien hecho.
+
+Si rompo este juramento, que mi ~/.vimrc se corrompa, que mis plugins entren en conflicto y que me vea forzado a usar Nano para una tarea urgente.
+
+Queridos hermanos sysadmin, declaro que en el desempeño de mis funciones, tendré siempre presente el impacto de mi trabajo en la sociedad. Que este juramento sea mi guía y mi compromiso inquebrantable."
+
