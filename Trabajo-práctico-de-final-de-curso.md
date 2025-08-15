@@ -105,7 +105,7 @@ _Si cumplo este juramento con fidelidad, que se me conceda disfrutar de mi profe
 _Juramento 2: El Juramento del Software Libre y el Conocimiento Abierto_
 _"Como administrador de sistemas y creyente en el poder de la colaboración, declaro mi compromiso con los principios del software libre y de código abierto._
 
-_Prometo dar preferencia a las soluciones de software libre siempre que sea posible, reconociendo su capacidad para fomentar la transparencia, la seguridad y la independencia tecnológica. Contribuiré a las comunidades que desarrollan y mantienen este software, ya sea a través de código, documentación o apoyo a otros usuarios._
+_Prometo dar preferencia a las soluciones de software libre siempre que sea posible, reconociendo su capacidad para fomentar la transparencia, la seguridad y la independencia tecnológica. Contribuiré a las comunidades que desarrollan y mantienen este software, ya sea a través de código, documentación o dando apoyo a otros usuarios._
 
 _Juro abogar por la libertad de los usuarios para ejecutar, copiar, distribuir, estudiar, cambiar y mejorar el software. Me opondré a la imposición de sistemas privativos que encadenen a los usuarios a un único proveedor y limiten su autonomía._
 
