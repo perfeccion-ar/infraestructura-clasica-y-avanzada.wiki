@@ -100,6 +100,10 @@ source ~/.bashrc
 bashrc ./tonto_script_se_mas_divertido.bash
 ```
 
+Ademas, por si tuviéramos que correr un script como root:
+
+    sudo cp ~/.bashdbinit /root
+
 ## Uso
 
 
