@@ -100,14 +100,12 @@ source ~/.bashrc
 bashrc ./tonto_script_se_mas_divertido.bash
 ```
 
-Ademas, por si tuviéramos que correr un script como root:
+> Nota: Si tuviéramos que correr un script con sudo, no podremos "ver" desde nuestro usuario las variables de entorno del root, de modo que lo corremos así:
 
-    sudo cp ~/.bashdbinit /root
-
-## Uso
+sudo bashdb -x ~/.bashdbinit ./tonto_script_se_mas_divertido.bash
 
 
-Control de flujo
+## Control de flujo
 
 ```shell
 n       - next
