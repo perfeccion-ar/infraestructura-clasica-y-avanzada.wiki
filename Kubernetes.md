@@ -340,6 +340,10 @@ Requiere de correr `microk8s enable observability` en la VM con Microk8s. Luego,
 
 Favor de concentrar los manifiestos [en este repositorio](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s). 
 
+Ejemplo en vídeo de como desplegar los manifiestos, en https://youtu.be/G4JCWvqwCP4
+
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/3ecd9c8c-1219-4034-a843-c40c2a7b1d73" />
+
 Si desea colaborar con un pull request, solicite permisos en este repositorio a sergio@eim.esc.edu.ar, o forkee.
 
 ## TODO
