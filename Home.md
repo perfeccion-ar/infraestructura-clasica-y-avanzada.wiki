@@ -37,6 +37,7 @@ Durante los encuentros aprendemos a crear nuestros propios ambientes, a instalar
 - Entrevista contando lo que hacemos: https://www.youtube.com/watch?v=DBK5ASmBQvw
 - Presentación en [CafeDev 16-05-2024](https://www.eventbrite.com.ar/e/devcafe-mendoza-tickets-861261685887)  - [Click aquí para acceder a las diapositivas](https://docs.google.com/presentation/d/1ZV_O8MCMwJ0S8QLnJKu9B0a1M6-1VF-P0iYpzX--Lr4/edit?usp=sharing)
 - Presentación en [Andes Tech Festival 10-10-2024](https://www.eventbrite.com.ar/e/andes-tech-festival-tickets-1022681597187?aff=ebdssbdestsearch) - [Click aquí para acceder a las diapositivas](https://docs.google.com/presentation/d/1B9JpC7eAKHpGicATZOaPUS5fOfBhiTnC/edit?usp=sharing&ouid=109031625076744985252&rtpof=true&sd=true)
+- [Taller en Underc0de Day 06-09-2025](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Taller-en-Underc0de-Day-06%E2%80%9009%E2%80%902025)
 
 En pocas palabras, vemos lo necesario para convertirnos en SysAdmin Linux, Devops Juniors. Sentamos además las bases de Seguridad, DBA, Networking, Programación y Automatización. No hacemos Hacking Ético, pero usamos varias de sus herramientas para detectar problemas en los servicios y posibles vulnerabilidades. Todos aprendemos de todos, y todos deben corregir y actualizar las secciones en nuestro wiki.
 
