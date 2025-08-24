@@ -1,13 +1,19 @@
 TODO
 <img  alt="image" src="https://github.com/user-attachments/assets/ecc0ca91-194f-416d-a2a1-7498cefaf5af" />
 
-- Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
-- Tener preparados 30 containers
-- Tener preparadas dos VMs con imagenes clouds
+Armar o reciclar presentación
 
-Que los padawans vayan armando una lista de las personas
+- Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
+- Tener preparados 30 containers con docker
+- Tener preparados 30 cnames -  en perfeccion.ar?
+- Tener preparadas dos VMs con imágenes clouds
+
+Que los padawans vayan armando una lista de las personas, que asignen container, que los ayuden a conectarse con ssh, que distribuyan ftpzilla, que tengan una lista de cada ip. los containeres debereian tener un usuario pve para ser acccedidos
+
 Ver como tener, mediante duckdns.org, una ip hacia el lugar del evento
 
 Ir temprano para que el mikrotik tome ip
 Chequear si la wifi del mikrotik esta en modo isolado y no llegan al cable del proxmox
-tenemos conexion cableada?
+tenemos conexión cableada?
+
+Los articulos de aqui que vayamos a usar, mirrorearlos en un web server
