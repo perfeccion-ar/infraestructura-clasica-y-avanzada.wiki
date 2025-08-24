@@ -23,7 +23,7 @@ Luego
 
 Y reiniciar
 
-Luego, aplicar scripts de aquí - https://community-scripts.github.io/ProxmoxVE/
+Luego, aplicar scripts de aquí - https://community-scripts.github.io/ProxmoxVE/ - Video de apoyo: https://www.youtube.com/watch?v=kcpu4z5eSEU
 
 ## Cómo tomar consola desde la terminal del Proxmox
 
