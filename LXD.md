@@ -195,7 +195,16 @@ lxc image list ubuntu:24.04 | grep "24.04\|SIZE" | grep amd64
 | ubuntu 24.04 LTS amd64 (release) (20240608)   | x86_64       | CONTAINER       | 239.24MiB | Jun 8, 2024 at 12:00am (UTC) |
 ```
 
-Si deseamos instalar otras distribuciones de Linux, podemos verlas a todas listadas en https://images.linuxcontainers.org - no tienen soporte de Canonical (LXD), pero si de Linux Containers
+Si deseamos instalar otras distribuciones de Linux, podemos verlas a todas listadas en https://images.linuxcontainers.org - no tienen soporte de Canonical (LXD), pero si de Linux Containers.
+
+Así, este comando:
+
+    lxc image list images:
+
+Nos proveerá una lista gigante de templates, ejemplo:
+
+<img alt="image" src="https://github.com/user-attachments/assets/08e1c74d-52a8-4db5-97bc-18cc1e8bc18a" />
+
 
 Ejemplo con Almalinux
 
