@@ -8,7 +8,7 @@ Durante el taller distinguiremos VMs, containers Docker, y especialmente, contai
 
 ## Respecto de LXC (Linux Containers) y de LXD (Canonical, mas centrado en Ubuntu)
 
-Puesto que los Home Labs no son de tener muchos recursos, ni estar montados en grandes servidores, es necesario poder virtualizar y simular usando la menor potencia posible. Los containers Docker son una solución, pero parcial: cuesta dominarlos al principio, y están mas orientados a microservicios. 
+Puesto que los Home Labs no son de tener muchos recursos, ni de estar montados en grandes servidores, es necesario poder virtualizar y simular usando la menor potencia posible. Los containers Docker son una solución, pero parcial: cuesta dominarlos al principio, y están mas orientados a microservicios. 
 
 Las VMs por su lado, usan bastante mas recursos.
 
