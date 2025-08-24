@@ -4,8 +4,9 @@ TODO
 
 Armar o reciclar presentación
 
+- Usar recomendaciones preliminares de seteo para Proxmox
 - Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
-- Tener preparados 30 containers con docker
+- Tener preparados 30 containers con docker, con los paquetes bajados (--download)
 - Tener preparados 30 cnames hacia  este server -  en perfeccion.ar?
 - Tener preparadas dos VMs con imágenes clouds
 
