@@ -2,7 +2,14 @@ TODO
 
 <img  alt="image" src="https://github.com/user-attachments/assets/ecc0ca91-194f-416d-a2a1-7498cefaf5af" />
 
-Armar o reciclar presentación. Explicar claramente porque creamos VMs, containers LXC o containers Docker
+Durante el taller distinguiremos VMs, containers Docker, y espcialmente, containers LXC
+
+## Respecto de LXC (Linux Containers) y de LXD (Canonical, mas centrado en Ubuntu)
+
+* Utilizan características del kernel de Linux (namespaces y cgroups) para virtualización a nivel de sistema operativo, compartiendo kernel, pero aislando procesos.
+* Docker y LXC tienen raíces comunes; Docker utilizó LXC inicialmente, pero ha evolucionado un motor propio centrado en empaquetar aplicaciones más que entornos completos. A diferencia de las VMs, tanto los containers LXC y los containers Docker son sumamente livianos, y muy simples de usar  en comparación a Docker.
+* En Proxmox, manejar LXC es como trabajar con una VM ligera: se puede acceder vía SSH, instalar apps, gestionar paquetes como en una máquina normal. Se puede hacer snapshots y backups fácilmente. Incluso se puede activar nesting, y tener containers Docker adentro de containers LXC.
+* Hay muchas plantillas de contenedores LXC (Ubuntu, Debian, TurnKey, etc) que se pueden bajar fácilmente, y usar desde la opción “Create CT”.
 
 - No vamos a alcanzar a que practiquen LXD. Si hay buen internet, muestro andando heztner01 y los lxd de Sensar, y la UI
 - Usar recomendaciones preliminares de seteo para Proxmox
