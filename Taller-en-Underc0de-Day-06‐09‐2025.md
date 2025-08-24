@@ -4,6 +4,7 @@ TODO
 
 Armar o reciclar presentación
 
+- No vamos a alcanzar a que practiquen LXD. Si hay buen internet, muestro andando heztner01 y los lxd de Sensar.
 - Usar recomendaciones preliminares de seteo para Proxmox
 - Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
 - Tener preparados 30 containers con docker, con los paquetes bajados (--download)
