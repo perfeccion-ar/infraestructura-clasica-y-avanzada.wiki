@@ -14,6 +14,9 @@ Algunas notas y aprendizajes dispersos, que dejamos por aquí:
 
 Desde el Dashboard, quitar repositorios enterprise, y poner en su lugar los pve-no-suscription
 
+<img alt="image" src="https://github.com/user-attachments/assets/cfa264fb-4009-454c-9e5b-b2b2b045eff9" />
+
+
 Luego
 
     sudo apt-get update && sudo apt-get dist-upgrade -y
