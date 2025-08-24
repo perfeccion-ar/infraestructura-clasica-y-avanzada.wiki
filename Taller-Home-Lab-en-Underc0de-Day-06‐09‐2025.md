@@ -8,6 +8,12 @@ Durante el taller distinguiremos VMs, containers Docker, y especialmente, contai
 
 ## Respecto de LXC (Linux Containers) y de LXD (Canonical, mas centrado en Ubuntu)
 
+Puesto que los Home Labs no son de tener muchos recursos, ni estar montados en grandes servidores, es necesario poder virtualizar y simular usando la menor potencia posible. Los containers Docker son una solución, pero parcial: cuesta dominarlos al principio, y están mas orientados a microservicios. 
+
+Las VMs por su lado, usan bastante mas recursos.
+
+Por tal razón conviene empezar con containers LXD y LXC. Veamos entonces que tienen de particular:
+
 * Utilizan características del kernel de Linux (namespaces y cgroups) para virtualización a nivel de sistema operativo, compartiendo kernel, pero aislando procesos.
 * Docker y LXC tienen raíces comunes; Docker utilizó LXC inicialmente, pero ha evolucionado un motor propio centrado en empaquetar aplicaciones más que entornos completos. A diferencia de las VMs, tanto los containers LXC y los containers Docker son sumamente livianos, y muy simples de usar  en comparación a Docker.
 * En Proxmox, manejar LXC es como trabajar con una VM ligera: se puede acceder vía SSH, instalar apps, gestionar paquetes como en una máquina normal. Se puede hacer snapshots y backups fácilmente. Incluso se puede activar nesting, y tener containers Docker adentro de containers LXC.
@@ -15,15 +21,17 @@ Durante el taller distinguiremos VMs, containers Docker, y especialmente, contai
 
 ## LXD versus LXC
 
-- Mientras que Linux Containers proveen LXC, e Incus y Proxmox son sus hipervisores mas conocidos, Canonical con Ubuntu mantienen LXD, que andan muy bien y son muy fáciles de usar.
+- Linux Containers, en adelante "LXC", está mantenido por la comunidad. Incus y Proxmox son sus hipervisores mas conocidos
+- LXD está mantenido por Canonical (Ubuntu). Está más orientado a la consola.
 
-Además, LXD maneja "todo en uno" VMs y LXC Containers, mientras que Proxmox necesita manejar en forma separadas las VMs mediante QEMU y KVM
-No vamos a alcanzar a que practiquen LXD. Si hay buen internet, se mostrará muestro andando nuestro server productivo en Hetzner01. Se mostrará brevemente el hypervisor simple instalado en https://37.27.49.225:8443/
+Si los comparamos, LXD maneja "todo en uno" tanto VMs como su propia implementación de LXC Containers. Por ejemplo, el comando `lxc` controla tanto VMs como LXC Containers.
+Proxmox por su lado, necesita manejar en forma separadas las VMs mediante QEMU y KVM. Para LXC usa el comando `pct` (un wrapper del comando lxc) y para VMs usa el comando `qm`.
+No vamos a alcanzar a que practiquen LXD. Si hay buen internet durante la Underc0de Day, se mostrará andando nuestro server productivo en Hetzner01. Se mostrará brevemente un hipervisor simple, instalado en https://37.27.49.225:8443/
 
 En definitiva, para tener LXC, VMs y Docker
 
-* Si se maneja bien con Ubuntu, o solo se tiene Ubuntu en la VPS / Metal contratado, LXD es una excelente opción para tener. No son muchas instrucciones (VMs y LXC se usan con los mismos comandos). De hecho es tan simple que raramente [se activa su Hipervisor](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas). Se encuentra MUY probado, y se actualiza sin problemas. [Aquí tiene varios ejemplos para empezar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD). Hay que destacar que sus templates de VMs además, ya vienen listas como cloud-image.
-* Proxmox por su lado cuenta con un Hipervisor con la mayoría de las opciones ya listas. Pero usted debe tener poder de elección sobre que cosas instalar en su Datacenter. Si usted no se está autohosteando (o "houseando") quizás no tenga la posibilidad de desplegar "fácilmente Proxmox". Los cloud-image, por cierto, hay que prepararlos a mano. Para controlar LXC y VMs se usan distintos comandos, lo cual a veces confunde un poco. No obstante la mayoría de estas limitaciones se solucionan con un gigantesco soporte de la comunidad. Hay vídeos para casi todo.
+* Si se maneja bien con Ubuntu, o solo se tiene Ubuntu en la VPS / Metal contratado, LXD es una excelente opción. Como dijimos, no usa muchas instrucciones. De hecho es tan simple que raramente [se activa su Hipervisor](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas). LXD se encuentra MUY probado, y se actualiza sin problemas. [Aquí tiene varios ejemplos para empezar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD). Hay que destacar que sus templates de VMs además, ya vienen listas como cloud-image.
+* Proxmox por su lado cuenta con un Hipervisor con la mayoría de las opciones ya listas. Pero no es una opción común cuando se contrata un provedor. Ejemplo: Contabo, Godaddy, Hostinguer no lo tienen, Hetzner permite instalarlo con ciertos cuidados en sus metales). Los cloud-image, por cierto, hay que prepararlos a mano. No obstante la mayoría de estas limitaciones se solucionan con un gigantesco soporte de la comunidad. Hay vídeos para casi todo.
 
 - Usar recomendaciones preliminares de seteo para Proxmox
 - Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
