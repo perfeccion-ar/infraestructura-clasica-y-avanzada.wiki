@@ -13,10 +13,18 @@ Durante el taller distinguiremos VMs, containers Docker, y especialmente, contai
 * En Proxmox, manejar LXC es como trabajar con una VM ligera: se puede acceder vía SSH, instalar apps, gestionar paquetes como en una máquina normal. Se puede hacer snapshots y backups fácilmente. Incluso se puede activar nesting, y tener containers Docker adentro de containers LXC.
 * Hay muchas plantillas de contenedores LXC (Ubuntu, Debian, TurnKey, etc) que se pueden bajar fácilmente, y usar desde la opción “Create CT”.
 
-TODO
+## LXD versus LXC
 
 - Mientras que Linux Containers proveen LXC, e Incus y Proxmox son sus hipervisores mas conocidos, Canonical con Ubuntu mantienen LXD, que andan muy bien y son muy fáciles de usar.
-No vamos a alcanzar a que practiquen LXD. Si hay buen internet, se mostrará muestro andando nuestro server productivo en Hetzner01. Preparar la UI.
+
+Además, LXD maneja "todo en uno" VMs y LXC Containers, mientras que Proxmox necesita manejar en forma separadas las VMs mediante QEMU y KVM
+No vamos a alcanzar a que practiquen LXD. Si hay buen internet, se mostrará muestro andando nuestro server productivo en Hetzner01. Se mostrará brevemente el hypervisor simple instalado en https://37.27.49.225:8443/
+
+En definitiva, para tener LXC, VMs y Docker
+
+* Si se maneja bien con Ubuntu, o solo se tiene Ubuntu en la VPS / Metal contratado, LXD es una excelente opción para tener. No son muchas instrucciones (VMs y LXC se usan con los mismos comandos). De hecho es tan simple que nadie usa mucho su simple UI. Se encuentra MUY probado, y se actualiza sin problemas.
+* Si en cambio necesita algo mas de asistencia, necesita un Hipervisor con la mayoría de las opciones ya listas, y puede elegir que imagen .iso instalar en su infraestructura, Proxmox es una muy buena opción.
+
 - Usar recomendaciones preliminares de seteo para Proxmox
 - Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
 - Tener preparados 30 containers con docker, con los paquetes bajados (--download), seteados con Console Mode=shell
