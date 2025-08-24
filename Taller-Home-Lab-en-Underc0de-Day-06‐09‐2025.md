@@ -2,14 +2,7 @@
 
 O **"cómo aprender, divertirse, y tener mejores entrevistas técnicas a futuro"**
 
-![alt](url)
-
-<img alt="image" src="https://github.com/user-attachments/assets/6fa90dee-6ef9-452f-bdc6-3045c24799c9" />
-
-<img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/a2184c4e-2588-40a1-a495-1e0b3e75f1e4" />
-
 ![Uudik3](https://github.com/user-attachments/assets/4741514e-ba23-4fb8-9af5-2f6b704e8520)
-
 
 Durante el taller distinguiremos VMs, containers Docker, y especialmente, containers LXC
 
@@ -62,3 +55,5 @@ Chequear si la wifi del mikrotik esta en modo isolado y no llegan al cable del p
 tenemos conexión cableada?
 
 Los artículos de aquí que vayamos a usar, mirrorearlos en un web server
+
+<img alt="image" src="https://github.com/user-attachments/assets/6fa90dee-6ef9-452f-bdc6-3045c24799c9" />
