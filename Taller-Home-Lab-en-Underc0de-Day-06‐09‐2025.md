@@ -22,8 +22,8 @@ No vamos a alcanzar a que practiquen LXD. Si hay buen internet, se mostrará mue
 
 En definitiva, para tener LXC, VMs y Docker
 
-* Si se maneja bien con Ubuntu, o solo se tiene Ubuntu en la VPS / Metal contratado, LXD es una excelente opción para tener. No son muchas instrucciones (VMs y LXC se usan con los mismos comandos). De hecho es tan simple que nadie usa mucho su simple UI. Se encuentra MUY probado, y se actualiza sin problemas.
-* Si en cambio necesita algo mas de asistencia, necesita un Hipervisor con la mayoría de las opciones ya listas, y puede elegir que imagen .iso instalar en su infraestructura, Proxmox es una muy buena opción.
+* Si se maneja bien con Ubuntu, o solo se tiene Ubuntu en la VPS / Metal contratado, LXD es una excelente opción para tener. No son muchas instrucciones (VMs y LXC se usan con los mismos comandos). De hecho es tan simple que raramente [se activa su Hipervisor])https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas). Se encuentra MUY probado, y se actualiza sin problemas. [Aquí tiene varios ejemplos para empezar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD). sus templates de VMs además, ya vienen listas como cloud-image.
+* Proxmox por su lado cuenta con un Hipervisor con la mayoría de las opciones ya listas. Pero usted debe tener poder de elección sobre que cosas instalar en su Datacenter. Si usted no se está autohosteando (o "houseando") quizás no tenga la posibilidad de desplegar "fácilmente Proxmox". Los cloud-image, por cierto, hay que prepararlos a mano. Para controlar LXC y VMs se usan distintos comandos, lo cual a veces confunde un poco. No obstante la mayoría de estas limitaciones se solucionan con un gigantesco soporte de la comunidad. Hay videos para casi todo.
 
 - Usar recomendaciones preliminares de seteo para Proxmox
 - Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
