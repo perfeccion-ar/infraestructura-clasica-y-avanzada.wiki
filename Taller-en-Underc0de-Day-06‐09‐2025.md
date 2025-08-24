@@ -2,7 +2,7 @@ TODO
 
 <img  alt="image" src="https://github.com/user-attachments/assets/ecc0ca91-194f-416d-a2a1-7498cefaf5af" />
 
-Armar o reciclar presentación
+Armar o reciclar presentación. Explicar claramente porque creamos VMs, containers LXC o containers Docker
 
 - No vamos a alcanzar a que practiquen LXD. Si hay buen internet, muestro andando heztner01 y los lxd de Sensar, y la UI
 - Usar recomendaciones preliminares de seteo para Proxmox
