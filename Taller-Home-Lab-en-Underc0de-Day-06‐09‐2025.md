@@ -21,13 +21,18 @@ Por tal razón conviene empezar con containers LXD y LXC. Veamos entonces que ti
 
 ## LXD versus LXC
 
-- Linux Containers, en adelante "LXC", está mantenido por la comunidad. Incus y Proxmox son sus hipervisores mas conocidos
-- LXD está mantenido por Canonical (Ubuntu). Está más orientado a la consola.
+Son dos proyectos que han divergido hace un tiempo. Hay que prestar alo siguiente, sobre todo cuando se busca ayuda en el Google.
 
-Si los comparamos, LXD maneja "todo en uno" tanto VMs como su propia implementación de LXC Containers. Por ejemplo, el comando `lxc` controla tanto VMs como LXC Containers.
-Proxmox por su lado, necesita manejar en forma separadas las VMs mediante QEMU y KVM. Para controlar LXC, Proxmox usa el comando `pct` (un wrapper del comando lxc) y para VMs usa el comando `qm`. 
+- LXD está mantenido por Canonical (Ubuntu). Está más orientado a la consola. El comando `lxd` sería el "Daemon" y `lxc` es el comando cliente.
+- Linux Containers, en adelante "LXC", está mantenido por la comunidad. Incus y Proxmox son sus hipervisores mas conocidos.
 
-Durante el taller no vamos a alcanzar a que practiquen LXD. Si hay buen internet durante la Underc0de Day, se mostrará andando nuestro server LXD productivo en Hetzner01. Se mostrará brevemente un hipervisor simple, instalado en https://37.27.49.225:8443/
+Entonces, para distinguir, en este artículo llamaremos **lxd** al primero, y **lxc** al segundo.
+
+Si los comparamos, la implementación de Canonical, LXD, maneja "todo en uno" tanto VMs como su propia implementación de LXC Containers. Por ejemplo, el comando `lxc` controla tanto VMs como LXC Containers.
+
+Proxmox por su lado, necesita manejar en forma separadas las VMs mediante QEMU y KVM. Para controlar LXC, Proxmox usa los comandos `lxc-"algo"` (ejemplo `lxc-start`, o el comando `pct` (un wrapper más simple, ejemplo pct start). Para VMs usa el comando `qm`, ejemplo `qm start`.
+
+Durante el taller no vamos a alcanzar a que practiquen LXD. Si hay buen internet durante la Underc0de Day, se mostrará andando nuestro server LXD productivo en Hetzner01. Idealmente, veremos también un hipervisor simple, instalado en https://37.27.49.225:8443/
 
 En su lugar trabajaremos con un Proxmox y varios containers LXC. Si hay tiempo, trabajaremos también con VMs y con Docker.
 
@@ -37,22 +42,33 @@ En definitiva, para tener LXC, VMs y Docker, con poca plata:
 
 * Proxmox por su lado cuenta con un Hipervisor con la mayoría de las opciones ya listas. Pero no es una opción común cuando se contrata un provedor. Ejemplo: Contabo, Godaddy, Hostinguer no lo tienen, Hetzner permite instalarlo con ciertos cuidados en sus metales). Los cloud-image, por cierto, hay que prepararlos a mano. No obstante la mayoría de estas limitaciones se solucionan con un gigantesco soporte de la comunidad. Hay vídeos para casi todo.
 
-- Usar recomendaciones preliminares de seteo para Proxmox
-- Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
-- Tener preparados 30 containers
+## TODO del taller
+
+Los talleristas deberían poder setear sus propios Wordress. Idealmente, con dominio.
+
+* [ ] Usar recomendaciones preliminares de seteo para Proxmox
+* [ ] Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
+* [ ] Tener preparados 30 containers
   * [ ] Con docker
   * [ ] Con los paquetes bajados (--download)
   * [ ] Seteados con Console Mode=shell
-- Tener preparados 30 cnames hacia  este server -  en perfeccion.ar?
-- Tener preparadas dos VMs con imágenes clouds
+* [ ] Tener preparados 30 cnames hacia  este server -  en perfeccion.ar?
+* [ ] Tener preparadas dos VMs con imágenes clouds
 
-Que los padawans vayan armando una lista de las personas, que asignen container, que los ayuden a conectarse con ssh, que distribuyan ftpzilla, que tengan una lista de cada ip. los containeres deberían tener un usuario pve para ser accedidos
+## Durante el evento:
+
+- Que los padawans vayan armando una lista de las personas, que asignen container
+- Que les den un usuario pve acada uno para que lo accedan desde un navegador. Setear como shell en Option así no se complican con las claves.
+- Que los ayuden a conectarse con ssh
+- Que se bajen el wordpress
+- Que distribuyan o ayuden a instalar ftpzilla, así aprenden a subir el wordpress
+- Que instalen Apache y MySQL
+
+Extras:
 
 Ver como tener, mediante duckdns.org, una ip hacia el lugar del evento
-
 Ir temprano para que el mikrotik tome ip
-Chequear si la wifi del mikrotik esta en modo isolado y no llegan al cable del proxmox
-tenemos conexión cableada?
+Tenemos conexión cableada. LLEVAR CABLE LARGO.
 
 Los artículos de aquí que vayamos a usar, mirrorearlos en un web server
 
