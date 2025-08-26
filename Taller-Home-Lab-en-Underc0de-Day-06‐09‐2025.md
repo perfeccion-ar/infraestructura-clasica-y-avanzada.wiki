@@ -2,7 +2,7 @@
 
 O **"cómo aprender, divertirse, y tener mejores entrevistas técnicas a futuro"**
 
-<img align="center" src="https://github.com/user-attachments/assets/4741514e-ba23-4fb8-9af5-2f6b704e8520"</img>
+<img align="center" src="https://github.com/user-attachments/assets/4741514e-ba23-4fb8-9af5-2f6b704e8520">
 
 Durante el taller distinguiremos VMs, containers Docker, y especialmente, containers LXC
 
