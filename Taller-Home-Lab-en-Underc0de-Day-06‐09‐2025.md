@@ -48,22 +48,28 @@ Los talleristas deberían poder setear sus propios Wordress. Idealmente, con dom
 
 * [ ] Usar recomendaciones preliminares de seteo para Proxmox
 * [ ] Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
-* [ ] Tener preparados 30 containers
-  * [ ] Con docker
+* [ ] Tener preparados 30 containers, actualizados, con los paquetes necesarios para Streamlit PREBAJADOS (apt-get --download)
+  * [ ] Con docker? Hacemos algo con docker? Para ir mas rápido, un docker-compose con Wordpress y MySQL/Maria - o algo que soporte Postgresql
   * [ ] Con los paquetes bajados (--download)
   * [ ] Seteados con Console Mode=shell
 * [ ] Tener preparados 30 cnames hacia  este server -  en perfeccion.ar?
 * [ ] Tener preparadas dos VMs con imágenes clouds
+* Tener preparado un proyectito en Streamlit, cloneable
 
 ## Durante el evento:
 
 - Que los padawans vayan armando una lista de las personas, que asignen container
 - Que carguen los datos para el certificado: dni, apellido, nombre
-- Que les den un usuario pve acada uno para que lo accedan desde un navegador. Setear como shell en Option así no se complican con las claves.
+- Que les den un usuario pve a cada uno para que lo accedan desde un navegador. Setear como shell en Option así no se complican con las claves.
 - Que los ayuden a conectarse con ssh
-- Que se bajen el wordpress
-- Que distribuyan o ayuden a instalar ftpzilla, así aprenden a subir el wordpress
-- Que instalen Apache y MySQL
+
+## Actividades asistidas en el taller
+
+- Que se bajen el streamlit
+- Que instalen Docker y GIT
+- Que clonen el proyecto
+- Que levanten un vscode-server?
+- Que arreglen el proyecto.
 
 Extras:
 
