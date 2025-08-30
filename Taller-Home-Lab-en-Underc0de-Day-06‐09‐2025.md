@@ -58,6 +58,7 @@ Los talleristas deberían poder setear sus propios Wordress. Idealmente, con dom
 ## Durante el evento:
 
 - Que los padawans vayan armando una lista de las personas, que asignen container
+- Que carguen los datos para el certificado: dni, apellido, nombre
 - Que les den un usuario pve acada uno para que lo accedan desde un navegador. Setear como shell en Option así no se complican con las claves.
 - Que los ayuden a conectarse con ssh
 - Que se bajen el wordpress
