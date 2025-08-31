@@ -88,7 +88,7 @@ Cuando trabajamos con [LXD](https://github.com/perfeccion-ar/infraestructura-cla
 
 Pero en este escenario no estamos con LXD: estamos con Proxmox. Y bajo Proxmox se comete muy seguido el error de instalar imágenes .iso en VMs, que son muy "gordas" en comparación.
 
-Aquí, otro gran aporte de Lautaro Celedon, fue enseñarnos a que en lugar de crear VMs bajando e instalando las pesadas .iso de Linux, podemos hacer manualmente eso de tener imágenes cloud. Esto es super necesario para tener templates livianas, clonarlas, etc, sin kernels pesados. Los cloud images, una vez convertidos templates, son mucho más performantes. Ello, porque no están preparados para correr sobre un hardware "real" que en realidad, no van a tener (porque son VMs).
+Aquí, otro gran aporte de Lautaro Celedon, fue enseñarnos a que en lugar de crear VMs bajando e instalando las pesadas .iso de Linux, podemos hacer manualmente eso de tener imágenes cloud. Esto es super necesario para tener templates livianas, clonarlas, etc, sin kernels pesados. Las cloud images, una vez convertidas en templates, son mucho más performantes. Ello, porque no están preparados para correr sobre un hardware "real" que en realidad, no van a tener (porque son VMs).
 
 - [Proxmox VE - How to build an Ubuntu 22.04 Template (Updated Method)](https://www.youtube.com/watch?v=MJgIm03Jxdo)
 - [Como hacerlo para Ubuntu 20](https://codingpackets.com/blog/proxmox-import-and-use-cloud-images/)
