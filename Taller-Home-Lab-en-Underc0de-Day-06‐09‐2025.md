@@ -34,15 +34,15 @@ Si los comparamos, la implementación de Canonical (LXD), maneja "todo en uno" t
 
 Proxmox por su lado, necesita manejar en forma separadas las VMs mediante QEMU y KVM. Para controlar LXC, Proxmox usa los comandos `lxc-"algo"` (ejemplo `lxc-start`, o el comando `pct` (un wrapper más simple, ejemplo pct start). Para VMs usa el comando `qm`, ejemplo `qm start`.
 
-Durante el taller no vamos a alcanzar a que practiquen LXD. Si hay buen internet durante la Underc0de Day, se mostrará andando nuestro server LXD productivo en Hetzner01. Idealmente, veremos también un hipervisor simple, instalado en https://37.27.49.225:8443/
+Durante el taller no vamos a alcanzar a que practiquen LXD. Si hay buen internet durante la Underc0de Day, se mostrará andando nuestro server LXD productivo en Hetzner01. Idealmente, veremos también un hipervisor LXD simple, instalado en un metal en Finlandia, https://37.27.49.225:8443/
 
-En su lugar trabajaremos con un Proxmox y varios containers LXC. Si hay tiempo, trabajaremos también con VMs y con Docker.
+Para las prácticastrabajaremos con un Proxmox y varios containers LXC. Si hay tiempo, trabajaremos también con VMs y con Docker.
 
 En definitiva, para tener LXC, VMs y Docker, con poca plata:
 
 * Si se maneja bien con Ubuntu, o solo se tiene Ubuntu en la VPS / Metal contratado, LXD es una excelente opción. Como dijimos, no usa muchas instrucciones. De hecho es tan simple que raramente [se activa su Hipervisor](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas). LXD se encuentra MUY probado, y se actualiza sin problemas. Hay que destacar también que sus templates de VMs además, ya vienen listas como cloud-image. Como contra, soporta menos templates que Proxmox. [Aquí tiene varios ejemplos para empezar](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD).
 
-* Proxmox por su lado cuenta con un Hipervisor con la mayoría de las opciones ya listas. Pero no es una opción común cuando se contrata un provedor. Ejemplo: Contabo, Godaddy, Hostinguer no lo tienen, Hetzner permite instalarlo con ciertos cuidados en sus metales). Los cloud-image, por cierto, hay que prepararlos a mano. No obstante la mayoría de estas limitaciones se solucionan con un gigantesco soporte de la comunidad. Hay vídeos para casi todo.
+* Proxmox por su lado cuenta con un Hipervisor con la mayoría de las opciones ya listas. Pero no es una opción común cuando se contrata un provedor. Ejemplo: Contabo, Godaddy, Hostinguer no lo tienen. Hetzner si, permite instalarlo con ciertos cuidados en sus metales. Los cloud-image para las VMs, por cierto, hay que prepararlas a mano (en LXD ya están listas). No obstante la mayoría de estas limitaciones de Proxmox se solucionan con un gigantesco soporte de la comunidad. Hay vídeos para casi todo, y muchas de nuestras clases están grabadas.
 
 ## TODO del taller
 
