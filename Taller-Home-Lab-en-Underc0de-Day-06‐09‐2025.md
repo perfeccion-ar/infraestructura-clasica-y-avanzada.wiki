@@ -1,5 +1,7 @@
 ## Home Labs for Fun & Profit
 
+[Presentación Underc0de Day 2025](https://docs.google.com/presentation/d/1IDes6lJjPM3luR2uTTcovRlWcoTa7gAYCbteM_9zSlg/edit?usp=sharing)
+
 O **"cómo aprender, divertirse, y tener mejores entrevistas técnicas a futuro"**
 
 <p style="text-align: center"><img src="https://github.com/user-attachments/assets/4741514e-ba23-4fb8-9af5-2f6b704e8520"></p>
@@ -12,7 +14,7 @@ Puesto que los Home Labs no son de tener muchos recursos, ni de estar montados e
 
 Las VMs por su lado, usan bastante mas recursos.
 
-Por tal razón conviene empezar con containers LXD y LXC. Veamos entonces que tienen de particular:
+Por tal razón conviene empezar con containers LXD o LXC. Veamos que tienen de particular:
 
 * Utilizan características del kernel de Linux (namespaces y cgroups) para virtualización a nivel de sistema operativo, compartiendo kernel, pero aislando procesos.
 * Docker y LXC tienen raíces comunes; Docker utilizó LXC inicialmente, pero ha evolucionado un motor propio centrado en empaquetar aplicaciones más que entornos completos. A diferencia de las VMs, tanto los containers LXC y los containers Docker son sumamente livianos, y muy simples de usar  en comparación a Docker.
@@ -21,14 +23,14 @@ Por tal razón conviene empezar con containers LXD y LXC. Veamos entonces que ti
 
 ## LXD versus LXC
 
-Son dos proyectos que han divergido hace un tiempo. Hay que prestar alo siguiente, sobre todo cuando se busca ayuda en el Google.
+Son dos proyectos que han divergido hace un tiempo. Hay que prestar atención lo siguiente, sobre todo cuando se busca ayuda en el Google.
 
 - LXD está mantenido por Canonical (Ubuntu). Está más orientado a la consola. El comando `lxd` sería el "Daemon" y `lxc` es el comando cliente.
 - Linux Containers, en adelante "LXC", está mantenido por la comunidad. Incus y Proxmox son sus hipervisores mas conocidos.
 
 Entonces, para distinguir, en este artículo llamaremos **lxd** al primero, y **lxc** al segundo.
 
-Si los comparamos, la implementación de Canonical, LXD, maneja "todo en uno" tanto VMs como su propia implementación de LXC Containers. Por ejemplo, el comando `lxc` controla tanto VMs como LXC Containers.
+Si los comparamos, la implementación de Canonical (LXD), maneja "todo en uno" tanto VMs como su propia implementación de LXC Containers. Por ejemplo, el comando `lxc` controla tanto VMs como LXC Containers.
 
 Proxmox por su lado, necesita manejar en forma separadas las VMs mediante QEMU y KVM. Para controlar LXC, Proxmox usa los comandos `lxc-"algo"` (ejemplo `lxc-start`, o el comando `pct` (un wrapper más simple, ejemplo pct start). Para VMs usa el comando `qm`, ejemplo `qm start`.
 
