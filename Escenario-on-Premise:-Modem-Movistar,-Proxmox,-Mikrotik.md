@@ -92,6 +92,7 @@ Aquí, otro gran aporte de Lautaro Celedon, fue enseñarnos a que en lugar de cr
 
 - [Proxmox VE - How to build an Ubuntu 22.04 Template (Updated Method)](https://www.youtube.com/watch?v=MJgIm03Jxdo)
 - [Como hacerlo para Ubuntu 20](https://codingpackets.com/blog/proxmox-import-and-use-cloud-images/)
+- Un proyecto un tanto desmantenido que [baja e instala las cloud-images más conocidas )no probado)(https://github.com/ggMartinez/Proxmox-Cloud-Image-Importer)
 
 Las imágenes VM son muy útiles cuando necesitamos mucha contención, un escritorio, o un Windows remoto. El mejor ejemplo puede ser el cliente Winbox: necesita Windows, o un Linux con al menos Xorg para levantar. Lo mismo para tener un navegador completo, para configurar por ejemplo, ciertos dashboards como el ngnix-proxy-manager, que no está abierto afuera.
 
