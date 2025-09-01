@@ -50,13 +50,31 @@ Los talleristas deberían poder setear sus propios Wordress. Idealmente, con dom
 
 * [ ] Usar recomendaciones preliminares de seteo para Proxmox
 * [ ] Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
-* [ ] Tener preparados 30 containers, actualizados, con los paquetes necesarios para Streamlit PREBAJADOS (apt-get --download)
+
+
+* [ ] Tener preparados una template para lanzar unos 30 containers. La template debe tener
+  - Clave del root: padawan, aunque probablemente no la usen. No hay tiempo para que aprendan a crear usuarios.
+  - Paquetes necesarios para Streamlit PREBAJADOS (apt-get --download): stack lamp
+  - MariaDB ya lista
+  - Con git, code-server, mc, vim
+  - Con acceso a la consola pve del proxmox.
+
+### Etapa de familiarizacion
+
+Que entren por ssh, que ejecuten htop, mc, etc
+
+### Etapa de programación
+
+* Que aprendan a clonar proyectos desde https://streamlit.io/gallery?category=llms
+
+### Etapa Docker
   * [ ] Con docker? Hacemos algo con docker? Para ir mas rápido, un docker-compose con Wordpress y MySQL/Maria - o algo que soporte Postgresql
   * [ ] Con los paquetes bajados (--download)
-  * [ ] Seteados con Console Mode=shell
-* [ ] Tener preparados 30 cnames hacia  este server -  en perfeccion.ar?
+  * [ ] 
+
+* [ ] Pensar en grok
 * [ ] Tener preparadas dos VMs con imágenes clouds
-* Tener preparado un proyectito en Streamlit, cloneable
+
 
 ## Durante el evento:
 
