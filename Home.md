@@ -22,7 +22,9 @@ A manera de examen "pre universitario", para comenzar a cursar, el aspirante deb
 * Tener Linux instalado en su propia PC. Si ya tiene Windows, puede tener también Linux en una segunda partición o en un segundo disco. Hay cientos de tutoriales sobre el tema en Internet. 
   * Nos basamos en Debian y en Ubuntu, por practicidad. Pero puede traer la distro que prefiera, probablemente la sabemos usar también.
   * Para instalarlo, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la comunidad Underc0de](https://underc0de.org/comunidad)  o la Andes Tech](https://andestech.xyz)  - nosotros estamos en ambas, preguntando y contestando todo el tiempo.
-* **Debe haber visto y practicado** [los videos 1 al 17 de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva. Recomendados, mirar hasta el video 23.
+* **Debe haber visto y practicado** [los videos 1 al 17 de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva. 
+
+Recomendados, mire hasta el video 23.
 
 Cuando haya terminado de practicar los videos, solicite una meeting para mostrarnos lo aprendido, los errores con los que se encontró, solicitar ayuda si está bloqueado, etc.
 
