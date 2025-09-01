@@ -24,7 +24,7 @@ A manera de examen "pre universitario", para comenzar a cursar, el aspirante deb
   * Para instalarlo, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la comunidad Underc0de](https://underc0de.org/comunidad)  o la Andes Tech](https://andestech.xyz)  - nosotros estamos en ambas, preguntando y contestando todo el tiempo.
 * **Debe haber visto y practicado** [los videos 1 al 17 de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva. 
 
-Recomendados, mire hasta el video 23.
+Recomendado, mire hasta el video 23.
 
 Cuando haya terminado de practicar los videos, solicite una meeting para mostrarnos lo aprendido, los errores con los que se encontró, solicitar ayuda si está bloqueado, etc.
 
