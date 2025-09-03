@@ -59,13 +59,50 @@ Los talleristas deberían poder setear sus propios Wordress. Idealmente, con dom
   - Con git, code-server, mc, vim
   - Con acceso a la consola pve del proxmox.
 
-### Etapa de familiarizacion
+### Etapa de familiarización con sus containers LXC
 
-Que entren por ssh, que ejecuten htop, mc, etc
+- Entrar por la consola pve a la ip del Proxmox
+- Ejecutar htop, mc, ip ad, etc, y que tomen nota de la ip
+- Ahora que saben la ip de su container, entrar por ssh (Linux ssh o powershell)
+- Levantar los proyectos de prueba
 
-### Etapa de programación
+```shell
+source my-virtualenv/bin/activate
+cd streamlit-dataview
+pip install -r requirements.txt
+```
 
-* Que aprendan a clonar proyectos desde https://streamlit.io/gallery?category=llms
+
+### Aprender a deployar
+
+Ahora ustedes! - Clonar con git cualquier otro proyecto de https://streamlit.io/gallery - Ejemplos que funcionan bien con poco Internet:
+
+- Simulador de Ondas Gravitacionales
+  - Demo: https://gw-quickview.streamlit.app
+  - Código: https://github.com/jkanner/streamlit-dataview
+
+- Streamlit Dungeon
+  - Demo: Demo: https://dungeon.streamlit.app
+  - Código: https://github.com/TomJohnH/streamlit-dungeon
+
+- PrettyMapp
+  - Demo: https://prettymapp.streamlit.app
+  - Código: https://github.com/chrieke/prettymapp
+  
+- Desplegar alguno de ellos con pip
+
+## Aprender a programar bajo containers
+
+- A programar! Para modificarlo, que levanten el code-server
+
+, y que vuelvan a entrar pero por el Visual Code Editor
+- Consigna: deben MODIFICAR cualquier parte del código si quieren tener el certificado de Underc0de
+
+* Que aprendan a clonar proyectos desde https://streamlit.io/gallery
+* Que aprendan a instalar dependencias con apt-get y con pip
+* Por si no les sale, dejo un ejemplo andando en base a
+  * Demo: https://gw-quickview.streamlit.app/?ref=streamlit-io-gallery-favorites
+  * Fuente: https://github.com/jkanner/streamlit-dataview.git
 
 ### Etapa Docker
   * [ ] Con docker? Hacemos algo con docker? Para ir mas rápido, un docker-compose con Wordpress y MySQL/Maria - o algo que soporte Postgresql
