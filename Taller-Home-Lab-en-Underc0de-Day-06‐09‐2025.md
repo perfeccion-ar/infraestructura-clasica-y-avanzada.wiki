@@ -97,6 +97,8 @@ Nota: el código fuente se encuentra aquí: https://github.com/perfeccion-ar/inf
 
 > Consigna: deben MODIFICAR cualquier parte del código
 
+![Debugging Remoto en Python Streamlit bajo Containers](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/ejemplo-streamlit-underc0de-day/DebuggingStreamlitBajoVSCodeServerRemoto.png?raw=true)
+
 ### Aprender a deployar
 
 Ahora ustedes! - Clonar con git cualquier otro proyecto de https://streamlit.io/gallery?category=science-technology
