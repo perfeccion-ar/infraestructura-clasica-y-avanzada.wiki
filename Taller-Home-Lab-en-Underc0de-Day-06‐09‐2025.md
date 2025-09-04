@@ -114,6 +114,7 @@ Ahora ustedes! - Clonar con git cualquier otro proyecto de https://streamlit.io/
   
 - Clonar esos repos
 - Desplegarlos: correrles `pip install -r requirements.txt` y `streamlit run app.py`
+- Varios ejemplos aún más fáciles pueden ser copiados y pegados desde aquí: https://streamlit.io/playground
 
 ### Etapa Docker
 
