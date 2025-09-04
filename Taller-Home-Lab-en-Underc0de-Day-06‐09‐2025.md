@@ -108,14 +108,17 @@ Ahora ustedes! - Clonar con git cualquier otro proyecto de https://streamlit.io/
   * Demo: https://gw-quickview.streamlit.app/?ref=streamlit-io-gallery-favorites
   * Fuente: https://github.com/jkanner/streamlit-dataview.git
 
+### Etapa deploy clásico
+
+Desplegamos un Wordpress: [documentación de apoyo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)).
+
 ### Etapa Docker
-  * [ ] Con docker? Hacemos algo con docker? Para ir mas rápido, un docker-compose con Wordpress y MySQL/Maria - o algo que soporte Postgresql
-  * [ ] Con los paquetes bajados (--download)
-  * [ ] 
+
+  * [ ] Buscar proyecto que incluya al menos PostgreSQL
+
+## 
 
 * [ ] Pensar en grok
-* [ ] Tener preparadas dos VMs con imágenes clouds
-
 
 ## Durante el evento:
 
