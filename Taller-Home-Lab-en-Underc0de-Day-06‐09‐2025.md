@@ -55,7 +55,11 @@ Los talleristas deberían poder setear sus propios Wordress. Idealmente, con dom
 * [ ] Tener preparados una template para lanzar unos 30 containers. La template debe tener
   - Clave del root: padawan, aunque probablemente no la usen. No hay tiempo para que aprendan a crear usuarios.
   - Paquetes necesarios para Streamlit PREBAJADOS (apt-get --download): stack lamp
-  - MariaDB ya lista
+  - MariaDB ya lista, usuarios
+    - root, entra simplemente por estar autenticado local por socket, con el comando `mysql`
+    - userwordpress, P@ssW0rd, base wordpress-base 
+      Ejemplo para probar: `mysql -u userwordpress -p'P@ssW0rd' wordpress-base`
+
   - Con git, code-server, mc, vim
   - Con acceso a la consola pve del proxmox.
 
