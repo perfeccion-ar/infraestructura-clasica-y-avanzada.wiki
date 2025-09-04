@@ -8,7 +8,7 @@ O **"cómo aprender, divertirse, y tener mejores entrevistas técnicas a futuro"
 
 Durante el taller distinguiremos VMs, containers Docker, y especialmente, containers LXC
 
-## Respecto de LXC (Linux Containers) y de LXD (Canonical, mas centrado en Ubuntu)
+## Home Labs livianos
 
 Puesto que los Home Labs no son de tener muchos recursos, ni de estar montados en grandes servidores, es necesario poder virtualizar y simular usando la menor potencia posible. Los containers Docker son una solución, pero parcial: cuesta dominarlos al principio, y están mas orientados a microservicios. 
 
@@ -44,26 +44,25 @@ En definitiva, para tener LXC, VMs y Docker, con poca plata:
 
 * Proxmox por su lado cuenta con un magnífico Hipervisor con la mayoría de las opciones ya listas. Pero no es una opción común cuando se contrata un provedor. Ejemplo: Contabo, Godaddy, Hostinguer no lo tienen. Hetzner si, permite instalarlo con ciertos cuidados en sus metales. Como contra, los cloud-image para las VMs, hay que prepararlas a mano (en LXD ya están listas). No obstante la mayoría de estas limitaciones de Proxmox se solucionan con un gigantesco soporte de la comunidad. Hay vídeos para casi todo, y muchas de nuestras clases están grabadas.
 
-## TODO del taller
+## Organizadores del taller
 
-* [ ] Usar recomendaciones preliminares de seteo para Proxmox
 * [ ] Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
 
-* [ ] Tener preparada una template para lanzar unos 30 containers. La template debe tener
+* [ ] Se ha preparado una template con Debian, para lanzar unos 30 containers. La template tiene
   - Clave del root: padawan, aunque probablemente no la usen.
   - Paquetes necesarios para Streamlit PREBAJADOS (apt-get --download): stack lamp
   - Virtualenv lista ejecutando `source ~/my-virtualenv/bin/activate`
-  - MariaDB ya lista, usuarios:
-    - root, entra simplemente por estar autenticado local por socket, con el comando `mysql`
-    - userwordpress, P@ssW0rd, base wordpress-base 
-      Ejemplo para probar: `mysql -u userwordpress -p'P@ssW0rd' wordpress-base`
+  - MariaDB lista (ver abajo, Wordpress)
 
-## Durante el evento:
+### Durante el evento:
 
 - Que los padawans vayan armando una lista de las personas, que asignen container
 - Que carguen los datos para el certificado: dni, apellido, nombre
 - Que les den un usuario pve a cada uno para que lo accedan desde un navegador. Setear como shell en Option así no se complican con las claves.
-- Que los ayuden a conectarse con ssh, al visual-code-server, etc
+- Que los ayuden a conectarse con ssh, al visual-code-server, etc.
+  - La clave del root para sus containers, es simplemente padawan.
+
+## Talleristas
 
 ### Etapa de familiarización con sus containers LXC
 
@@ -116,16 +115,21 @@ Ahora ustedes! - Clonar con git cualquier otro proyecto de https://streamlit.io/
 - Clonar esos repos
 - Desplegarlos: correrles `pip install -r requirements.txt` y `streamlit run app.py`
 
-### Etapa deploy clásico
-
-Desplegamos un Wordpress: [documentación de apoyo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)).
-
 ### Etapa Docker
 
   * [ ] Buscar proyecto que incluya al menos PostgreSQL
 
+### Etapa deploy clásico
+
+Desplegamos un Wordpress, si alcanzamos: [documentación de apoyo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)).
+
+- MariaDB ya lista, usuarios:
+    - root, entra simplemente por estar autenticado local por socket, con el comando `mysql`
+    - userwordpress, P@ssW0rd, base wordpress-base 
+      Ejemplo para probar: `mysql -u userwordpress -p'P@ssW0rd' wordpress-base`
+
 ### Etapa Debugging
 
-Solo los que resistan al final tendrán una clase masestra sobre **debuggear**, de dos formas, el proyecto de ejemplo **ejemplo-formu-streamlit**
+Solo los que resistan al final tendrán una clase maestra sobre **debuggear**, de dos formas, el proyecto de ejemplo **ejemplo-formu-streamlit**
 
 <img alt="image" src="https://github.com/user-attachments/assets/6fa90dee-6ef9-452f-bdc6-3045c24799c9" />
