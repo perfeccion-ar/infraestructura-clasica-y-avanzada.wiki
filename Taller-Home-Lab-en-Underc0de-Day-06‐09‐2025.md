@@ -89,7 +89,13 @@ Nota: el código fuente se encuentra aquí: https://github.com/perfeccion-ar/inf
 
 - A programar! Para modificar el código:
   1. Ver la ip del container con el comando `ip ad`, por ejemplo 192.168.1.94
-  2. Lanzar este comando `code-server`
+  2. Lanzar este comando 
+
+```shell
+export HOME="/root"
+code-server
+```
+
   3. Levantar el code-server desde un navegador, poniendo por ejemplo `http://192.168.1.94:8080`
   4. La contraseña por defecto es `padawan` (de nada!)
 - Ya pueden levantar nuevas terminales... adentro del code-server!
