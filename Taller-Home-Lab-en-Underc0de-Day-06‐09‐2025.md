@@ -46,22 +46,24 @@ En definitiva, para tener LXC, VMs y Docker, con poca plata:
 
 ## TODO del taller
 
-Los talleristas deberían poder setear sus propios Wordress. Idealmente, con dominio.
-
 * [ ] Usar recomendaciones preliminares de seteo para Proxmox
 * [ ] Obtener ip del mikrotik antes de salir al evento, persistirla en el netplan del Proxmox
 
-
-* [ ] Tener preparados una template para lanzar unos 30 containers. La template debe tener
-  - Clave del root: padawan, aunque probablemente no la usen. No hay tiempo para que aprendan a crear usuarios.
+* [ ] Tener preparada una template para lanzar unos 30 containers. La template debe tener
+  - Clave del root: padawan, aunque probablemente no la usen.
   - Paquetes necesarios para Streamlit PREBAJADOS (apt-get --download): stack lamp
-  - MariaDB ya lista, usuarios
+  - Virtualenv lista ejecutando `source ~/my-virtualenv/bin/activate`
+  - MariaDB ya lista, usuarios:
     - root, entra simplemente por estar autenticado local por socket, con el comando `mysql`
     - userwordpress, P@ssW0rd, base wordpress-base 
       Ejemplo para probar: `mysql -u userwordpress -p'P@ssW0rd' wordpress-base`
 
-  - Con git, code-server, mc, vim
-  - Con acceso a la consola pve del proxmox.
+## Durante el evento:
+
+- Que los padawans vayan armando una lista de las personas, que asignen container
+- Que carguen los datos para el certificado: dni, apellido, nombre
+- Que les den un usuario pve a cada uno para que lo accedan desde un navegador. Setear como shell en Option así no se complican con las claves.
+- Que los ayuden a conectarse con ssh, al visual-code-server, etc
 
 ### Etapa de familiarización con sus containers LXC
 
@@ -72,41 +74,45 @@ Los talleristas deberían poder setear sus propios Wordress. Idealmente, con dom
 
 ```shell
 source my-virtualenv/bin/activate
-cd streamlit-dataview
+cd ejemplo-formu-streamlit
 pip install -r requirements.txt
 ```
 
+Ejecutar ejemplo
+
+```shell
+streamlit run app.py
+```
+
+Nota: el código fuente se encuentra aquí: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/ejemplo-streamlit-underc0de-day
+
+### Aprender a programar bajo containers
+
+- A programar! Para modificar el código:
+  1. Ver la ip del container con el comando `ip ad`, por ejemplo 192.168.1.94
+  2. Lanzar este comando `code-server`
+  3. Levantar el code-server desde un navegador, poniendo por ejemplo `http://192.168.1.94:8080`
+  4. La contraseña por defecto es `padawan` (de nada!)
+- Ya pueden levantar nuevas terminales... adentro del code-server!
+
+> Consigna: deben MODIFICAR cualquier parte del código
 
 ### Aprender a deployar
 
-Ahora ustedes! - Clonar con git cualquier otro proyecto de https://streamlit.io/gallery - Ejemplos que funcionan bien con poco Internet:
+Ahora ustedes! - Clonar con git cualquier otro proyecto de https://streamlit.io/gallery?category=science-technology
 
-- Simulador de Ondas Gravitacionales
-  - Demo: https://gw-quickview.streamlit.app
-  - Código: https://github.com/jkanner/streamlit-dataview
+- Ejemplos que funcionan bien con poco Internet:
 
-- Streamlit Dungeon
-  - Demo: Demo: https://dungeon.streamlit.app
-  - Código: https://github.com/TomJohnH/streamlit-dungeon
+  - PrettyMapp
+    - Demo: https://prettymapp.streamlit.app
+    - Código: https://github.com/chrieke/prettymapp
 
-- PrettyMapp
-  - Demo: https://prettymapp.streamlit.app
-  - Código: https://github.com/chrieke/prettymapp
+  - Streamlit Dungeon
+    - Demo: Demo: https://dungeon.streamlit.app
+    - Código: https://github.com/TomJohnH/streamlit-dungeon
   
-- Desplegar alguno de ellos con pip
-
-## Aprender a programar bajo containers
-
-- A programar! Para modificarlo, que levanten el code-server
-
-, y que vuelvan a entrar pero por el Visual Code Editor
-- Consigna: deben MODIFICAR cualquier parte del código si quieren tener el certificado de Underc0de
-
-* Que aprendan a clonar proyectos desde https://streamlit.io/gallery
-* Que aprendan a instalar dependencias con apt-get y con pip
-* Por si no les sale, dejo un ejemplo andando en base a
-  * Demo: https://gw-quickview.streamlit.app/?ref=streamlit-io-gallery-favorites
-  * Fuente: https://github.com/jkanner/streamlit-dataview.git
+- Clonar esos repos
+- Desplegarlos: correrles `pip install -r requirements.txt` y `streamlit run app.py`
 
 ### Etapa deploy clásico
 
@@ -116,31 +122,8 @@ Desplegamos un Wordpress: [documentación de apoyo](https://github.com/perfeccio
 
   * [ ] Buscar proyecto que incluya al menos PostgreSQL
 
-## 
+### Etapa Debugging
 
-* [ ] Pensar en grok
-
-## Durante el evento:
-
-- Que los padawans vayan armando una lista de las personas, que asignen container
-- Que carguen los datos para el certificado: dni, apellido, nombre
-- Que les den un usuario pve a cada uno para que lo accedan desde un navegador. Setear como shell en Option así no se complican con las claves.
-- Que los ayuden a conectarse con ssh
-
-## Actividades asistidas en el taller
-
-- Que se bajen el streamlit
-- Que instalen Docker y GIT
-- Que clonen el proyecto
-- Que levanten un vscode-server?
-- Que arreglen el proyecto.
-
-Extras:
-
-Ver como tener, mediante duckdns.org, una ip hacia el lugar del evento
-Ir temprano para que el mikrotik tome ip
-Tenemos conexión cableada. LLEVAR CABLE LARGO.
-
-Los artículos de aquí que vayamos a usar, mirrorearlos en un web server
+Solo los que resistan al final tendrán una clase masestra sobre **debuggear**, de dos formas, el proyecto de ejemplo **ejemplo-formu-streamlit**
 
 <img alt="image" src="https://github.com/user-attachments/assets/6fa90dee-6ef9-452f-bdc6-3045c24799c9" />
