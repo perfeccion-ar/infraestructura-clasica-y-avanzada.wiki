@@ -73,7 +73,11 @@ En definitiva, para tener LXC, VMs y Docker, con poca plata:
 
 ```shell
 source my-virtualenv/bin/activate
-cd ejemplo-formu-streamlit
+
+cd infraestructura-clasica-y-avanzada
+
+cd ejemplo-streamlit-underc0de-day/
+
 pip install -r requirements.txt
 ```
 
