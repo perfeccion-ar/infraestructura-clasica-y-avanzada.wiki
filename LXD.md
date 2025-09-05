@@ -414,8 +414,8 @@ lxdpool/containers/adrian01  zfs       5G    4G   1G    80%  /
 Es muy poco. Le aumentamos la cuota
 
 ```shell
-root@hetzner01 ~ # zfs set reservation=8G lxdpool/containers/adrian01
-root@hetzner01 ~ # zfs set quota=8G lxdpool/containers/adrian01
+root@hetzner01 ~ # zfs set reservation=8G zfspool/containers/adrian01
+root@hetzner01 ~ # zfs set quota=8G       zfspool/containers/adrian01
 root@hetzner01 ~ # lxc restart adrian01 (probablemente no necesario)
 ```
 
