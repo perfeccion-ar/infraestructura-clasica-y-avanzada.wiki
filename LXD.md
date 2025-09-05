@@ -322,7 +322,13 @@ Habíamos dicho que los containers son mucho mas eficientes en recursos que las 
 ### Ejemplo 2.1 para crear un container LXD con Debian desde https://images.linuxcontainers.org
 
 ```shell
-    lxc launch images:debian/bookworm adrian01
+lxc launch images:debian/bookworm adrian01
+```
+
+O por versión de release, ejemplo para 13 "Trixie"
+
+```shell
+lxc launch images:debian/13/cloud adrian01
 ```
 
 Sin embargo, y [hasta que la comunidad de LXD y Linux Containers se terminen de separar, y ésta última termine de ofrecer un servicio igual de sólido como LXD, como Incus](https://discuss.linuxcontainers.org/t/important-notice-for-lxd-users-image-server/18479), **conviene crear containers Ubuntu**
