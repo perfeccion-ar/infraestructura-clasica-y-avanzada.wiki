@@ -24,6 +24,8 @@ Creamos una carpeta "gatitos" o el nombre que desee para contener los compose qu
 
 ahora creamos el docker-compose.yml con nuestro editor de texto favorito, que va a contener un puerto 5000 y 50000 con el sitio web y su framework mediante **_Expose_** de puertos para ser visible únicamente por Docker ya que buscamos que el puerto no salga directamente al navegador si no que queremos llegar via Nginx y el Nginx Proxy Manager que posee puertos visibles al host
 
+> Fuente disponible en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/ejemplos-docker/gatonet
+
 ```
 services:
   gatoser:
