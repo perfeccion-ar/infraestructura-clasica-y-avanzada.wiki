@@ -128,7 +128,9 @@ Ahora ustedes! - Clonar con git cualquier otro proyecto de https://streamlit.io/
 
 ### Etapa Docker
 
-  * [ ] Buscar proyecto que incluya al menos PostgreSQL
+Desplegaremos el ejemplo que hay en la carpeta /home/padawan/infraestructura-clasica-y-avanzada/ejemplos-docker/gatonet
+
+Si quieren clonarlo, se encuentra en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/ejemplos-docker/gatonet
 
 ### Etapa deploy clásico
 
