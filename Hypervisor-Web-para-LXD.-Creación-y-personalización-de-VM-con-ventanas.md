@@ -75,7 +75,7 @@ Los guardo en un lugar seguro
 <img src="https://github.com/user-attachments/assets/fcdfaaae-f139-4ac4-8f52-d7c3d9ad4af1" width="50%">
 </div>
 
-Ahora importo el pfx en el navegador, poniendo en la url chrome://settings/certificates - reinicio el navegador (a veces es necesario hacerlo dos veces)
+Ahora importo el pfx en el navegador, poniendo en la url chrome://settings/certificates → Tus Certificados, y reinicio el navegador (a veces es necesario hacerlo dos veces)
 
 En cuanto al archivo crt, lo copio al server, o si estoy trabajando en mi propio equipo, simplemente lo agrego al almacén de claves con 
 
