@@ -21,7 +21,7 @@ A manera de examen "pre universitario", para comenzar a cursar, el aspirante deb
 
 * Tener Linux instalado en su propia PC. Si ya tiene Windows, puede tener también Linux en una segunda partición o en un segundo disco. Hay cientos de tutoriales sobre el tema en Internet. 
   * Nos basamos en Debian y en Ubuntu, por practicidad. Pero puede traer la distro que prefiera, probablemente la sabemos usar también.
-  * Para instalarlo, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la comunidad Underc0de](https://underc0de.org/comunidad)  o la Andes Tech](https://andestech.xyz)  - nosotros estamos en ambas, preguntando y contestando todo el tiempo.
+  * Para instalarlo, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la [Comunidad Underc0de](https://underc0de.org/comunidad)  o la [Andes Tech](https://andestech.xyz) - estamos en ambas, preguntando y contestando todo el tiempo.
 * **Debe haber visto y practicado** [los videos 1 al 17 de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva. 
 
 Recomendado, mire hasta el video 23.
