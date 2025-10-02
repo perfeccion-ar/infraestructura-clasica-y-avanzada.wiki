@@ -22,7 +22,7 @@ Solicite acceso, si no lo tiene, a una versión limitada de este Dashboard, para
 
 Además,
 
-- En (1) puede ver al master Kubernetes que hemos armado con microk8s. Como nota de color, es una VM liviana: así como Amazon tiene sus "AMI", nosotros, en lugar de utilizar una iso clásica, [usamos una imagen cloud mucho más liviana, generada por Lautaro Celedon](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#im%C3%A1genes-cloud-para-vm=
+- En (1) puede ver al master Kubernetes que hemos armado con microk8s. Como nota de color, es una VM liviana: así como Amazon tiene sus "AMI", nosotros, en lugar de utilizar una iso clásica, [usamos una imagen cloud mucho más liviana, generada por Lautaro Celedon](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#im%C3%A1genes-cloud-para-vm)
 - En (2) puede ver algunos containers de alumnos
 - En (3) puede ver al Bastión
 
