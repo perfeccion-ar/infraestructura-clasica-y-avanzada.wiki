@@ -84,7 +84,9 @@ Mantenerlo fresco.
 
 ## Imágenes cloud para VM
 
-Hay veces que los Containers LXC se nos quedan "chicos", y necesitamos Máquinas Virtuales (VMs). Las imágenes VM son muy útiles cuando necesitamos mucha contención, un escritorio con ventanas, o un Windows remoto. Algunos ejemplos: el cliente Winbox: necesita Windows, o un Linux con al menos Xorg. Lo mismo para tener un navegador completo, para configurar por ejemplo, ciertos dashboards como el ngnix-proxy-manager, que no está abierto afuera. Finalmente, para instalar Nodos o Master Kubernetes. En nuestro grupo usamos microk8s, que se instala en Ubuntu con snap. Pero los containers no se llevan bien con Snapo. Así que una VM será necesaria.
+Hay veces que los Containers LXC se nos quedan "chicos", y necesitamos Máquinas Virtuales (VMs). Las imágenes VM son muy útiles cuando necesitamos mucha contención, un escritorio con ventanas, o un Windows remoto.
+
+Algunos ejemplos: el cliente Winbox: necesita Windows, o un Linux con al menos Xorg. Lo mismo para tener un navegador completo, para configurar por ejemplo, ciertos dashboards como el ngnix-proxy-manager, que no está abierto afuera. Finalmente, para instalar Nodos o Master Kubernetes. [En nuestro caso usamos microk8s](https://youtu.be/G4JCWvqwCP4), que se instala en Ubuntu con snap. Pero los containers no se llevan bien con Snap. Así que una VM será necesaria.
 
 Por supuesto, queremos VMs lo mas livianas posibles. Cuando trabajamos con [LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#ejemplo-1-para-crear-una-instancia-vm-virtual-machine-bajo-lxd--40), vimos que Canonical nos proveía imágenes cloud muy livianas de Máquinas Virtuales al alcance de unos pocos comandos.
 
