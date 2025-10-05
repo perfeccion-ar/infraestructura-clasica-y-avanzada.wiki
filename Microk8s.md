@@ -7,27 +7,16 @@ Artículo relacionado: [Kubernetes, experiencia en el Proxmox de Bunker 4, con v
 ### Guias https://ubuntu.com/tutorials/how-to-kubernetes-cluster-on-raspberry-pi
 
 - Ahi sale tambien como instalar ubuntu server, que sería lo recomendado para Microk8s
-  Pero ver mi resumen en ~/Mochila/Trucos/Raspberry/rpi-imager_para_microk8s.md
-- Luego, siguiendo la guía:
+- TODO: subir aquí mi resumen de pasos presente en ~/Mochila/Trucos/Raspberry/rpi-imager_para_microk8s.md
+- Particularidades de esa guia, mi aporte:
 
-En /boot/firmware/cmdline.txt, esta linea
+En `/boot/firmware/cmdline.txt`, esta línea
 
-elevator=deadline net.ifnames=0 console=serial0,115200 dwc_otg.lpm_enable=0 console=tty1 root=LABEL=writable rootfstype=ext4 rootwait fixrtc quiet splash
+    elevator=deadline net.ifnames=0 console=serial0,115200 dwc_otg.lpm_enable=0 console=tty1 root=LABEL=writable rootfstype=ext4 rootwait fixrtc quiet splash
 
 Cambia por
 
-cgroup_enable=memory cgroup_memory=1 net.ifnames=0 dwc_otg.lpm_enable=0 console=ttyAMA0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline rootwait
-
-## Notas de instalación en el Proxmox
-
-Videos con mis alumnos, incluyendo lo de los tuneles, mi solución Latam-like para asegurarlo
-
-- https://www.youtube.com/watch?v=R7wTeHts8Qg&t=5515s
-- https://www.youtube.com/watch?v=G4JCWvqwCP4
-
-Tutoriales
-
-- https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes
+    cgroup_enable=memory cgroup_memory=1 net.ifnames=0 dwc_otg.lpm_enable=0 console=ttyAMA0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline rootwait
 
 Repos
 
@@ -322,7 +311,7 @@ Ahora que ya todo está corriendo, algúnas ideas
 
 ### Idea 1 - Ejercicios de Grupo Bunker
 
-Clonar https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada
+Clonar ydesplegar ejemplos microk8s presentes en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada
 
 
 
