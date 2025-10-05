@@ -1,4 +1,6 @@
-Experiencias varias de instalación
+Experiencias varias de instalación en Raspberry,  PC y VPS, bajo Archlinux, y Ubuntu
+
+Artículo relacionado: [Kubernetes, experiencia en el Proxmox de Bunker 4, con videos. Incluye túneles de acceso](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes)
 
 ## Instalación en Rasp
 
