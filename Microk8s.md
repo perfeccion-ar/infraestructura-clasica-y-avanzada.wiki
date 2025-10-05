@@ -22,11 +22,18 @@ Repos
 
 - https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s
 
-## Notas de Instalación en una VPS: 209.145.50.205, la que le había alquilado a Alberto
+## Notas de Instalación en VPS Contabo, 209.145.50.205
 
-En /etc/default/grub
+Esta es el poligono de tiro de Alberto, Gero Concina, Kevin y Adrian
+
+En /etc/default/grub, importante agregar, para un microk8s estable:
 
    GRUB_CMDLINE_LINUX="cgroup_enable=memory swapaccount=1"
+
+Luego
+
+    sudo update-grub
+    sudo reboot
 
 ## Notas de Instalación en PC
 
@@ -40,11 +47,11 @@ En /etc/default/grub
 
 #### Ubuntu:
 
-Facil, siguiendo https://microk8s.io
+Se instala fácil, siguiendo notas de https://microk8s.io
 
 ```shell
-sudo update-grub
-reboot
+sudo apt-get update && sudo apt-get dist-upgrade
+sudo reboot
 sudo snap install microk8s --classic
 ```
 
