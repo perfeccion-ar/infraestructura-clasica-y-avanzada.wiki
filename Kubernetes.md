@@ -1,6 +1,9 @@
-> Explicación de este artículo, en vídeo: https://www.youtube.com/watch?v=R7wTeHts8Qg
+> Explicación de este artículo, en vídeo, en
 
-Otro video relacionado: https://www.youtube.com/watch?v=G4JCWvqwCP4
+- https://www.youtube.com/watch?v=R7wTeHts8Qg
+- https://www.youtube.com/watch?v=G4JCWvqwCP4
+
+> Artículo orientado al despliegue y uso de Microk8s bajo nuestro Proxmox. Si en cambio desea desplegar Microk8s en su Raspberry, PC o en su VPS, siga en cambio este artículo: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Microk8s
 
 Para el cursado de Kubernetes, establecemos tres ambientes
 
