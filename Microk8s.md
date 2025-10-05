@@ -28,7 +28,7 @@ Esta es el poligono de tiro de Alberto, Gero Concina, Kevin y Adrian
 
 En /etc/default/grub, importante agregar, para un microk8s estable:
 
-   GRUB_CMDLINE_LINUX="cgroup_enable=memory swapaccount=1"
+    GRUB_CMDLINE_LINUX="cgroup_enable=memory swapaccount=1"
 
 Luego
 
