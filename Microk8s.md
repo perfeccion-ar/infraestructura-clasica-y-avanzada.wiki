@@ -115,36 +115,31 @@ Generarse un config para conectarse desde un kubectl cliente, desde afuera. Nece
 
 Regla:
 
-- Este config me lo puedo llevar a mi maquina cliente. De hecho los comandos microk8s deberian correr en el server, para agegarle funcionalidades al cluster,
-pararlo, agregar nodos, etc.
-- Pero para crear namespaces, servicios, etc, debería trabajar desde la maquina cliente. 
+- Este config me lo puedo llevar a mi maquina cliente. De hecho los comandos `microk8s` deberian correr en el server, para agregarle funcionalidades al cluster, pararlo, agregar nodos, etc.
+- Pero para crear namespaces, servicios, etc, debería trabajar desde la máquina cliente, con un cliente kubectl propio, instalado con snap, yay, etc. Ojo el número de `--version`, debe ser al menos el mismo del microk8s desplegado en la VPS/Raspberry.
 
-Se puede llevar ese config a mi notebook. Hay que cuidar de merguear por separado las secciones cluster, context, y user.
+En mi caso, me llevé es config a mi notebook. Hay que cuidar de merguear por separado las secciones cluster, context, y user.
 
-Deberia crearme un alias para asegurarme que estoy en el cluster correcto, onda, me traigo el config generado recién en el cluster
-
-Ejemplo entero en mi notebook
+Me hice un alias para asegurarme que estoy en el cluster correcto, onda, me traigo el config generado recién en el cluster... ejemplo entero en mi notebook:
 
     mkdir ~/.kube -p
     scp sergio@209.145.50.205:/home/sergio/.kube/config ~/.kube/config.microk8s.contabo2
 
-Cambio ademas, adentro del archivo ~/.kube/config.microk8s.contabo2 la linea
+Cambio además, adentro del archivo ~/.kube/config.microk8s.contabo2 la linea
 
     127.0.0.1
 
-por la ip de la vps
+por la ip de la VPS
 
     209.145.50.205
 
-Por si acaso, tambien importante, por si k9s o freelens se ponen a "barrer" todos los
-~/.kube/config, ponerle un nombre mas representativo a este cluster, agregando por ejemplo
-"contabo2" por todos lados, onda
+Por si acaso, también importante, por si k9s o freelens se ponen a "barrer" todos los `~/.kube/config`, ponerle un nombre mas representativo a este cluster, agregando por ejemplo, **contabo2** por todos lados, onda
 
 ```yaml
 apiVersion: v1
 clusters:
 - cluster:
-    certificate-authority-data: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUREekNDQWZlZ0F3SUJBZ0lVVitjY28raHVHamFZaVVkYmdXTlBJYmJybUhjd0RRWUpLb1pJaHZjTkFRRUwKQlFBd0Z6RVZNQk1HQTFVRUF3d01NVEF1TVRVeUxqRTRNeTR4TUI0WERUSTFNVEF3TlRJd05USXlOVm9YRFRNMQpNVEF3TXpJd05USXlOVm93RnpFVk1CTUdBMVVFQXd3TU1UQXVNVFV5TGpFNE15NHhNSUlCSWpBTkJna3Foa2lHCjl3MEJBUUVGQUFPQ0FROEFNSUlCQ2dLQ0FRRUFtclcxYUpoNGxaVUtXYjBZYmsxY0RTbjNmNHhzMkV3NTFiZWEKT3MxZ1hVRmtJcjZaOTdHUW9KRWQ3UU5jK0VwRVBuMnJQZXBwc1hleDV2OHdGQ3A3SThKZ3RRL1puUkJTTHZTbQpUakwzZnpkVzY0OGtCa0paQXliZE4vTS93UDg4QzNWbjZuRS9FeUVLZ0ljcllvSmsydEJqQ3pvUExKOGxHMkpmCmNzVFZ2dkJlOXRoZVJGbWw3NmhUV2J2aVpadmF5K2NHR3lBY2x3NmhCcFdLU0dmSEoycGMrU05pWmdkZWhKRmkKQ3lVUTlwb3dyZ2dIRDJaN0tvWURpZjIyWHdoRXJVMDZ2TUwrY1pRelRoSXJ3N3l4V2VVS0h1bG1RUHBkR0Y3NwpqeWhIZENjSzBIbHVlN0hDS3U5SnQxRXpKcDd4Q0p4dVZ6blVsSFRQZlRXNEI2L1FMd0lEQVFBQm8xTXdVVEFkCkJnTlZIUTRFRmdRVTNGa0Y4Vk4vVEhCRkl1SHkrcEwvMEFLZ0swTXdId1lEVlIwakJCZ3dGb0FVM0ZrRjhWTi8KVEhCRkl1SHkrcEwvMEFLZ0swTXdEd1lEVlIwVEFRSC9CQVV3QXdFQi96QU5CZ2txaGtpRzl3MEJBUXNGQUFPQwpBUUVBSGFMYmZmWUxHZzJiSFlEQU41VFJ0blVJZlJZTTU5aW9mbmQ5VjljaFFhOW96OTF2UjlwSlIyL08yT01oCkVjUTBCUW1Cdk0vUUMyU2d1dmxDWlo2cGdEVWdjYm8xRzdnbW0vMWFETSswU0w1U1NTZEZtdWJ5TkNtNFhkTXUKZ09ZSW9pUmxIT1JpNlFnOExHMkNoWEVWU3R5S09xVEFrS21KaTdMOFJSRU9RUzJxNUVlNGVQaXZiY0VrVFhjZApzR2o5U2hBL084a05XU2dqSjZGaUt2MzhyazhvVkpmZUh0bm1XTVlmZlh4UWtMcnZVMXg1QkhGL0dFOTJLT1NIClo0L1FZLzNGNS9Dc0hmV0dheExUbTN0NHhLMk9zc3pqci9zR0kxVlVPSXI1V1FCOW9ZYStYZEtmc2N2Y1NaSFUKVE9Da25rbFJIdDMvdE1PRVRaZDEvWmZRa2c9PQotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==
+    certificate-authority-data: TOKEN
     server: https://209.145.50.205:16443
   name: microk8s-cluster-contabo2
 contexts:
@@ -158,13 +153,13 @@ preferences: {}
 users:
 - name: admin
   user:
-    client-certificate-data: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUN6RENDQWJTZ0F3SUJBZ0lVTndveDFEc2x1MzFDSzB0R21qKy9SNjlMVGVRd0RRWUpLb1pJaHZjTkFRRUwKQlFBd0Z6RVZNQk1HQTFVRUF3d01NVEF1TVRVeUxqRTRNeTR4TUI0WERUSTFNVEF3TlRJd05USXlObG9YRFRNMQpNVEF3TXpJd05USXlObG93S1RFT01Bd0dBMVVFQXd3RllXUnRhVzR4RnpBVkJnTlZCQW9NRG5ONWMzUmxiVHB0CllYTjBaWEp6TUlJQklqQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FROEFNSUlCQ2dLQ0FRRUF6NW81UDcyTTZlemcKZ015VTBOM1UrREt5Nis4U2dxVG5zLzNZRWRKVUdsWDJ0K2RwT0dEeVFGVlNuaU1HYVBNT1NJbjR2SXpnWlRYYwpWY1FwUTh0TGVKelk2aFp1d1NJZWpFQW0vdXdkSmNUck9uYnFybjF2UG0yczdsQXBSQi9hcXZBWTh6WWZnYys5CmozMmp3cUxadkNHbWlYY3U4elJXQTBTQTlTNlg4eEJqYnlKVUsxTDI1WUt0VE1CbXB3MEdMUEl4QURuc1RHZXUKSmpHRUh5cHFpUVJVQUw0aWZqYWJPaUw2WTgrZmpYNmRzNWVrUFQwZ1djdlVWblhEM21nYklGaUFEcGVXWko5Tgpoc0dzb3FmS1Jybnk5OEFneVBLeGVGS2d6Yyt0RE5oSDV2OUlpWkJ1d2QvUjExaStHYVlTOXBvYUN5MmdlVE9jCkl3TEtoVTk3RndJREFRQUJNQTBHQ1NxR1NJYjNEUUVCQ3dVQUE0SUJBUUJTeGF5dzY5Y2piSmNLdTk0NmFpZ2kKNlZnWFY5TzlZa3dZa2NGUXVoUm81bTJJT0pLcHh0MlU4YnZ6WDNIVFYzbWdBQ3MzMUdaREVmRURGZzNhdWpNQgpDRFlicXV4Z3VaRnBrWFdoQ05pSTN4K3VtM25wdHBmenlLUTFVanFJUWlnNmdYRFZ0aUVkVnpQN1orbXdVZ25pCkIvNXdBKytPRFR1RjBGd3dicHl3elNKWVZtSEdlc3hZYnhuMnRnZnJZUVoxaTcvZWVKTDBERzZPQjU1citkdy8KMkRZWDFLaThCVHNxZ1hkMjNHVjFKeVFvV2NRZlBSS1JQMitkcWhHTjVxRmRkK0puWkFtTnNFbC83OFNuT0RrTworKzg0amo5dW5PQVBhMnpXMCtJTkNwN2M3VlB5dmU0QlVwQ0djY1ZwSitrU3lPSFVFMCtJT2J5a2VGM0hEOURMCi0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K
+    client-certificate-data: TOKEN
     client-key-data:
 ```
 
 Ahora preparo este alias en mi ~/.zshrc o en mi ~/.zshrc
 
-alias kubectl.contabo2="kubectl --kubeconfig=/home/s/.kube/config.microk8s.contabo2"
+    alias kubectl.contabo2="kubectl --kubeconfig=/home/s/.kube/config.microk8s.contabo2"
 
 Salgo de la terminal, entro, y ya puedo conectarme al cluster con comandos onda `kubectl.contabo2 get ns`, etc
 
@@ -193,7 +188,7 @@ Lo mismo, usando mk en vez de kubectl, y microk8s para administración de Microk
 
     microk8s.status  MUESTRA TAMBIEN TODOS LOS PLUGINS INSTALABLES
     microk8s.start
-    microk8s.stop    TAMBIEN HACE DISABLE DEL PROXIMO REINCIO
+    microk8s.stop    TAMBIEN HACE DISABLE DEL PROXIMO REINICIO
                      FUENTE: https://github.com/ubuntu/microk8s/issues/913#issuecomment-574437401
 
 Para comenzar se recomienda agregar administración de DNS para facilitar la comunicación entre servicios. Para las aplicaciones que necesitan almacenamiento, el complemento "almacenamiento" proporciona espacio de directorio en el host
