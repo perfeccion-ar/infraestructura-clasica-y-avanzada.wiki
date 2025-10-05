@@ -1,5 +1,3 @@
-# Microk8s
-
 Experiencias varias de instalación
 
 ## Instalación en Rasp
