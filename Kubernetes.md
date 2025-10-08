@@ -341,6 +341,18 @@ Observabilidad:
 
 Requiere de correr `microk8s enable observability` en la VM con Microk8s. Luego, FreeLens simplemente encontrará al Prometheus.
 
+## Y ahora?
+
+Seinfeld menciona que siempre se sorprende cuando ve a un perro persiguiendo a un auto por la calle. *"Al fin y al cabo"* dice, *"Si pudiera alcanzar el auto, de todas maneras no sabe manejarlo"*.
+
+Ya tenemos un Kubernetes, y podemos lanzarle órdenes. ¿Qué hacemos con él?
+
+Pues aprender a poner nuestros programas en containers. Es lo que se le llama hacer build de imágenes. Luego, subir esas imágenes un un registry de imágenes, y finalmente, que kubernetes instancie esas imágenes como containers en el cluster.
+
+<img width="1632" height="1114" alt="image" src="https://github.com/user-attachments/assets/52324e7f-7725-4491-8363-b860fc48408c" />
+
+Para más información sobre cómo hacer builds, sírvase seguir este capacitación, gratuita, que imaprtí para mis compañeros de Supercanal: https://github.com/pancutan/capacitacion-para-supercanal-en-docker
+
 ## Manifiestos
 
 Favor de concentrar los manifiestos [en este repositorio](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s). 
