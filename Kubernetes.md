@@ -347,7 +347,7 @@ Seinfeld menciona que siempre se sorprende cuando ve a un perro persiguiendo a u
 
 Ya tenemos un Kubernetes, y podemos lanzarle órdenes. ¿Qué hacemos con él?
 
-Pues aprender a poner nuestros programas en containers. Es lo que se le llama hacer build de imágenes. Luego, subir esas imágenes un un registry de imágenes, y finalmente, que kubernetes instancie esas imágenes como containers en el cluster.
+Pues aprender a poner nuestros programas en containers. Es lo que se le llama hacer build de imágenes. Luego, subir esas imágenes a un **Registry** de imágenes, y finalmente, que Kubernetes instancie esas imágenes como containers en el cluster, genere múltiples réplicas, etc.
 
 <div align="center">
 <img alt="image" src="https://github.com/user-attachments/assets/52324e7f-7725-4491-8363-b860fc48408c" width="90%" >
