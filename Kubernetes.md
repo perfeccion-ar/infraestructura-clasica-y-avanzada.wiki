@@ -351,7 +351,7 @@ Pues aprender a poner nuestros programas en containers. Es lo que se le llama ha
 
 <img alt="image" src="https://github.com/user-attachments/assets/52324e7f-7725-4491-8363-b860fc48408c" width="50%" >
 
-Para más información sobre cómo hacer builds, sírvase seguir este capacitación, gratuita, que imaprtí para mis compañeros de Supercanal: https://github.com/pancutan/capacitacion-para-supercanal-en-docker
+Para más información sobre cómo hacer builds, sírvase seguir este capacitación, gratuita, que impartí para mis compañeros de Supercanal: https://github.com/pancutan/capacitacion-para-supercanal-en-docker
 
 ## Manifiestos
 
