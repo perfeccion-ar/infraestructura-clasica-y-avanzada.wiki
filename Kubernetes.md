@@ -349,7 +349,7 @@ Ya tenemos un Kubernetes, y podemos lanzarle órdenes. ¿Qué hacemos con él?
 
 Pues aprender a poner nuestros programas en containers. Es lo que se le llama hacer build de imágenes. Luego, subir esas imágenes un un registry de imágenes, y finalmente, que kubernetes instancie esas imágenes como containers en el cluster.
 
-<img alt="image" src="https://github.com/user-attachments/assets/52324e7f-7725-4491-8363-b860fc48408c" width="50% />
+<img alt="image" src="https://github.com/user-attachments/assets/52324e7f-7725-4491-8363-b860fc48408c" width="50%" >
 
 Para más información sobre cómo hacer builds, sírvase seguir este capacitación, gratuita, que imaprtí para mis compañeros de Supercanal: https://github.com/pancutan/capacitacion-para-supercanal-en-docker
 
