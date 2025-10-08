@@ -347,8 +347,7 @@ Favor de concentrar los manifiestos [en este repositorio](https://github.com/per
 
 Ejemplo en vídeo de como desplegar los manifiestos, en https://youtu.be/G4JCWvqwCP4
 
-<img alt="image" src="https://github.com/user-attachments/assets/5b8cebfc-f1f3-44b3-aefa-fef9747f1190" />
-
+![alt](https://github.com/user-attachments/assets/5b8cebfc-f1f3-44b3-aefa-fef9747f1190)
 
 Si desea colaborar con un pull request, solicite permisos en este repositorio a sergio@eim.esc.edu.ar, o forkee.
 
