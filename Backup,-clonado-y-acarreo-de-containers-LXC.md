@@ -48,6 +48,7 @@ Si has creado [proxies hacia el container](https://github.com/perfeccion-ar/infr
 ### En el Host destino: allí debes importar en vez de exportar.
 
     $ lxc image import dev01-image-exported-v1.tar.gz --alias=dev01-image-exported-v1
+    $ lxc image ls # chequear
 
 Ahora, puedes crear en el destino un nuevo contenedor "dev02", basado en esa imagen, llamándolo por su alias
 
