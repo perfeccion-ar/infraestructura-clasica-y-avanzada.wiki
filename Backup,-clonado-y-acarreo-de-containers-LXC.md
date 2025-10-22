@@ -1,6 +1,3 @@
-
-
-
 ## Crear una nueva imagen a partir de un contenedor - Clonación sencilla
 
 Supongamos que tenemos un container **dev01**, creado con algún comando parecido a este:
@@ -43,6 +40,10 @@ $ lxc image export dev01-image dev01-image-exported-v1.tar.gz
 ```
 
 Esto generará un archivo dev01-image-exported-v1.tar.gz en el directorio actual. Ahora puedes transferir este archivo al host destino. Usa scp, rsync, ftp, etc.
+
+Si has creado [proxies hacia el container](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#crear-accesos-para-que-puedan-entrar-desde-afuera-del-host-a-un-container--vm), o has enlazado carpetas del host como carpetas internas del container, o [montado volúmenes especiales para tener Docker adentro](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#docker-adentro-de-lxd), puede ser buena idea guardar como referencia, esas configuraciones
+
+    lxc config device show dev01 > home01.txt
 
 ### En el Host destino: allí debes importar en vez de exportar.
 
