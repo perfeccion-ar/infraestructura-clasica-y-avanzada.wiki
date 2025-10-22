@@ -36,10 +36,10 @@ Y disfruta de tu nuevo container clonado.
 Sigue los siguientes comandos para "exportar" tu contenedor como una imagen. O incluso mejor, como un archivo que te puedas llevar. Es lo mejor, si no has puesto a tu LXD en modo cluster. Incluso puedes versionar y almacenar tus imágenes (v1, v2, etc.)
 
 ```shell
-$ lxc image export dev01-image dev01-image-exported-v1.tar.gz
+$ lxc image export dev01-image dev01-image-exported-v1 # (si, sin extensión)
 ```
 
-Esto generará un archivo dev01-image-exported-v1.tar.gz en el directorio actual. Ahora puedes transferir este archivo al host destino. Usa scp, rsync, ftp, etc.
+Esto generará un archivo `dev01-image-exported-v1.tar.gz` en el directorio actual. Ahora puedes transferir este archivo al host destino. Usa scp, rsync, ftp, etc.
 
 Si has creado [proxies hacia el container](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#crear-accesos-para-que-puedan-entrar-desde-afuera-del-host-a-un-container--vm), o has enlazado carpetas del host como carpetas internas del container, o [montado volúmenes especiales para tener Docker adentro](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#docker-adentro-de-lxd), puede ser buena idea guardar como referencia, esas configuraciones
 
