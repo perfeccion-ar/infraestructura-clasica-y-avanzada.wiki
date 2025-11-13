@@ -3,25 +3,24 @@
 - https://www.youtube.com/watch?v=R7wTeHts8Qg
 - https://www.youtube.com/watch?v=G4JCWvqwCP4
 
-> Artículo orientado al despliegue y uso de Microk8s bajo nuestro Proxmox. Si en cambio desea desplegar Microk8s en su Raspberry, PC o en su VPS, siga en cambio este artículo: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Microk8s
+Artículo orientado al despliegue y uso de Microk8s bajo nuestro Proxmox. 
 
-Para el cursado de Kubernetes, establecemos tres ambientes
+> Relacionado: Experiencias y despliegue de Kubernetes **en otros ambientes**
 
-- Dev: en la propia máquina de los alumnos. Puede ser microk8s, minikube, etc. Por la simpleza en su instalación, no lo hemos desarrollado (todavía) aquí.
-- Staging: en el Proxmox del Grupo, que mantenemos en bunker4.perfeccion.ar - **este artículo está dedicado a este ambiente.**
-- Producción: en algún cluster que levantamos a demanda, y de a ratos con AWS (Javier) o Gcloud (Sergio)
+> - En Raspberry, PC o VPS, con Microk8s: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Microk8s
+> - En Gcloud, con GKE, siga el video y aplique los códigos disponibles en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/gcloud/nginx-ingress-gke-example-bundle
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/af53dbeb-6703-43d5-8730-6b2dea11fb7e" width="70%">
 </div>
 
-## Kubernetes Staging: Bitácora de pasos realizados
+## Kubernetes bajo Proxmox: Bitácora de pasos realizados
 
 Observe la siguiente captura de pantalla
 
 <img width="649" height="543" alt="image" src="https://github.com/user-attachments/assets/2de19b27-4f92-4684-b840-16ea30a5d0fe" />
 
-Aquí puede la dirección http del PVE del Proxmox. Es decir, puede ver al "Hypervisor" propiamente dicho.
+Aquí puede la dirección http del PVE de nuestro Proxmox. Es decir, puede ver al "Hypervisor" propiamente dicho.
 
 Solicite acceso, si no lo tiene, a una versión limitada de este Dashboard, para poder acceder a su container.
 
