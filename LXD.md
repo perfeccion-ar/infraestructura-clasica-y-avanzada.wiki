@@ -962,4 +962,4 @@ Y uselo así
 
 Actividad recomendada: vea el artículo: [Hypervisor Wed para LXD. Creación y personalización de VM con ventanas](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas)
 
-Dudas, sergio@eim.esc.edu.ar - https://about.me/elbunkersti
+Dudas, sergio@eim.esc.edu.ar - https://about.me/elbunker
