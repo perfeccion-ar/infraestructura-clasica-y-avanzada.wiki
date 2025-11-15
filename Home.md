@@ -60,7 +60,7 @@ Estas son [las certificaciones que entregamos, y las condiciones para obtenerlas
 
 - [**Programa de estudios, material de estudio, seguimiento clase por clase**](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Infraestructura-Clásica-(Administración-de-Sistemas)-y-Avanzada-(Cloud-Engineers,-SRE,-Devops))
 - Apuntes: del lado derecho hay un montón de artículos. El hilo conductor es el enlace anterior. 
-  Pero si se pierde o se bloquea en alguna configuración, y no estamos atentos en el canal de Whatsapp, chatee con ellos utilizando NotebookLM, [en este enlace](https://notebooklm.google.com/notebook/53504a37-738a-4feb-bcc4-d96bf9f07d33?original_referer=https:%2F%2Fnotebooklm.google%23&pli=1).
+  Pero si se pierde o se bloquea en alguna configuración, y no estamos atentos en el canal de Whatsapp, chatee con ellos utilizando NotebookLM, [en este enlace](https://notebooklm.google.com/notebook/c085cbe0-3e0c-4237-ba5a-8817ae6635af).
 
 ## [Containers LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD) de los alumnos
 
