@@ -283,16 +283,7 @@ Como sea, en nuestro ambiente, debemos:
 - Establecer algún mecanismo de Portknocking, o
 - Validación mediante algún formulario, un curl, etc, para que el mkt (o el Bastión) deje pasar solo ips dinámicas autenticadas.
 Idea: https://www.keycloak.org
-
-Además, nos queda:
-
-- Prevenir ataques DoS: Fail2ban en el Bastión, una vez que esté terminado, para evitar brute force attacks, y fail2ban también en el ProxyReverse. Aunque quizás aquí debamos agregar algún WAF opensource: Revisar Kali Purple.
-- Experimentar túneles hacia el 443 del Kubernetes, como se hace en los clouds, para que los ingenieros puedan trabajar con los trucos y wrappers sobre kubectl que quieran (ej: meter Kubelens por el túnel). En gcloud esto se soluciona magníficamente mediante algún comando tipo
-
-```shell
-KUBECONFIG=~/.kube/config gcloud container clusters get-credentials mi_cluster --zone us-central1-a --project miproyecto
-```
-
-Y ahí sí, comenzar a disparar comandos `kubectl`.
+- Captcha, Cloudflare delante del loguin del Proxmox
+- Implementación de todas las medidas de seguridad utilizadas en el Proxmox de Nahuel Palacio - leer esta nota: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Seguridad-en-Proxmox
 
 Sergio
