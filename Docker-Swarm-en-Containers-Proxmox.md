@@ -10,8 +10,6 @@ Experiencia 2025.05.04
 
 Si bien con el nesting es suficiente para tener Docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red. Especialmente con Ubuntu.
 
-De modo que se sigue un camino parecido al planteado aquí, con un Debian - https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9
-
 ## Comandos empleados: cuidar el orden
 
 Swarm Master:
