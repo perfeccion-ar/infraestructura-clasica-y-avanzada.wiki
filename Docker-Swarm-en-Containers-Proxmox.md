@@ -40,8 +40,6 @@ features: keyctl=1,nesting=1
 unprivileged: 0
 ```
 
-> Ideas para hardenear no el LXC Container, sino el Docker, aquí: https://gist.github.com/Drallas/e03eb5a4f68bb526f920a423455bc0c9#set-userns-remap
-
 5. Se enciende el container, se entra a él
 
 ```shell
