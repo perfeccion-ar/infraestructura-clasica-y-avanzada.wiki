@@ -1,5 +1,7 @@
 # 📝 Guía Tutorial para Docentes Técnicos en Escuelas de Mendoza
 
+Nahuel Palacio
+
 Este tutorial detalla los pasos y trámites esenciales para que un técnico con título terciario pueda empezar a presentarse a llamados (concursos) y tomar horas en escuelas de la provincia.
 
 ---
