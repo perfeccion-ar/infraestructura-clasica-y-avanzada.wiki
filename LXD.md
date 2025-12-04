@@ -854,7 +854,12 @@ Primero vamos a permitir anidación o "nesting". Luego, relajaremos dos opciones
 > Nos podemos permitir que docker trabaje privilegiado: al fin y al cabo, el mismo demonio está también contenido (en LXD)
 
 ```shell
-lxc config set ubuntu-24-test security.nesting=true security.syscalls.intercept.mknod=true security.syscalls.intercept.setxattr=true
+LXD_CONTAINER=ubuntu-24-test
+lxc config set $LXD_CONTAINER security.nesting=true
+lxc config set $LXD_CONTAINER security.syscalls.intercept.mknod=true
+lxc config set $LXD_CONTAINER security.syscalls.intercept.setxattr=true
+
+lxc config set $LXD_CONTAINER security.privileged true
 ```
 
 Resta reiniciar el container
