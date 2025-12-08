@@ -66,7 +66,7 @@ Estas son [las certificaciones que entregamos, y las condiciones para obtenerlas
 
 Cada alumno gratuitamente recibe su propia VPS / LXD Container / VM, alojado en nuestros servers "sociales": un poderoso metal contratado en Hetzner para Producción, y un Proxmox alojado en la escuela para ambientes Dev.
 
-El alumno es responsable de lo que allí instala y aloja. También puede usarlo para hacer dinero con lo que aquí aprenda: páginas web, aulas virtuales, etc: hostear _sus primeros trabajos_
+El alumno es responsable de lo que allí instala y aloja. También puede usarlo para hacer dinero con lo que aquí aprenda: páginas web, aulas virtuales,  hostear _sus primeros trabajos_, etc.
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/4103cd50-b501-41e5-ad84-9f6e82366d08" width="50%">
