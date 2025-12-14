@@ -30,4 +30,4 @@ Para la clave:
 
     ❯ kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath={.data.password} | base64 -d                              ⏎
 
-Clave obtenida (no hay peligro que se vea aquí): SzmMdjAj6oNq6g8i
+Clave obtenida (no hay peligro que se vea aquí): SzmMdjAj6oNq6g8i (usuario admin)
