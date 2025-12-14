@@ -12,10 +12,12 @@ La conexión la hicimos al pod, no al service
 
 Dada la conexión estable y andando al server microk8s
 
-[s@bebop] ~/infraestructura-clasica-y-avanzada/microk8s/test-ingress-microk8s.perfeccion.ar (main) ⚡ 
-❯ kubectl get pods -n argocd -l app.kubernetes.io/name=argocd-server                                                             ⏎
-NAME                             READY   STATUS    RESTARTS        AGE
-argocd-server-565799988d-tnb6p   1/1     Running   293 (17m ago)   3d1h
+    [s@bebop] ~/infraestructura-clasica-y-avanzada/microk8s/test-ingress-microk8s.perfeccion.ar (main) ⚡ 
+    ❯ kubectl get pods -n argocd -l app.kubernetes.io/name=argocd-server                                                             ⏎
+    NAME                             READY   STATUS    RESTARTS        AGE
+    argocd-server-565799988d-tnb6p   1/1     Running   293 (17m ago)   3d1h
+
+Ya tenemos el nombre del pod. Si lo editamos con `kubectl edit pod argocd-server-565799988d-tnb6p -n argocd`y lo miramos un poco, vamos a enterarnos que exhibe el 8080, no el 443. Nos proxeamos ahí:
 
     [s@bebop] ~/infraestructura-clasica-y-avanzada/microk8s/test-ingress-microk8s.perfeccion.ar (main) ⚡ 
     ❯ kubectl port-forward pod/argocd-server-565799988d-tnb6p -n argocd 8080:8080
