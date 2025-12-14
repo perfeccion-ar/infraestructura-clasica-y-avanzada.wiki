@@ -5,8 +5,9 @@
 
 Artículo orientado al despliegue y uso de Microk8s bajo nuestro Proxmox. 
 
-> Relacionado: Experiencias y despliegue de Kubernetes **en otros ambientes**
-
+> Relacionado: 
+> - [ArgoCD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Argocd)
+> - Experiencias y despliegue de Kubernetes **en otros ambientes**
 > - En Raspberry, PC o VPS, con Microk8s: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Microk8s
 > - En Gcloud, con GKE, siga el video y aplique los códigos disponibles en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/gcloud/nginx-ingress-gke-example-bundle
 
