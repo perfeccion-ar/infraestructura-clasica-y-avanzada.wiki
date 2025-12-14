@@ -1,0 +1,30 @@
+> Para acceder vea https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#t%C3%BAnel-para-el-kubectl-por-consola
+
+# Experiencia dic 2025
+
+Instalado por Adrián mediante estas instrucciones
+
+https://www.youtube.com/watch?v=pJCfvREZFdU
+
+La única diferencia es que la conexión al servicio no anduvo, luego lo investigamos bien, porque nosotros tenemos mas capas de red, y porque el tutorial estaba basado en Minikube, no en Microk8s
+
+La conexión la hicimos al pod, no al service
+
+Dada la conexión estable y andando al server microk8s
+
+[s@bebop] ~/infraestructura-clasica-y-avanzada/microk8s/test-ingress-microk8s.perfeccion.ar (main) ⚡ 
+❯ kubectl get pods -n argocd -l app.kubernetes.io/name=argocd-server                                                             ⏎
+NAME                             READY   STATUS    RESTARTS        AGE
+argocd-server-565799988d-tnb6p   1/1     Running   293 (17m ago)   3d1h
+
+    [s@bebop] ~/infraestructura-clasica-y-avanzada/microk8s/test-ingress-microk8s.perfeccion.ar (main) ⚡ 
+    ❯ kubectl port-forward pod/argocd-server-565799988d-tnb6p -n argocd 8080:8080
+
+Y listo, ya se puede usar entrando a http://localhost:8080
+
+Para la clave:
+
+    [s@bebop] ~/infraestructura-clasica-y-avanzada/microk8s/test-ingress-microk8s.perfeccion.ar (main) ⚡ 
+    ❯ kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath={.data.password} | base64 -d                              ⏎
+
+Clave obtenida (no hay peligro que se vea aquí): SzmMdjAj6oNq6g8i
