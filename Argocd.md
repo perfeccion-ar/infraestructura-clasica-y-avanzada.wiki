@@ -10,23 +10,24 @@ La única diferencia es que la conexión al servicio no anduvo, luego lo investi
 
 La conexión la hicimos al pod, no al service
 
-Dada la conexión estable y andando al server microk8s
+Para reproducir: chequear con `kubectl get ns` [si tenemos el túnel andando](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#t%C3%BAnel-para-el-kubectl-por-consola). También podemos usar a algún container del Proxmox con el comando kubectl instalado.
 
-    [s@bebop] ~/infraestructura-clasica-y-avanzada/microk8s/test-ingress-microk8s.perfeccion.ar (main) ⚡ 
+Para ambos casos, debemos tener [el `.kube/config` bien configurado](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#el-archivo-de-contexto).
+
+Si llegamos bein al cluster, buscamos este pod:
+
     ❯ kubectl get pods -n argocd -l app.kubernetes.io/name=argocd-server                                                             ⏎
     NAME                             READY   STATUS    RESTARTS        AGE
     argocd-server-565799988d-tnb6p   1/1     Running   293 (17m ago)   3d1h
 
 Ya tenemos el nombre del pod. Si lo editamos con `kubectl edit pod argocd-server-565799988d-tnb6p -n argocd`y lo miramos un poco, vamos a enterarnos que exhibe el 8080, no el 443. Nos proxeamos ahí:
 
-    [s@bebop] ~/infraestructura-clasica-y-avanzada/microk8s/test-ingress-microk8s.perfeccion.ar (main) ⚡ 
     ❯ kubectl port-forward pod/argocd-server-565799988d-tnb6p -n argocd 8080:8080
 
 Y listo, ya se puede usar entrando a http://localhost:8080
 
 Para la clave:
 
-    [s@bebop] ~/infraestructura-clasica-y-avanzada/microk8s/test-ingress-microk8s.perfeccion.ar (main) ⚡ 
     ❯ kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath={.data.password} | base64 -d                              ⏎
 
 Clave obtenida (no hay peligro que se vea aquí): SzmMdjAj6oNq6g8i
