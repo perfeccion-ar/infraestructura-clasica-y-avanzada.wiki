@@ -38,10 +38,11 @@ Clave obtenida (no hay peligro que se vea aquí): SzmMdjAj6oNq6g8i (usuario admi
 Además de usar un navegador apuntado a http://localhost:8080, también podemos conectarnos a un shell
 
 ```shell
-sudo pacman /S argocd
+sudo pacman -S argocd
 
 argocd login localhost:8080                                                                                                                                                                                                                                           
 WARNING: server certificate had error: error creating connection: tls: failed to verify certificate: x509: certificate signed by unknown authority. Proceed insecurely (y/n)? y
+
 Username: admin
 Password: 
 'admin:login' logged in successfully
