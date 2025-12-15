@@ -2,9 +2,10 @@
 
 # Experiencia dic 2025
 
-Instalado por Adrián mediante estas instrucciones
+Instalado por Adrián mediante estas instrucciones: 
 
-https://www.youtube.com/watch?v=pJCfvREZFdU
+- https://www.youtube.com/watch?v=pJCfvREZFdU
+- https://github.com/TheAutomationRules/argocd/blob/main/Video_01/README.md
 
 La única diferencia es que la conexión al servicio no anduvo, luego lo investigamos bien, porque nosotros tenemos mas capas de red, y porque el tutorial estaba basado en Minikube, no en Microk8s
 
@@ -31,3 +32,24 @@ Para la clave:
     ❯ kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath={.data.password} | base64 -d                              ⏎
 
 Clave obtenida (no hay peligro que se vea aquí): SzmMdjAj6oNq6g8i (usuario admin)
+
+## Acceso por terminal
+
+Además de usar un navegador apuntado a http://localhost:8080, también podemos conectarnos a un shell
+
+```shell
+sudo pacman /S argocd
+
+argocd login localhost:8080                                                                                                                                                                                                                                           
+WARNING: server certificate had error: error creating connection: tls: failed to verify certificate: x509: certificate signed by unknown authority. Proceed insecurely (y/n)? y
+Username: admin
+Password: 
+'admin:login' logged in successfully
+Context 'localhost:8080' updated
+```
+
+Allí se pueden lanzar algunos comandos, como
+
+    argocd account update-password
+
+TODO: Continuar video e instrucciones en https://github.com/TheAutomationRules/argocd/blob/main/Video_01/README.md
