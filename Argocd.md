@@ -15,7 +15,7 @@ Para reproducir: chequear con `kubectl get ns` [si tenemos el túnel andando](ht
 
 Debemos además tener [el `.kube/config` bien configurado](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#el-archivo-de-contexto).
 
-Si llegamos bein al cluster, buscamos este pod:
+Si llegamos bien al cluster, buscamos este pod:
 
     ❯ kubectl get pods -n argocd -l app.kubernetes.io/name=argocd-server                                                             ⏎
     NAME                             READY   STATUS    RESTARTS        AGE
