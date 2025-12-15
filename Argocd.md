@@ -10,9 +10,9 @@ La única diferencia es que la conexión al servicio no anduvo, luego lo investi
 
 La conexión la hicimos al pod, no al service
 
-Para reproducir: chequear con `kubectl get ns` [si tenemos el túnel andando](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#t%C3%BAnel-para-el-kubectl-por-consola). También podemos usar a algún container del Proxmox con el comando kubectl instalado.
+Para reproducir: chequear con `kubectl get ns` [si tenemos el túnel andando](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#t%C3%BAnel-para-el-kubectl-por-consola). No debería ser uno de nuestros containers adentro del Proxmox, porque necesitamos un navegador completo.
 
-Para ambos casos, debemos tener [el `.kube/config` bien configurado](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#el-archivo-de-contexto).
+Debemos además tener [el `.kube/config` bien configurado](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#el-archivo-de-contexto).
 
 Si llegamos bein al cluster, buscamos este pod:
 
