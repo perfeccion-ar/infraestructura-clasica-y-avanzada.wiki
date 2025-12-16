@@ -61,4 +61,30 @@ Allí se pueden lanzar algunos comandos, como
 
     argocd account update-password
 
-TODO: Continuar video e instrucciones en https://github.com/TheAutomationRules/argocd/blob/main/Video_01/README.md
+Ahora agregamos el repositorio del ejemplo del video
+
+    argocd repo add https://github.com/TheAutomationRules/argocd.git
+
+El problema es que si estamos en microk8s y no en minikube, como sale en el ejemplo, podemos recibir este mensaje:
+
+_{"level":"fatal","msg":"rpc error: code = Unknown desc = error testing repository connectivity: unable to ls-remote HEAD on repository: failed to list refs: Get \"https://github.com/TheAutomationRules/argocd.git/info/refs?service=git-upload-pack\": dial tcp: lookup github.com on 10.152.183.10:53: server misbehaving","time":"2025-12-15T22:15:41-03:00"_
+
+Si aparece ese error, se debe al CoreDNS interno de Microk8s, se resuelve entrando al host del microk8s, y cambiando esa configuración:
+
+    microk8s kubectl -n kube-system edit configmap coredns
+
+Donde dice
+
+    forward . /etc/resolv.conf
+
+cambiarlo por algo así:
+
+    forward . 8.8.8.8 1.1.1.1
+
+Ahora si:
+
+    argocd repo add https://github.com/TheAutomationRules/argocd.git
+
+    Repository 'https://github.com/TheAutomationRules/argocd.git' <-------------------- resuelto
+
+# TODO: Continuar video e instrucciones en https://github.com/TheAutomationRules/argocd/blob/main/Video_01/README.md
