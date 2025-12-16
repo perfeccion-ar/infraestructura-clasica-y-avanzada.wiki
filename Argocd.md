@@ -35,11 +35,19 @@ Clave obtenida (no hay peligro que se vea aquí): SzmMdjAj6oNq6g8i (usuario admi
 
 ## Acceso por terminal
 
-Además de usar un navegador apuntado a http://localhost:8080, también podemos conectarnos a un shell
+Además de usar un navegador apuntado a http://localhost:8080, también podemos conectarnos a un shell llamado **argocd**
+
+Para instalar ese shell en Archlinux:
+
+    sudo pacman -S argocd
+
+Para instalar en Ubuntu
+
+- https://www.dropvps.com/blog/install-argocd-cli-ubuntu-25-10/
+
+Ahora si, veamos que se puede hacer con esa shell. Primero, nos conectamos:
 
 ```shell
-sudo pacman -S argocd
-
 argocd login localhost:8080                                                                                                                                                                                                                                           
 WARNING: server certificate had error: error creating connection: tls: failed to verify certificate: x509: certificate signed by unknown authority. Proceed insecurely (y/n)? y
 
