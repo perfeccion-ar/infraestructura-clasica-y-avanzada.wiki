@@ -24,7 +24,7 @@ No te pierdas los días que enseñamos a los padawans a los alumnos a *tunelears
 
 Cuando ya sabemos tunelearnos hacia nuestro container, podemos tunelear VScode, instalado en la máquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos sentados allá.
 
-También podemos poner a servir VSCode como un server. ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
+También podemos poner a servir VSCode como un server, servido por http, al estilo de Cloud9. Ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
 
 Otra, podemos usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
   - https://www.youtube.com/watch?v=MND1vjVuDOQ
