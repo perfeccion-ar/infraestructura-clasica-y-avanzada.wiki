@@ -7,8 +7,8 @@ A veces podemos conectarnos simplemente al servidor, y programar adentro. No es 
 
 Hay muchos trucos para ello:
 
-- Usar una VPN: pero requiere de mostrar toda una infra, servicios y clientes para ello.
-- La clásica: SSH
+- Usar una VPN: pero requiere de montar toda una infra, servicios y clientes para ello.
+- La clásica: SSH, lo que usaría Peter Parker si fuera Administrador de Sistemas. Saber tunelearse a cualquier lado, a veces transitoriamente, para resolver un problema y salir. Requiere de:
   - Hacerse competente con un multiplexador de ventanas [como Byobu](https://github.com/pancutan/byobu-cheatsheet/blob/main/Mi_Byobu_Cheatsheet_advanced.pdf)
   - Saber usar bien un editor (Vim, Nano, LunarVim, Emacs, etc)
   - Y trabajar directamente adentro de la VPS o del Container Proxmox o LXD asignado. 
