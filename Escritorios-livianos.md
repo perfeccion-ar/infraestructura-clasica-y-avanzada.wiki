@@ -1,10 +1,17 @@
 No siempre se cuenta con un equipo nuevo, capaz de correr todos los experimentos que aquí hacemos.
 
-A veces podemos conectarnos simplemente al servidor, y programar adentro.
+A veces podemos conectarnos simplemente al servidor, y programar adentro. No es hackear, pero se parece bastante.
+
+<img width="1024" height="575" alt="image" src="https://github.com/user-attachments/assets/71884dd0-b81f-4cc8-adc1-5f69acb71424" />
+
 
 Hay muchos trucos para ello:
 
-- La clásica: hacerse competente con un multiplexador de ventanas [como Byobu](https://github.com/pancutan/byobu-cheatsheet/blob/main/Mi_Byobu_Cheatsheet_advanced.pdf), saber usar bien un editor (Vim, Nano, LunarVim, Emacs, etc), y trabajar directamente adentro de su VPS / Container. 
+- Usar una VPN: pero requiere de mostrar toda una infra, servicios y clientes para ello.
+- La clásica: SSH
+  - Hacerse competente con un multiplexador de ventanas [como Byobu](https://github.com/pancutan/byobu-cheatsheet/blob/main/Mi_Byobu_Cheatsheet_advanced.pdf)
+  - Saber usar bien un editor (Vim, Nano, LunarVim, Emacs, etc)
+  - Y trabajar directamente adentro de la VPS o del Container Proxmox o LXD asignado. 
 No te pierdas los días que enseñamos a los padawans a los alumnos a *tunelearse* a sus containers, y a los servicios que tenemos (Kubernetes, Bases de datos, etc)
   - Ejemplo accediendo a una MySQL "escondida" adentro del metal en Finlandia](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/T%C3%BAneles,-aplicados-a-MySQL)
   - [Ejemplo al Bastión del Proxmox](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#el-basti%C3%B3n)
