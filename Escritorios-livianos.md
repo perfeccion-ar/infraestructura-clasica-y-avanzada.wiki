@@ -4,10 +4,9 @@ A veces podemos conectarnos simplemente al servidor, y programar adentro.
 
 Hay muchos trucos para ello:
 
-- La clásica: hacerse competente con un multiplexador de ventanas [como Byobu](https://github.com/pancutan/byobu-cheatsheet/blob/main/Mi_Byobu_Cheatsheet_advanced.pdf), saber usar bien un editor (Vim, Nano, LunarVim, Emacs, etc), y trabajar directamente adentro de su VPS / Container.
-- Tunelear VScode dentro de un server o Container, y programar como si estuviéramos allí
-- [Poner a servir VSCode como un server](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
-
+- La clásica: hacerse competente con un multiplexador de ventanas [como Byobu](https://github.com/pancutan/byobu-cheatsheet/blob/main/Mi_Byobu_Cheatsheet_advanced.pdf), saber usar bien un editor (Vim, Nano, LunarVim, Emacs, etc), y trabajar directamente adentro de su VPS / Container. No te pierdas los días que días que enseñanos a los padawans a tunelearse a sus containers y a los servicios que tenemos (Kubernetes, Bases de datos, etc)
+- Tunelear VScode, instalado en la maquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos allí
+- Poner a servir VSCode como un server. ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
 - Usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
   - https://www.youtube.com/watch?v=MND1vjVuDOQ
   - https://www.youtube.com/watch?v=ZHIgO-OL4xg
