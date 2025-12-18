@@ -64,7 +64,7 @@ Estas son [las certificaciones que entregamos, y las condiciones para obtenerlas
 
 ## [Containers LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD) de los alumnos
 
-Cada alumno gratuitamente recibe su propia VPS / LXD Container / VM, alojado en nuestros servers "sociales": un poderoso metal contratado en Hetzner para Producción, y un Proxmox alojado en la escuela para ambientes Dev.
+Cada alumno gratuitamente recibe su propia VPS / LXD Container / VM, alojado en nuestros servers "sociales": un poderoso metal contratado en Hetzner para Producción. También tenemos un Proxmox alojado en la escuela para ambientes Dev. De hecho, si su equipo personal se encuentra *muy limitado*, [puede programar directamente adentro de su espacio de trabajo, sin sacrificar potencia local](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escritorios-livianos).
 
 El alumno es responsable de lo que allí instala y aloja. También puede usarlo para hacer dinero con lo que aquí aprenda: páginas web, aulas virtuales,  hostear _sus primeros trabajos_, etc.
 
