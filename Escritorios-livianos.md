@@ -1,0 +1,16 @@
+No siempre se cuenta con un equipo nuevo, capaz de correr todos los experimentos que aquí hacemos.
+
+A veces podemos conectarnos simplemente al servidor, y programar adentro.
+
+Hay muchos trucos para ello:
+
+- Tunelear VScode dentro de un server o Container, y programar como si estuviéramos allí
+- [Poner a servir VSCode como un server](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
+
+- Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
+  - https://www.youtube.com/watch?v=MND1vjVuDOQ
+  - https://www.youtube.com/watch?v=ZHIgO-OL4xg
+- Usar Apache Guacamole (a implementar)
+- Usar un escritorio en una VM usando los hipervisores de 
+  - Proxmox: solicitar acceso a Sergio o a Javier
+  - O de [LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas#creaci%C3%B3n-y-administraci%C3%B3n-de-una-vm-bajo-el-hypervisor-de-lxd) - solictar también habilitación a Sergio o a Javier.
