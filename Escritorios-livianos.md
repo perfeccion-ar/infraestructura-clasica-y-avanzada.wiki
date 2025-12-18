@@ -4,24 +4,34 @@ A veces podemos conectarnos simplemente al servidor, y programar adentro. No es 
 
 <img width="1024" height="575" alt="image" src="https://github.com/user-attachments/assets/71884dd0-b81f-4cc8-adc1-5f69acb71424" />
 
-
 Hay muchos trucos para ello:
 
 - Usar una VPN: pero requiere de montar toda una infra, servicios y clientes para ello.
 - La clásica: SSH, lo que usaría Peter Parker si fuera Administrador de Sistemas. Saber tunelearse a cualquier lado, a veces transitoriamente, para resolver un problema y salir. Requiere de:
-  - Hacerse competente con un multiplexador de ventanas [como Byobu](https://github.com/pancutan/byobu-cheatsheet/blob/main/Mi_Byobu_Cheatsheet_advanced.pdf)
-  - Saber usar bien un editor (Vim, Nano, LunarVim, Emacs, etc)
-  - Y trabajar directamente adentro de la VPS o del Container Proxmox o LXD asignado. 
+  1. Saber usar ssh como cliente y como servidor
+  2. Saber crear y publicar llaves ssh
+  3. Distinguir llaves que ya no se usan (dsa, rsa, de las nuevas (ed25519)
+  4. Hacerse competente con un multiplexador de ventanas [como Byobu](https://github.com/pancutan/byobu-cheatsheet/blob/main/Mi_Byobu_Cheatsheet_advanced.pdf)
+  5. Saber usar bien un editor (Vim, Nano, LunarVim, Emacs, etc)
+  
+Una vez que sabemos todo eso, ya podemos trabajar directamente adentro de la VPS, o adentro del Container Proxmox o LXD asignado. 
+
 No te pierdas los días que enseñamos a los padawans a los alumnos a *tunelearse* a sus containers, y a los servicios que tenemos (Kubernetes, Bases de datos, etc)
   - Ejemplo accediendo a una MySQL "escondida" adentro del metal en Finlandia](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/T%C3%BAneles,-aplicados-a-MySQL)
   - [Ejemplo al Bastión del Proxmox](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#el-basti%C3%B3n)
   - [Ejemplo hacia nuestro Kubernetes](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes)
   - [Ejemplo exponiendo (proxeando) puertos hacia containers LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#crear-accesos-para-que-puedan-entrar-desde-afuera-del-host-a-un-container--vm)
-- Cuando ya sabemos tunelearnos hacia nuestro container, podemos tunelear VScode, instalado en la máquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos sentados allá.
-- Poner a servir VSCode como un server. ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
-- Usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
+
+Cuando ya sabemos tunelearnos hacia nuestro container, podemos tunelear VScode, instalado en la máquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos sentados allá.
+
+También podemos poner a servir VSCode como un server. ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
+
+Otra, podemos usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
   - https://www.youtube.com/watch?v=MND1vjVuDOQ
   - https://www.youtube.com/watch?v=ZHIgO-OL4xg
+
+Más ideas:
+
 - Usar Apache Guacamole (a implementar)
 - Usar un escritorio en una VM usando los hipervisores de 
   - Proxmox: solicitar acceso a Sergio o a Javier
