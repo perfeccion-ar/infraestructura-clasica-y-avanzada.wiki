@@ -10,7 +10,7 @@ No te pierdas los días que enseñamos a los padawans a los alumnos a *tunelears
   - [Ejemplo al Bastión del Proxmox](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#el-basti%C3%B3n)
   - [Ejemplo hacia nuestro Kubernetes](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes)
   - [Ejemplo exponiendo (proxeando) puertos hacia containers LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#crear-accesos-para-que-puedan-entrar-desde-afuera-del-host-a-un-container--vm)
-- Cuando ya sabemos tunelearnos hacia nuestro container, podemos tunelear VScode, instalado en la máquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos sentados alla.
+- Cuando ya sabemos tunelearnos hacia nuestro container, podemos tunelear VScode, instalado en la máquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos sentados allá.
 - Poner a servir VSCode como un server. ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
 - Usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
   - https://www.youtube.com/watch?v=MND1vjVuDOQ
