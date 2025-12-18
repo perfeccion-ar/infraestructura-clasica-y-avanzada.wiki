@@ -7,7 +7,7 @@ Hay muchos trucos para ello:
 - Tunelear VScode dentro de un server o Container, y programar como si estuviéramos allí
 - [Poner a servir VSCode como un server](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
 
-- Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
+- Usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
   - https://www.youtube.com/watch?v=MND1vjVuDOQ
   - https://www.youtube.com/watch?v=ZHIgO-OL4xg
 - Usar Apache Guacamole (a implementar)
