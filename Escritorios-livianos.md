@@ -6,6 +6,10 @@ Hay muchos trucos para ello:
 
 - La clásica: hacerse competente con un multiplexador de ventanas [como Byobu](https://github.com/pancutan/byobu-cheatsheet/blob/main/Mi_Byobu_Cheatsheet_advanced.pdf), saber usar bien un editor (Vim, Nano, LunarVim, Emacs, etc), y trabajar directamente adentro de su VPS / Container. 
 No te pierdas los días que enseñamos a los padawans a los alumnos a *tunelearse* a sus containers, y a los servicios que tenemos (Kubernetes, Bases de datos, etc)
+  - Ejemplo accediendo a una MySQL "escondida" adentro del metal en Finlandia](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/T%C3%BAneles,-aplicados-a-MySQL)
+  - [Ejemplo al Bastión del Proxmox](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#el-basti%C3%B3n)
+  - [Ejemplo hacia nuestro Kubernetes](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes)
+  - [Ejemplo exponiendo (proxeando) puertos hacia containers LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#crear-accesos-para-que-puedan-entrar-desde-afuera-del-host-a-un-container--vm)
 - Tunelear VScode, instalado en la maquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos allí
 - Poner a servir VSCode como un server. ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
 - Usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
