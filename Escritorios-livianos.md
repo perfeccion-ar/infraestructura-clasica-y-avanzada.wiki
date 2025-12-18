@@ -14,4 +14,4 @@ Hay muchos trucos para ello:
 - Usar Apache Guacamole (a implementar)
 - Usar un escritorio en una VM usando los hipervisores de 
   - Proxmox: solicitar acceso a Sergio o a Javier
-  - O de [LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas#creaci%C3%B3n-y-administraci%C3%B3n-de-una-vm-bajo-el-hypervisor-de-lxd) - solictar también habilitación a Sergio o a Javier.
+  - O de [LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Hypervisor-Web-para-LXD.-Creaci%C3%B3n-y-personalizaci%C3%B3n-de-VM-con-ventanas#creaci%C3%B3n-y-administraci%C3%B3n-de-una-vm-bajo-el-hypervisor-de-lxd) - solicitar también habilitación a Sergio o a Javier.
