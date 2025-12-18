@@ -22,7 +22,7 @@ No te pierdas los días que enseñamos a los padawans a los alumnos a *tunelears
   - [Ejemplo hacia nuestro Kubernetes](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes)
   - [Ejemplo exponiendo (proxeando) puertos hacia containers LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD#crear-accesos-para-que-puedan-entrar-desde-afuera-del-host-a-un-container--vm)
 
-Cuando ya sabemos tunelearnos hacia nuestro container, podemos tunelear VScode, instalado en la máquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos sentados allá.
+Cuando ya sabemos tunelearnos hacia nuestro container, podemos tunelear IDEs como VScode, o Pycharm, instalados en la máquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos sentados allá.
 
 También podemos poner a servir VSCode como un server, servido por http, al estilo de Cloud9. Ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
 
