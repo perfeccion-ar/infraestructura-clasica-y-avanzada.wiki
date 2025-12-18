@@ -32,9 +32,9 @@ La idea es que vaya adelantando lo básico, y que  practique con nosotros lo que
 
 ## Cursado
 
-Nos reunimos una vez por semana online, y otra vez por semana presencialmente, según disponibilidad de los miembros. El cursado dura aproximadamente un año y medio. En Agosto de 2025 debería comenzar una nueva comisión.
+Nos reunimos una vez por semana online, y otra vez por semana presencialmente, según disponibilidad de los miembros. El cursado dura aproximadamente dos años, porque vamos despacio: nuestro ritmo es esencialmente el de un grupo de amigos que tratan de tener al menos dos juntadas al mes para nerdear, e instalar "cosas" entre todos.
 
-Durante los encuentros aprendemos a crear nuestros propios ambientes, a instalar servidores caseros, VPS y Cloud. Hacemos, en definitiva, autohosting para nuestras páginas y aplicaciones web.
+Durante los encuentros aprendemos a crear nuestros propios ambientes, a instalar servidores caseros, VPS y Cloud. Hacemos, en definitiva, autohosting, server housing para nuestras páginas y nuestras aplicaciones web.
 
 También instalamos servicios, por ejemplo, cualquiera de estos: https://selfh.st/apps/ - aprendemos a automatizar sus funciones con Python y Bash, y los administramos:
 
