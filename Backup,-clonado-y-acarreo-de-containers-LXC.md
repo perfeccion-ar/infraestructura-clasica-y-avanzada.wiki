@@ -37,7 +37,7 @@ Sigue los siguientes comandos para "exportar" tu contenedor como una imagen. O i
 
 ```shell
 $ lxc image rm dev01-image # Por si ya hubiera una imagen anterior
-$ lxc publish balancer --reuse --alias dev01-image # el --reuse creo que no funciona, por eso la instrucción anterior
+$ lxc publish dev01 --reuse --alias dev01-image # el --reuse creo que no funciona, por eso la instrucción anterior
 $ lxc image list # Para ver cuanto ocupa
 $ lxc image export dev01-image dev01-image-exported-v1 # (si, sin extensión)
 $ lxc image rm dev01-image # De nuevo, por si no se desea dejar espacio ocupado
