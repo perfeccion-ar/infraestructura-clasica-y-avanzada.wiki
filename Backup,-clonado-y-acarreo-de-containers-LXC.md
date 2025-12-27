@@ -31,6 +31,39 @@ Y disfruta de tu nuevo container clonado.
 
 ## Transferencia de una imagen a un host diferente
 
+Antes, chequee en el origen y en el destino la versión de LXD con
+
+    lxd --version
+
+En destino, revise las versiones disponibles con
+
+
+
+```shell
+snap info lxd
+
+channels:
+  5.21/stable:      5.21.4-9eb1368 2025-12-06 (36971) 124MB -
+  5.21/candidate:   5.21.4-6acc8e6 2025-12-17 (37155) 124MB -
+  5.21/beta:        ↑                                       
+  5.21/edge:        git-ac7a1ed    2025-12-17 (37152) 124MB -
+  latest/stable:    6.6-a89d075    2025-12-10 (37006) 119MB -
+  latest/candidate: 6.6-2dcd56e    2025-12-18 (37188) 119MB -
+  latest/beta:      ↑                                       
+  latest/edge:      git-2324933    2025-12-19 (37213) 119MB -
+  6/stable:         6.6-a89d075    2025-12-08 (37006) 119MB -
+  6/candidate:      6.6-2dcd56e    2025-12-18 (37188) 119MB -
+  6/beta:           ↑                                       
+  6/edge:           git-2324933    2025-12-19 (37213) 119MB -
+```
+
+Por ejemplo, si ya ha instalado LXD en el destino con un simple `sudo snap install lxd`, podría estar en una versión 5.21, y podría no coincidir con la versión de origen (ejemplo: 6). En ese caso, debe remover LXD y reinstalar LXD en destino
+
+Siguiendo ese escenario, y cuidado si ya tiene containers:
+
+    sudo snap remove lxd
+    snap install lxd --channel=6/stable
+
 ### En el Host origen:
 
 Sigue los siguientes comandos para "exportar" tu contenedor como una imagen. O incluso mejor, como un archivo que te puedas llevar. Es lo mejor, si no has puesto a tu LXD en modo cluster. Incluso puedes versionar y almacenar tus imágenes (v1, v2, etc.)
