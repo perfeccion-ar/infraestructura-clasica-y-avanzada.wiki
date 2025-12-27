@@ -57,6 +57,9 @@ Si has creado [proxies hacia el container](https://github.com/perfeccion-ar/infr
 Ahora, puedes crear en el destino un nuevo contenedor "dev02", basado en esa imagen, llamándolo por su alias
 
     $ lxc launch dev01-image-exported-v1 dev02
+    $ lxc image rm dev01-image-exported-v1 # Si no se desea seguir ocupando lugar (ver cuanto ocupa con lxc image list)
+
+
 
 ## Errores asociados al importar nuevos contenedores
 
