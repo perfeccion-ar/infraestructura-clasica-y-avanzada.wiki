@@ -190,3 +190,15 @@ Finalmente, una configuración recomendada en el servicio de destino
         CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
+
+## Cloudflare como Reverse Proxy
+
+Si usted protesta a Movistar porque los abonados no pueden llegar a un server europeo, no será escuchado. Pero a quien Movistar escucha y muy bien, o al menos la Liga, es al poderoso Cloudflare cuando le bloquean sus rangos. Y Cloudflare también puede hacer de Proxy Reverse.
+
+Una consecuencia en la búsqueda de certificados SSL firmados, y gratuitos, es descubrir que Cloudflare también puede proxearnos.
+
+Si no le molesta perder algo de soberanía y configuraciones propias, especiales en su propios Apaches y Nginx, siga este artículo.
+
+Artículo relacionado: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/HTTPS,-Let's-Encrypt-y-Cloudflare#cloudflare
+
+<img width="1564" height="760" alt="image" src="https://github.com/user-attachments/assets/4aa2ebd0-dc3b-4ab3-897d-ad899c6bca43" />
