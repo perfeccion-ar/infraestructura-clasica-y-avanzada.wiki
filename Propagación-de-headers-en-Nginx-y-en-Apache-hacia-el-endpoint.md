@@ -199,9 +199,11 @@ Finalmente, una configuración recomendada en el servicio de destino
 
 Si usted protesta a Movistar porque los abonados no pueden llegar a un server europeo, no será escuchado. Pero a quien Movistar escucha y muy bien, o al menos la Liga, es al poderoso Cloudflare cuando le bloquean sus rangos. Y Cloudflare también puede hacer de Proxy Reverse.
 
-Una consecuencia en la búsqueda de certificados SSL firmados, y gratuitos, es descubrir que Cloudflare también puede proxearnos.
+Una consecuencia en la búsqueda de certificados SSL firmados, y gratuitos, es descubrir que Cloudflare también puede proxearnos, y en forma muy rápida y simple.
 
-Si no le molesta perder algo de soberanía y configuraciones propias, especiales en su propios Apaches y Nginx, siga este artículo.
+No es mala opción si no le molesta perder algo de soberanía, y configuraciones especiales como las mencionadas, adentro de su propios Apaches y Nginx. 
+
+Por ejemplo lo de la propagación del host es posible que deba hacerlo usando Cloudflare Workers. Finalmente, Cloudflare si bien es gratis, como todo lo que es cloud, cobra **muchísimo** por cualquier otro servicio que no esté en su plan gratis:
 
 Artículo relacionado: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/HTTPS,-Let's-Encrypt-y-Cloudflare#cloudflare
 
