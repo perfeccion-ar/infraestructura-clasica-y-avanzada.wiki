@@ -131,9 +131,11 @@ Otra opción para tener SSL gratis, es dar de alta nuestro dominio en los DNS de
 
 Puede ocurrir, cuando hacemos proxy reverse hacia otros destinos, como un Apache, o un Ingress, que debamos indicar en la parte de configuración avanzada la propagación explícita del host header. Algo así:
 
+```nginx
 proxy_set_header host $host;
 proxy_set_header X-Real-IP $remote_addr;
 proxy_set_header X-Forward-For $proxy_add_x_forwarded_for;
 proxy_set_header X-forwarded-proto $scheme
+```
 
 Al respecto esta sección https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s/test-ingress-microk8s.perfeccion.ar
