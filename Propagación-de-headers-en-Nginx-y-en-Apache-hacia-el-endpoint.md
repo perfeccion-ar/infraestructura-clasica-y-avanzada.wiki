@@ -34,11 +34,15 @@ Por defecto, cuando Nginx, configurado como Proxy Reverse, recibe una petición,
 
 Si has llegado aquí [tras configurar tu Nginx Proxy Manager en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker), o tras configurar el [Ingress de Kubernetes](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s/test-ingress-microk8s.perfeccion.ar), estas líneas corrigen eso.
 
-<img width="1617" height="911" alt="image" src="https://github.com/user-attachments/assets/1ded9cee-bf1c-48a7-a57d-af9ab7cb53be" />
+<div align="center">
 
-<img width="801" height="601" alt="image" src="https://github.com/user-attachments/assets/1f842a67-3cfc-49a4-baf6-77717110d124" />
+</div>
 
-<img width="814" height="680" alt="image" src="https://github.com/user-attachments/assets/1dcdbbac-a974-449d-bc8f-6a16494fde7a" />
+<img width="100%" src="https://github.com/user-attachments/assets/1ded9cee-bf1c-48a7-a57d-af9ab7cb53be" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1f842a67-3cfc-49a4-baf6-77717110d124" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1dcdbbac-a974-449d-bc8f-6a16494fde7a" />
 
 Éste es el desglose de cada una:
 
@@ -201,4 +205,4 @@ Si no le molesta perder algo de soberanía y configuraciones propias, especiales
 
 Artículo relacionado: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/HTTPS,-Let's-Encrypt-y-Cloudflare#cloudflare
 
-<img width="1564" height="760" alt="image" src="https://github.com/user-attachments/assets/4aa2ebd0-dc3b-4ab3-897d-ad899c6bca43" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4aa2ebd0-dc3b-4ab3-897d-ad899c6bca43" />
