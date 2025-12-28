@@ -138,4 +138,7 @@ proxy_set_header X-Forward-For $proxy_add_x_forwarded_for;
 proxy_set_header X-forwarded-proto $scheme
 ```
 
-Al respecto esta sección https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s/test-ingress-microk8s.perfeccion.ar
+Para entender cómo funcionan, revise estos artículos
+
+- https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Propagaci%C3%B3n-de-headers-en-Nginx-y-en-Apache-hacia-el-endpoint
+- https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s/test-ingress-microk8s.perfeccion.ar
