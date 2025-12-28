@@ -24,7 +24,7 @@ El quinto caso es especial. En nuestro grupo, sirvió en dos ocasiones.
 - Cuando el segundo server ya tiene usado el puerto 80 para otros fines, como probar tecnología nueva, especial (Kubernetes, Traefik, etc), y es otro server el que se pone adelante, gestionando varios otros sitios (Ej, Nginx Proxy Manager, Apache)
 - Cuando el segundo server está bloqueado en la región. Caso Movistar en Argentina: muchas ips caen en un rango filtrado para evitar conexiones clandestinas a partidos de fútbol.
 
-Veamos dos implementaciones: una con Nginx Proxy Manager y otra con Apache - independientemente de las preferencias del sysadmin, vale la pena examinar cómo ambos resuelven muy bien¡ necesidades específicas.
+Veamos tres implementaciones: una con Nginx Proxy Manager, otra con Apache, y otra con Cloudflare - independientemente de las preferencias del sysadmin, vale la pena examinar cómo ambos resuelven muy bien¡ necesidades específicas.
 
 ## Nginx como Reverse Proxy
 
