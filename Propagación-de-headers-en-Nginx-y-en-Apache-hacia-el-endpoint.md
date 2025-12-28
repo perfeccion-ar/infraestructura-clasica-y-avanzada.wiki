@@ -1,6 +1,11 @@
-Hemos visto en varias ocasiones como usar Apache o Nginx como ProxyReverso
+Artículos relacionados:
 
-Esto es, cuando la conexión del navegador cliente, llega a un servidor web (Nginx, Apache, etc) y luego los paquetes son servidos, o "proxeados" desde y hacia otro punto, normalmente inaccesible, que puede estar en
+- https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s/test-ingress-microk8s.perfeccion.ar
+- https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker
+
+En el [transcurso del taller](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki), con nuestros muchachos vemos en varias ocasiones la forma de usar [Apache](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)) o [Nginx](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker) no solo como manejadores de Virtualhost, sino como servers de border, y en ese plan, como ProxyReverse.
+
+ProxyReverse es, cuando la conexión del navegador cliente llega a un servidor web (Nginx, Apache, etc). Luego los paquetes son servidos, o "proxeados" desde y hacia otro punto, normalmente inaccesible, que puede estar en
 
 1. Un container LXD interno
 2. Un container Docker
@@ -19,43 +24,167 @@ El quinto caso es especial. En nuestro grupo, sirvió en dos ocasiones.
 - Cuando el segundo server ya tiene usado el puerto 80 para otros fines, como probar tecnología nueva, especial (Kubernetes, Traefik, etc), y es otro server el que se pone adelante, gestionando varios otros sitios (Ej, Nginx Proxy Manager, Apache)
 - Cuando el segundo server está bloqueado en la región. Caso Movistar en Argentina: muchas ips caen en un rango filtrado para evitar conexiones clandestinas a partidos de fútbol.
 
-Veamos dos implementaciones: una con Nginx Proxy Manager y otra con Apache
+Veamos dos implementaciones: una con Nginx Proxy Manager y otra con Apache - independientemente de las preferencias del sysadmin, vale la pena examinar cómo ambos resuelven muy bien¡ necesidades específicas.
 
-## Nginx como Reverse Proxy (Proxy Inverso)
+## Nginx como Reverse Proxy
 
-En esta configuración vamos a "pasar la verdad" al servidor que está detrás de Nginx.
+En esta configuración vamos a "dejar pasar la verdad" al servidor que está detrás de Nginx.
 
-Por defecto, cuando Nginx, configurado como Proxy Reverse, recibe una petición, y la reenvía a otro servidor (como dijimos, una app en un Apache, otro Nginx, Rails, Django, Python, Node.js, Go, etc). El servidor de destino ve que la conexión **viene de Nginx, no del usuario real**.
+Por defecto, cuando Nginx, configurado como Proxy Reverse, recibe una petición, la reenvía a otro servidor (como dijimos, una app en un Apache, otro Nginx, Rails, Django, Python, Node.js, Go, etc). Pero el servidor de destino ve que la conexión **viene de Nginx, no del usuario real**.
 
-Si has llegado aquí [tras configurar tu Nginx Proxy Manager en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker), estas líneas corrigen eso.
+Si has llegado aquí [tras configurar tu Nginx Proxy Manager en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker), o tras configurar el [Ingress de Kubernetes](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s/test-ingress-microk8s.perfeccion.ar), estas líneas corrigen eso.
 
-Aquí tienes el desglose de cada una:
+<img width="1617" height="911" alt="image" src="https://github.com/user-attachments/assets/1ded9cee-bf1c-48a7-a57d-af9ab7cb53be" />
+
+<img width="801" height="601" alt="image" src="https://github.com/user-attachments/assets/1f842a67-3cfc-49a4-baf6-77717110d124" />
+
+<img width="814" height="680" alt="image" src="https://github.com/user-attachments/assets/1dcdbbac-a974-449d-bc8f-6a16494fde7a" />
+
+Éste es el desglose de cada una:
 
 1. proxy_set_header host $host;
+
 Qué hace: Le dice al servidor de destino cuál fue el dominio original que el usuario escribió en su navegador (ej. www.tusitio.com).
 
-Por qué es importante: Sin esto, el servidor interno podría ver su propia IP o nombre interno (como localhost:8080) en lugar del dominio real, lo que rompería los enlaces o redirecciones dentro de tu aplicación.
+Por qué es importante: Sin esto, el servidor interno podría ver su propia IP o nombre interno (como localhost:8080) en lugar del dominio real, lo que rompería los enlaces o redirecciones dentro de la aplicación.
 
 2. proxy_set_header X-Real-IP $remote_addr;
+
 Qué hace: Envía la dirección IP real del usuario en una cabecera llamada X-Real-IP.
 
-Por qué es importante: Si no usas esto, tu aplicación pensará que todas las visitas vienen de la IP de Nginx. Esto es crítico para registros de seguridad (logs) o para bloquear usuarios por IP.
+Por qué es importante: Si no se usa esto, la aplicación en el server Endpoint pensará que todas las visitas vienen de la IP de Nginx. Esto es crítico para inspeccionar **registros de seguridad (logs)** o para **bloquear usuarios por IP**
 
 3. proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-Qué hace: Esta es una lista de IPs. Si el usuario ya pasó por otros proxies antes de llegar a tu Nginx, esta directiva añade la IP del usuario a esa lista existente.
+
+Qué hace: Esta es una lista de IPs. Si el usuario ya pasó por otros proxies antes de llegar al Nginx de borde, esta directiva añade la IP del usuario a esa lista existente.
 
 Por qué es importante: Es el estándar de la industria para rastrear el origen de una petición a través de múltiples saltos de red.
 
 4. proxy_set_header X-forwarded-proto $scheme;
+
 Qué hace: Indica si el usuario original entró por HTTP o HTTPS.
 
-Por qué es importante: Tu servidor de aplicaciones (Node, Django, etc.) necesita saber esto para generar URLs correctas o para obligar al usuario a usar una conexión segura.
+Por qué es importante: el servidor de aplicaciones (Node, Django, etc.) necesita saber esto para generar URLs correctas o para obligar al usuario a usar una conexión segura.
 
+Este fue concretamente el caso del Ingress que publicamos [en el Microk8s](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Microk8s) que tenemos en nuestro [server Proxmox casero](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik) - Ver repo del Microk8s en en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main
 
-
-https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main
-
+```nginx
 proxy_set_header host $host;
 proxy_set_header X-Real-IP $remote_addr;
 proxy_set_header X-Forward-For $proxy_add_x_forwarded_for;
 proxy_set_header X-forwarded-proto $scheme
+```
+
+Ya con esa configuración, el Ingress entiende que sitios debe mandar a los servicios internos.
+
+## Apache como Reverse Proxy
+
+Al principio del cursado usamos Apache como Reverse Proxy. Su sintaxis, más simple, es idónea para estudiantes. Artículos relacionados en este wiki:
+
+- https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Ejemplo-VPS-Oscar
+- https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)
+
+Este Apache corre en un servidor "metal" contratado en Hetzner. Está ubicado en Finlandia.
+
+Sin embargo, tras años de brindar un servicio sin cortes, en diciembre de 2025 nos encontramos con que un rango amplio de direcciones de ips de Movistar Argentina, que consumían futbol gratis mediante VPNs, fueron bloqueadas por un organismo llamado La Liga. Ese organismo tiene potestad legal para obligar a Telefónica a cerrar el acceso a montones de datacenters europeos.
+
+Esto ocasionó que no se pueda llegar a varios sitios alojados en containers LXD en ese servidor.
+
+Puesto que es posible que la situación sea transitoria, y que el server en cuestión tiene montones de experimentos y proyectos en curso, en lugar de mover todo a otro proveedor, se optó por simplemente reapuntar los DNS hacia una pequeña VPS. En ella, moví el container LXD con Apache, y puse a reenviar el tráfico hacia el server "invisible desde Argentina". En este caso las líneas relevantes en el Virtualhost son éstas:
+
+```
+ProxyPreserveHost On
+    ProxyRequests Off
+
+    # Headers equivalentes a Nginx
+    RequestHeader set Host "%{HTTP_HOST}s"
+    RequestHeader set X-Real-IP "%{REMOTE_ADDR}s"
+    RequestHeader add X-Forwarded-For "%{REMOTE_ADDR}s"
+    RequestHeader set X-Forwarded-Proto "https"
+```
+
+Veamos el ejemplo completo para este el server "de borde", para uno de los Moodles que estaban afectados:
+
+```apache
+<VirtualHost *:80>
+    ServerAdmin sergio.alonso@sensar.nl
+    ServerName  moodle2.eim.esc.edu.ar
+
+    ProxyPreserveHost On
+
+    CustomLog /var/log/apache2/moodle2.log combined
+    ErrorLog /var/log/apache2/moodle2-error.log
+
+    <Proxy *>
+            Order deny,allow
+            Allow from all
+    </Proxy>
+
+    RewriteEngine on
+    RewriteCond %{SERVER_NAME} =moodle2.eim.esc.edu.ar
+    RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
+</VirtualHost>
+
+<IfModule mod_ssl.c>
+<VirtualHost *:443>
+    ServerName moodle2.eim.esc.edu.ar
+    ServerAdmin sergio.alonso@sensar.nl
+
+    ProxyPreserveHost On
+    ProxyRequests Off
+
+    # Headers equivalentes a Nginx
+    RequestHeader set Host "%{HTTP_HOST}s"
+    RequestHeader set X-Real-IP "%{REMOTE_ADDR}s"
+    RequestHeader add X-Forwarded-For "%{REMOTE_ADDR}s"
+    RequestHeader set X-Forwarded-Proto "https"
+
+    # Requiere en destino
+    # a2enmod remoteip headers
+
+    # Container LXD escuchando en el otro server (si, TODO lo pongo en containers, hasta Docker)
+    ProxyPass / http://37.27.49.225:9001/
+    ProxyPassReverse / http://37.27.49.225:9001/
+
+    CustomLog /var/log/apache2/moodle2.log combined
+    ErrorLog /var/log/apache2/moodle2-error.log
+
+    # Certificados SSL controlados desde un certbot
+    SSLCertificateFile /etc/letsencrypt/live/moodle2.eim.esc.edu.ar/fullchain.pem
+    SSLCertificateKeyFile /etc/letsencrypt/live/moodle2.eim.esc.edu.ar/privkey.pem
+    Include /etc/letsencrypt/options-ssl-apache.conf
+</VirtualHost>
+</IfModule>
+```
+
+Finalmente, una configuración recomendada en el servicio de destino
+
+<VirtualHost *:80>
+        ServerName moodle2.eim.esc.edu.ar
+        ServerAdmin sergio.alonso@sensar.nl
+        DocumentRoot /var/www/decontabo3/moodle
+
+        # IP del Apache perimetral (proxy)
+        RemoteIPTrustedProxy 135.181.97.14
+
+        # Header que trae la IP real del cliente
+        RemoteIPHeader X-Forwarded-For
+
+        # Saber que el acceso original fue HTTPS
+        SetEnvIf X-Forwarded-Proto https HTTPS=on
+
+        # Ejemplo típico: evitar redirects HTTP→HTTPS en backend
+        RewriteEngine On
+        RewriteCond %{ENV:HTTPS} =on
+        RewriteRule ^ - [E=HTTPS:on]
+
+        <Directory /var/www/decontabo3/moodle/>
+                Options Indexes FollowSymLinks MultiViews
+                AllowOverride None
+                Order allow,deny
+                allow from all
+        </Directory>
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
