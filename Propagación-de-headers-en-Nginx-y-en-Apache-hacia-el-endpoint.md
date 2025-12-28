@@ -1,6 +1,6 @@
 Hemos visto en varias ocasiones como usar Apache o Nginx como ProxyReverso
 
-Esto es, cuando la conexión del navegador cliente, llega a un servidor web (Nginx, Apache, etc) y luego los paquetes son servidos, o "proxeados" desde otro punto, normalmente inaccesible, que puede estar en
+Esto es, cuando la conexión del navegador cliente, llega a un servidor web (Nginx, Apache, etc) y luego los paquetes son servidos, o "proxeados" desde y hacia otro punto, normalmente inaccesible, que puede estar en
 
 1. Un container LXD interno
 2. Un container Docker
