@@ -159,12 +159,13 @@ Veamos el ejemplo completo para este el server "de borde", para uno de los Moodl
 
 Finalmente, una configuración recomendada en el servicio de destino
 
+```apache
 <VirtualHost *:80>
         ServerName moodle2.eim.esc.edu.ar
         ServerAdmin sergio.alonso@sensar.nl
         DocumentRoot /var/www/decontabo3/moodle
 
-        # IP del Apache perimetral (proxy)
+        # IP del Apache de borde (proxy reverse)
         RemoteIPTrustedProxy 135.181.97.14
 
         # Header que trae la IP real del cliente
@@ -188,3 +189,4 @@ Finalmente, una configuración recomendada en el servicio de destino
         ErrorLog ${APACHE_LOG_DIR}/error.log
         CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
+```
