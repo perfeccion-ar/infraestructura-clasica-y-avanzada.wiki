@@ -34,6 +34,8 @@ Por defecto, cuando Nginx, configurado como Proxy Reverse, recibe una petición,
 
 Si has llegado aquí [tras configurar tu Nginx Proxy Manager en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker), o tras configurar el [Ingress de Kubernetes](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s/test-ingress-microk8s.perfeccion.ar), estas líneas corrigen eso.
 
+Ejemplo en el server Proxmox de mis alumnos:
+
 <div align="center">
 
 </div>
