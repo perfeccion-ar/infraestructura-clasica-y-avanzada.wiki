@@ -44,8 +44,7 @@ Ejemplo en el server Proxmox de mis alumnos:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2dfbd4ff-2656-471f-bf32-a8efd97026f7" />
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2e62b833-8ed4-432a-a25d-f2b6fc576493" />
-
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3d4ecfe7-9dc4-4cea-b714-97383702a1cb" />
 
 Éste es el desglose de cada una:
 
