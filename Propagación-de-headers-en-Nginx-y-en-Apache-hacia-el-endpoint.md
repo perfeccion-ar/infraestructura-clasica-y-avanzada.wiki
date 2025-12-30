@@ -174,7 +174,7 @@ Finalmente, una configuración recomendada en el servicio de destino
         DocumentRoot /var/www/decontabo3/moodle
 
         # IP del Apache de borde (proxy reverse)
-        RemoteIPTrustedProxy 135.181.97.14
+        RemoteIPTrustedProxy 135.181.97.37 # ip ficticia
 
         # Header que trae la IP real del cliente
         RemoteIPHeader X-Forwarded-For
