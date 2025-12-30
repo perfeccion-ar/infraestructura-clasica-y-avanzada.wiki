@@ -115,7 +115,6 @@ Veamos el ejemplo completo para este el server "de borde", para uno de los Moodl
 
 ```apache
 <VirtualHost *:80>
-    ServerAdmin sergio.alonso@sensar.nl
     ServerName  moodle2.eim.esc.edu.ar
 
     ProxyPreserveHost On
@@ -136,7 +135,6 @@ Veamos el ejemplo completo para este el server "de borde", para uno de los Moodl
 <IfModule mod_ssl.c>
 <VirtualHost *:443>
     ServerName moodle2.eim.esc.edu.ar
-    ServerAdmin sergio.alonso@sensar.nl
 
     ProxyPreserveHost On
     ProxyRequests Off
@@ -170,7 +168,6 @@ Finalmente, una configuración recomendada en el servicio de destino
 ```apache
 <VirtualHost *:80>
         ServerName moodle2.eim.esc.edu.ar
-        ServerAdmin sergio.alonso@sensar.nl
         DocumentRoot /var/www/decontabo3/moodle
 
         # IP del Apache de borde (proxy reverse)
