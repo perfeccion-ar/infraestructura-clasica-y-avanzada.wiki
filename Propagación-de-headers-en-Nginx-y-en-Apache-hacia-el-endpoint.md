@@ -83,7 +83,9 @@ Ya con esa configuración, el Ingress entiende que sitios debe mandar a los serv
 
 ## Apache como Reverse Proxy
 
-Al principio del cursado usamos Apache como Reverse Proxy. Su sintaxis, más simple, es idónea para estudiantes. Artículos relacionados en este wiki:
+Como hacerlo con mi viejo, buen y venerable Apache.
+
+Al principio del cursado *usamos Apache como Reverse Proxy*. Su sintaxis, más simple, es idónea para estudiantes. Artículos relacionados en este wiki:
 
 - https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Ejemplo-VPS-Oscar
 - https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)
