@@ -199,7 +199,9 @@ Finalmente, una configuración recomendada en el servicio de destino
 
 ## Cloudflare como Reverse Proxy
 
-Si usted protesta a Movistar porque los abonados no pueden llegar a un server europeo, no será escuchado. Pero a quien Movistar escucha y muy bien, o al menos la Liga, es al poderoso Cloudflare cuando le bloquean sus rangos. Y Cloudflare también puede hacer de Proxy Reverse.
+Si usted protesta a Movistar porque los abonados no pueden llegar a un server europeo, no será escuchado. Pero a quien Movistar escucha y muy bien, es al poderoso Cloudflare cuando le bloquean sus rangos. 
+
+¡Y Cloudflare también puede hacer de Proxy Reverse.!
 
 Una consecuencia en la búsqueda de certificados SSL firmados, y gratuitos, es descubrir que Cloudflare también puede proxearnos, y en forma muy rápida y simple.
 
