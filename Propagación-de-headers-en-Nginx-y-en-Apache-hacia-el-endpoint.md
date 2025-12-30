@@ -211,4 +211,4 @@ Por ejemplo lo de la propagación del host es posible que deba hacerlo usando Cl
 
 Artículo relacionado: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/HTTPS,-Let's-Encrypt-y-Cloudflare#cloudflare
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4aa2ebd0-dc3b-4ab3-897d-ad899c6bca43" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8f85de3d-00e0-405e-a254-274591e4a948" />
