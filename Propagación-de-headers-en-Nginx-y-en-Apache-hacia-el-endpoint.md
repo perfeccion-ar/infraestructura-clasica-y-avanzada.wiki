@@ -3,7 +3,7 @@ Artículos relacionados:
 - https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/microk8s/test-ingress-microk8s.perfeccion.ar
 - https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker
 
-En el [transcurso del taller](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki), con nuestros muchachos vemos en varias ocasiones la forma de usar [Apache](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)) o [Nginx](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker) no solo como manejadores de Virtualhost, sino como servers de border, y en ese plan, como ProxyReverse.
+En el [transcurso del taller](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki), con nuestros muchachos vemos en varias ocasiones la forma de usar [Apache](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/P%C3%A1gina-propia-en-Wordpress,-con-Apache2,-MySQL,-PHP-y-phpMyAdmin-(Stack-LAMP)) o [Nginx](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker) no solo como manejadores de Virtualhost, sino como servers de borde, y en ese plan, como ProxyReverse.
 
 ProxyReverse es, cuando la conexión del navegador cliente llega a un servidor web (Nginx, Apache, etc). Luego los paquetes son servidos, o "proxeados" desde y hacia otro punto, normalmente inaccesible. Un servicio común y corriente, o en mi caso, que me gusta "contener" todo:
 
