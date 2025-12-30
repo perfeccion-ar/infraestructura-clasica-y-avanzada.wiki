@@ -52,13 +52,13 @@ Ejemplo en el server Proxmox de mis alumnos:
 
 Qué hace: Le dice al servidor de destino cuál fue el dominio original que el usuario escribió en su navegador (ej. www.tusitio.com).
 
-Por qué es importante: Sin esto, el servidor interno podría ver su propia IP o nombre interno (como localhost:8080) en lugar del dominio real, lo que rompería los enlaces o redirecciones dentro de la aplicación.
+Por qué es importante: Sin esto, el servidor interno podría ver su propia IP o nombre interno (como localhost:8080) en lugar del dominio real, lo que rompería los enlaces o redirecciones dentro de la aplicación. Es muy importante en Ingress y en ciertos CMS.
 
 2. `proxy_set_header X-Real-IP $remote_addr;`
 
 Qué hace: Envía la dirección IP real del usuario en una cabecera llamada X-Real-IP.
 
-Por qué es importante: Si no se usa esto, la aplicación en el server Endpoint pensará que todas las visitas vienen de la IP de Nginx. Esto es crítico para inspeccionar **registros de seguridad (logs)** o para **bloquear usuarios por IP**
+Por qué es importante: Si no se usa esto, la aplicación en el server Endpoint pensará que todas las visitas vienen de la IP de Nginx. Esto es crítico para inspeccionar **registros de seguridad (logs)** o para **bloquear usuarios por IP** - en mi caso, cuando escribo reglas WAF para fail2ban.
 
 3. `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`
 
