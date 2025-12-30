@@ -151,8 +151,8 @@ Veamos el ejemplo completo para este el server "de borde", para uno de los Moodl
     # a2enmod remoteip headers
 
     # Container LXD escuchando en el otro server (si, TODO lo pongo en containers, hasta Docker)
-    ProxyPass / http://37.27.49.225:9001/
-    ProxyPassReverse / http://37.27.49.225:9001/
+    ProxyPass / http://37.27.49.226:9001/ # ip ficticia, de ejemplo
+    ProxyPassReverse / http://37.27.49.226:9001/ # ip ficticia, de ejemplo
 
     CustomLog /var/log/apache2/moodle2.log combined
     ErrorLog /var/log/apache2/moodle2-error.log
