@@ -42,7 +42,7 @@ Ejemplo en el server Proxmox de mis alumnos:
 
 <img width="100%" src="https://github.com/user-attachments/assets/fb2306c0-d51b-49bf-8cb3-42bfd1228393" />
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1f842a67-3cfc-49a4-baf6-77717110d124" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1f842a67-3cfc-49a4-baf6-77717110d124" /> />
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2e62b833-8ed4-432a-a25d-f2b6fc576493" />
 
