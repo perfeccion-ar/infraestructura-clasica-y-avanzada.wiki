@@ -10,7 +10,7 @@ Se agregan al título, si el alumno es capaz de incluir las siguientes tecnolog�
 
 - DEVOPS: el alumno trabajó con un mínimo de dos containers docker
 - Configuration Management: el alumno empleó Ansible, Puppet, Cheff, etc
-- CI/CD: el alumno despliega usando Jenkins, Gitlab CI, Github Actions, etc
+- CI/CD: el alumno despliega usando Jenkins, Gitlab CI, Github Actions, ArgoCD, etc
 - SRE: el alumno emplea un cluster: Swarm o Kubernetes, y monitorea con Grafana y Prometheus.
 
 <div align="center">
