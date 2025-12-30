@@ -40,7 +40,7 @@ Ejemplo en el server Proxmox de mis alumnos:
 
 </div>
 
-<img width="100%" src="https://github.com/user-attachments/assets/60e8d191-f235-4a39-83b2-e016f37f1955" />
+<img width="100%" src="https://github.com/user-attachments/assets/fb2306c0-d51b-49bf-8cb3-42bfd1228393" />
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1f842a67-3cfc-49a4-baf6-77717110d124" />
 
