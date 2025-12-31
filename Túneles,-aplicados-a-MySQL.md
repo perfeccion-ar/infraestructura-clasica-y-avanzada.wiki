@@ -1,14 +1,20 @@
-En ocasiones no podemos acceder a phpMyAdmin, porque no está exhibido hacia afuera. O si existe, está adentro de la red de la empresa.
+En ocasiones no podemos acceder a phpMyAdmin, porque no está exhibido hacia afuera. O si existe, está adentro de la red de la empresa. 
+
+A veces también ocurre que ciertos sistemas simplemente carecen de opción de loguearse con contraseña: simplemente se "acceden". Caso Prometheus, Prefect, Celery, etc. Se supone que solo se pueden acceder por adentro de la red privada de la empresa. Pero puede ocurrir que por razones de arquitectura, deban estar expuestos a internet. ¿Cómo los protegemos? 
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/c16a5d34-60bd-43a9-b38b-55a66c9d737a" width="30%">
 </div>
 
-Lo mismo sucede frecuentemente con el puerto 3306 de MySQL, o el 443 de la API del Kubernetes, etc: ninguno de ellos se exhibe hacia afuera. Ésto no nos permite hacer, por ejemplo, desde casa, `mysql -u root -p -H 37.27.49.225` - Tampoco nos permite abrir una conexión desde algún bonito cliente para MySQL, como MySQL Workbench, HeidiSQL, Datagrip, DBbeaver, etc
+Casos más frecuentes son el puerto 3306 de MySQL, o el 443 de la API del Kubernetes, etc: ninguno de ellos se debería exhibir desde afuera.
 
-Sin embargo, _tenemos acceso al equipo por SSH_, y esto es muy útil, porque podemos canalizarnos por adentro para llegar MySQL, o a cualquier otro servicio.
+Pero el punto es: necesitamos acceder a ellos desde afuera. Sobre todo si trabajamos desde casa. Un bloqueo no nos permitía hacer, por ejemplo, desde casa, `mysql -u root -p -H 37.27.49.225` - Tampoco nos permite abrir una conexión desde algún bonito cliente para MySQL, como MySQL Workbench, HeidiSQL, Datagrip, DBbeaver, etc
 
-> Típicamente en las empresas y en los clouds se pone un firewall adelante, y se deja entrar solo la ip domiciliaria. En las empresas por ejemplo, con Fortinet. En Gcloud, con el propio firewall de Gcloud. En nuestro simple server sería con iptables, o alguna interface como UFW (Uncomplicated Firewall). Pero por ahora lo dejamos así.
+¿Vale la pena instalar una VPN solo por estos servicios? Probablemente no: a menos que sean varias decenas de personas ("usuarios") las que tengan que acceder, no conviene por costos, complejidad y mantenimiento tener un servicio VPN. Incluso las VPN contratadas son sospechosas. Otras como Cloudflare Zero Trust nos hace dependientes. No es solución rápida para nosotros, o para unos pocos administradores.
+
+Ésto,  porque como sysadmins, _tenemos acceso a los equipos por SSH_. Y esto es muy útil, porque podemos canalizarnos por adentro para llegar MySQL, o a cualquier otro servicio.
+
+> ¿Y el firewall? Típicamente en las empresas y en los clouds se pone un firewall adelante, y se deja entrar solo la ip domiciliaria. En las empresas por ejemplo, con Fortinet. En Gcloud, con el propio firewall de Gcloud. En nuestro simple server sería con iptables, o alguna interface como UFW (Uncomplicated Firewall). Pero por ahora lo dejamos así.
 
 Es decir, usamos nuestro acceso SSH al puerto proxeado del container (ej 2225 en el host hacia el 22 del container LXD) para llegar a otro servicio (Apache, MySQL, Kubernetes, etc), o para llegar **a otro servicio de red interna de otro equipo** al que pueda llegar nuestro container LXD, devenido ahora en Bastión.
 
