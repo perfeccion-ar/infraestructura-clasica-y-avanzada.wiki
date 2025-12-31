@@ -1,6 +1,8 @@
 En ocasiones no podemos acceder a phpMyAdmin, porque no está exhibido hacia afuera. O si existe, está adentro de la red de la empresa. 
 
-A veces también ocurre que ciertos sistemas simplemente carecen de opción de loguearse con contraseña: simplemente se "acceden". Caso Prometheus, Prefect, Celery, etc. Se supone que solo se pueden acceder por adentro de la red privada de la empresa. Pero puede ocurrir que por razones de arquitectura, deban estar expuestos a internet. ¿Cómo los protegemos? 
+A veces también ocurre que ciertos sistemas *carecen de opción de loguearse con contraseña*: simplemente se "acceden". Caso Prometheus, Prefect, Celery, etc. Y es que se supone que solo se pueden acceder por adentro de la red privada de la empresa. Pero puede ocurrir que por razones de arquitectura, deban estar expuestos a internet. En otros sistemas no es fácil poner captchas en sus logins. O esencialmente, solo los usamos nosotros (ej: Proxmox UI).
+
+Entonces, ¿cómo los protegemos? 
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/c16a5d34-60bd-43a9-b38b-55a66c9d737a" width="30%">
