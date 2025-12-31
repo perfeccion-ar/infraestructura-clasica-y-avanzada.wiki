@@ -7,7 +7,7 @@ Más ejemplos: el puerto 3306 de MySQL, o el 443 de la API del Kubernetes, etc: 
 Entonces, ¿cómo los protegemos? 
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/c16a5d34-60bd-43a9-b38b-55a66c9d737a" width="30%">
+<img src="https://github.com/user-attachments/assets/c16a5d34-60bd-43a9-b38b-55a66c9d737a" width="50%">
 </div>
 
 El punto es: necesitamos acceder a ellos desde afuera. Sobre todo si trabajamos remotos. Un bloqueo no nos permitía hacer, por ejemplo, desde casa, `mysql -u root -p -H 37.27.49.225` - Tampoco nos permite abrir una conexión desde algún bonito cliente para MySQL, como MySQL Workbench, HeidiSQL, Datagrip, DBbeaver, etc
