@@ -26,9 +26,11 @@ Cuando ya sabemos tunelearnos hacia nuestro container, podemos tunelear IDEs com
 
 También podemos poner a servir VSCode como un server, servido por http, al estilo de Cloud9. Ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
 
-Otra, podemos usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio
+Otra, podemos usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio, ejemplos con https://docs.linuxserver.io/images/docker-firefox/
   - https://www.youtube.com/watch?v=MND1vjVuDOQ
   - https://www.youtube.com/watch?v=ZHIgO-OL4xg
+
+O levantar remoto ¡un Window Manager completo!: https://docs.linuxserver.io/images/docker-webtop/#building-locally
 
 Más ideas:
 
