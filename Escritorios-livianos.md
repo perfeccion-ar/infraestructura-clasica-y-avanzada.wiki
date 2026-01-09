@@ -32,7 +32,7 @@ Otra, podemos usar Linuxserver bajo containers Docker: ver aportes de Nahuel Pal
 
 O levantar remoto ¡un Window Manager completo!: https://docs.linuxserver.io/images/docker-webtop/#building-locally
 
-Ver en nuestro repo un [proyecto listo para desplegar, de Ubuntu Mate remoto,con Visual Code Editor](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/docker-webtop).
+Ver en nuestro repo un [proyecto listo para desplegar, de Ubuntu Mate remoto, con Visual Code Editor](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/docker-webtop).
 
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/deaa91e2-bdeb-4ab8-971a-f0d028382e73" />
 
