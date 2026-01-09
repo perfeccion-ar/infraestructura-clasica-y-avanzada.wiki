@@ -2,7 +2,7 @@ No siempre se cuenta con un equipo nuevo, capaz de correr todos los experimentos
 
 A veces podemos conectarnos simplemente al servidor, y programar adentro. No es hackear, pero se parece bastante.
 
-<img width="1024" height="575" alt="image" src="https://github.com/user-attachments/assets/71884dd0-b81f-4cc8-adc1-5f69acb71424" />
+<img width="80% alt="image" src="https://github.com/user-attachments/assets/71884dd0-b81f-4cc8-adc1-5f69acb71424" />
 
 Hay muchos trucos para ello:
 
@@ -31,6 +31,11 @@ Otra, podemos usar Linuxserver bajo containers Docker: ver aportes de Nahuel Pal
   - https://www.youtube.com/watch?v=ZHIgO-OL4xg
 
 O levantar remoto ¡un Window Manager completo!: https://docs.linuxserver.io/images/docker-webtop/#building-locally
+
+Ver en nuestro repo un [proyecto listo para desplegar, de Ubuntu Mate remoto,con Visual Code Editor](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/docker-webtop).
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/deaa91e2-bdeb-4ab8-971a-f0d028382e73" />
+
 
 Más ideas:
 
