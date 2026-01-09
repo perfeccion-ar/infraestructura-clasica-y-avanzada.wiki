@@ -34,7 +34,7 @@ O levantar remoto ¡un Window Manager completo!: https://docs.linuxserver.io/ima
 
 Ver en nuestro repo un [proyecto listo para desplegar, de Ubuntu Mate remoto,con Visual Code Editor](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main/docker-webtop).
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/deaa91e2-bdeb-4ab8-971a-f0d028382e73" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/deaa91e2-bdeb-4ab8-971a-f0d028382e73" />
 
 
 Más ideas:
