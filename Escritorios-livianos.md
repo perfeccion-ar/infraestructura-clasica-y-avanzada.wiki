@@ -2,7 +2,7 @@ No siempre se cuenta con un equipo nuevo, capaz de correr todos los experimentos
 
 A veces podemos conectarnos simplemente al servidor, y programar adentro. No es hackear, pero se parece bastante.
 
-<img width="80% alt="image" src="https://github.com/user-attachments/assets/71884dd0-b81f-4cc8-adc1-5f69acb71424" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/71884dd0-b81f-4cc8-adc1-5f69acb71424" />
 
 Hay muchos trucos para ello:
 
