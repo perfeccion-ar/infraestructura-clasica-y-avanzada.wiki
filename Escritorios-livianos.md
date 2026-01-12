@@ -24,9 +24,11 @@ No te pierdas los días que enseñamos a los padawans a los alumnos a *tunelears
 
 Cuando ya sabemos tunelearnos hacia nuestro container, podemos tunelear IDEs como VScode, o Pycharm, instalados en la máquina local, hacia "adentro" de un server o Container, y programar como si estuviéramos sentados allá.
 
-También podemos poner a servir VSCode como un server, servido por http, al estilo de Cloud9. Ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
+También podemos poner a servir, adentro del container o de la VPS, a VSCode "como un server", servido por http, al estilo de Cloud9. Ejemplo, [visto en este artículo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik#visual-studio-code)
 
-Otra, podemos usar Linuxserver bajo containers Docker: ver aportes de Nahuel Palacio, ejemplos con https://docs.linuxserver.io/images/docker-firefox/
+¿Y qué sucede con aquellos chicos que tienen compus tan limitadas, que no pueden abrir videos y múltiples pestañas en sus navegadores?
+
+En el caso de los videos, se soluciona simplemente con un celular. Pero si quieren acceder a un navegador más potente, pueden desplegar Linuxcontainers remotos, bajo Docker: ver aportes de Nahuel Palacio, ejemplos con https://docs.linuxserver.io/images/docker-firefox/
   - https://www.youtube.com/watch?v=MND1vjVuDOQ
   - https://www.youtube.com/watch?v=ZHIgO-OL4xg
 
