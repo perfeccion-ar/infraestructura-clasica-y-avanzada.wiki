@@ -159,7 +159,7 @@ Y adentro
 
 ## El Proxy Reverse
 
-Instrumentado en uno de los containers con Arrchlinux, siguiendo los pasos provisto por Gerónimo, descriptos en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker
+Instrumentado en uno de los containers con Archlinux, siguiendo los pasos provisto por Gerónimo, descriptos en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Nginx-Proxy-Manager-GUI-con-servicios-bajo-Docker
 
 ## El Bastión
 
