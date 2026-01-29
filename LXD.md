@@ -785,9 +785,11 @@ Si hemos decidido seguir este camino, es decir, instalar Docker en una VM como l
 
 ### Opción 3
 
-El problema con la opción anterior, es que las VM usan *todos los recursos que les hemos asignado*, de modo que, **si queremos aprovechar el mejor uso de recursos compartidos que hacen de nuestro equipo los contenedores LXD**, necesitaremos agregar un pool storage de tipo BTRFS. Como hicimos con el pool storage ZFS que creamos al principio de este documento con `lxc init`.
+El problema con la opción anterior, es que las VM usan *todos los recursos que les hemos asignado*, de modo que, **si queremos aprovechar mejor los recursos del equipo, deberíamos configurar algo más en LXD**.
 
-En este punto deberíamos tener solo un storage pool
+Como dijimos recién, debemos agregar otro pool storage, pero de tipo BTRFS, necesario para Docker (no voy a desarrollar el tema aquí por razones de espacio). Algo parecido a como hicimos con el pool storage ZFS que creamos al principio de este documento, cuando hicimos el `lxc init`.
+
+En este punto, con la configuración base de LXD, deberíamos tener solo un storage pool, el zfs:
 
 ```shell
 lxc storage list
