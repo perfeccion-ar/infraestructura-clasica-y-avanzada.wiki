@@ -95,7 +95,8 @@ Increase Context Window (Optional but Recommended): For better performance with 
 
     ollama run qwen3-coder:30b
 
-    Here they themselves say that it works with OpenCode, https://ollama.com/library/qwen3-coder
+> Here they themselves say that it works with OpenCode, https://ollama.com/library/qwen3-coder
+
 Or in our case
 
     ubuntu@prodgpu01:~$ OLLAMA_HOST=10.245.96.1 ollama run qwen3-coder:latest
