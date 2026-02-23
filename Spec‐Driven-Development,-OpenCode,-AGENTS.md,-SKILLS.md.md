@@ -102,11 +102,13 @@ Or in our case
 
 > Or do it inside the open-webui, https://chat.sensar.nl/admin/settings/models
 
-# Inside the interactive session (with Ollama):
+## Inside the interactive session (with Ollama):
 
+```
 /set parameter num_ctx 16384
 /save qwen3-coder:latest
 /bye
+```
 
 Install OpenCode: Install the OpenCode CLI, TUI, or VS Code extension as per the OpenCode documentation.
 
