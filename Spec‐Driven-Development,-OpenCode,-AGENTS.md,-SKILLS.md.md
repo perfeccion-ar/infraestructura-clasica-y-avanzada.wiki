@@ -18,7 +18,7 @@ OpenCode is an open-source agentic coding tool in the style of
 - OpenAI Codex
 - Google:
   - Antigravity (local agent)
-- [Google AI Studio](https://aistudio.google.com/) (in the cloud)
+  - [Google AI Studio](https://aistudio.google.com/) (in the cloud)
 - See differences between each at https://rodrigoolivares.com/prototipa-google-ai-studio-antigravity-tutorial/
 
 ... but it's not tied to any specific model or model provider.
@@ -70,7 +70,20 @@ In any case, after a short while giving commands to those agents, I got "Too Man
   - You can choose Gemini 2.5 Pro if you go through; it responds with Flash. Or does it stop serving for programming?
   According to https://www.infobae.com/tecno/2025/12/02/descubre-las-principales-diferencias-entre-la-version-gratuita-y-la-de-pago-de-gemini
     - Google AI Pro plan users can perform up to 100 queries daily with Gemini 2.5 Pro, while AI Ultra users enjoy almost unrestricted access to this model.
-    - One of the most differentiating points is the context window, i.e., the amount of text the AI can process and remember in a conversation. The free plan accepts up to 32,000 tokens (about 50 pages of text), while Google AI Pro and Ultra raise this limit to one million tokens (about 1,500 pages).
+    - One of the most differentiating points is the context window, i.e., the amount of text, files, prompts, that the AI can process and remember. The size of the context window is measured in tokens: words, punctuation, symbols, etc. Once this limit is reached, the IA forgets everything, and a new context window takes place. Which means, over time, attention of AIs, like humans "decay", and new outputs are worse.
+
+Mith: more context is better for AIs. Is not. More specific is better, no more noise.
+
+Solution: compacting. If IA don't do that when is near to reach its limit, force it, and verify how is going on, to not contaminate next window context.
+
+Following this Gemini example, Gemini's free plan accepts up to 32,000 tokens (about 50 pages of text), while Google AI Pro and Ultra raise this limit to one million tokens (about 1,500 pages). Premium models offer 1M of token. But the noise is still there. Other -partial- solutions: RAG and DB Vector, Model retraining (slow, expensive), memory layers (Experimental), Engram (https://github.com/Gentleman-Programming/engram)
+
+
+
+
+
+
+And another difference is the *system prompt*, a prompt that we don't control. Suppose Claude models: the system prompt vary if comes from claude-cli, and opencode (https://youtu.be/SOxuW5K2FFY?t=687)
 
 - More models: See the YouTube links to learn how to certify with more things for free.
 
