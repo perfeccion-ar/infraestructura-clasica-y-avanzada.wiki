@@ -458,7 +458,7 @@ por si tienen disparadores, como creo haber visto por ahí
 
     npx skills add sickn33/antigravity-awesome-skills@docker-expert
 
-Now that will be available by typing /docker-expert
+Now that will be available by typing `/docker-expert` or `/skills`
 
 <img width="544" height="518" alt="image" src="https://github.com/user-attachments/assets/1f0915f3-e5ca-4bfb-be91-9098d1b55702" />
 
