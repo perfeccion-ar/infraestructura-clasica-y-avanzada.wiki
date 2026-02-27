@@ -1,4 +1,4 @@
-English version, to easily sync to my Company's Wiki.
+.
 
 # OpenCode, Agents, Skills, my HowTo
 
@@ -74,18 +74,87 @@ In any case, after a short while giving commands to those agents, I got "Too Man
 
 Mith: more context is better for AIs. Is not. More specific is better, no more noise.
 
-Solution: compacting. If IA don't do that when is near to reach its limit, force it, and verify how is going on, to not contaminate next window context.
-
-Following this Gemini example, Gemini's free plan accepts up to 32,000 tokens (about 50 pages of text), while Google AI Pro and Ultra raise this limit to one million tokens (about 1,500 pages). Premium models offer 1M of token. But the noise is still there. Other -partial- solutions: RAG and DB Vector, Model retraining (slow, expensive), memory layers (Experimental), Engram (https://github.com/Gentleman-Programming/engram)
-
-TODO: continue from https://youtu.be/SOxuW5K2FFY?t=1038
-
-
-
-
 And another difference is the *system prompt*, a prompt that we don't control. Suppose Claude models: the system prompt vary if comes from claude-cli, and opencode (https://youtu.be/SOxuW5K2FFY?t=687)
 
 - More models: See the YouTube links to learn how to certify with more things for free.
+
+## Compacting
+
+One solution to exhausted context: compacting. If IA don't do that when is near to reach its limit, force it, and verify how is going on, to not contaminate next window context.
+
+Following this Gemini example, Gemini's free plan accepts up to 32,000 tokens (about 50 pages of text), while Google AI Pro and Ultra raise this limit to one million tokens (about 1,500 pages). Premium models offer 1M of token. But the noise is still there. Other -partial- solutions: RAG and DB Vector, Model retraining (slow, expensive), memory layers (Experimental), Engram (https://github.com/Gentleman-Programming/engram)
+
+## OpenSpec
+
+See https://youtu.be/SOxuW5K2FFY?t=1923
+
+Another solution, when compact file is inexact, or more bigger than context, is to divide: follow SDD, and understand how openspec works, by checking openspec.dev -they have even they own script, see https://github.com/Fission-AI/OpenSpec/blob/main/docs/supported-tools.md
+
+Example from https://github.com/Fission-AI/OpenSpec/ - Requires Node.js 20.19.0 or higher.
+
+Install OpenSpec globally:
+
+npm install -g @fission-ai/openspec@latest
+Then navigate to your project directory and initialize:
+
+    cd your-project
+    openspec init --tools opencode,claude,cursor, etc
+
+Now tell your AI: /opsx:propose <what-you-want-to-build> - it will prepare a skeleton
+
+```shell
+You: /opsx:propose add-dark-mode
+AI:  Created openspec/changes/add-dark-mode/
+     ✓ proposal.md — why we're doing this, what's changing
+     ✓ specs/       — requirements and scenarios
+     ✓ design.md    — technical approach
+     ✓ tasks.md     — implementation checklist
+     Ready for implementation!
+
+You: /opsx:apply
+AI:  Implementing tasks...
+     ✓ 1.1 Add theme context provider
+     ✓ 1.2 Create toggle component
+     ✓ 2.1 Add CSS variables
+     ✓ 2.2 Wire up localStorage
+     All tasks complete!
+
+You: /opsx:archive
+AI:  Archived to openspec/changes/archive/2025-01-23-add-dark-mode/
+     Specs updated. Ready for the next feature.
+```
+
+That produces (see again https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md)
+
+``` shell
+openspec/
+├── specs/              # Source of truth (your system's behavior)
+│   └── <domain>/
+│       └── spec.md
+├── changes/            # Proposed updates (one folder per change)
+│   └── <change-name>/
+│       ├── proposal.md
+│       ├── design.md
+│       ├── tasks.md
+│       └── specs/      # Delta specs (what's changing)
+│           └── <domain>/
+│               └── spec.md
+└── config.yaml
+```
+
+An agent "Orchestator" would, read that, and delegate to subgagents, receiving reports and
+using less tokens and context. 
+
+However, this skeletons should not be in the repo. It should be where the true comes: the tickets system, Notion, Jira, through a MCP
+
+TODO, continue from here https://youtu.be/SOxuW5K2FFY?t=1981
+
+
+
+
+
+
+
 
 4. Also check how much endpoints cost, https://opencode.ai/docs/zen/#pricing (Or is this included?)
 
