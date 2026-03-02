@@ -1,595 +1,595 @@
 .
 
-# OpenCode, Agentes, Habilidades, mi HowTo
+# OpenCode, Agents, Skills, my HowTo
 
-Enlace de recursos curado por Sergio Alonso - sergio@eim.esc.edu.ar
+Curated link of resources, by Sergio Alonso - sergio@eim.esc.edu.ar
 
-Antes de procesar todo este Markdown, vale la pena colocar cada parte del mismo en este Estado del Arte de lo que existe, a febrero de 2026.
+Before processing this entire Markdown, it is worth placing each part of it in this State of the Art of what exists, as of February 2026.
 
-Enlaces en español:
+Spanish links:
 
 - https://www.youtube.com/watch?v=SOxuW5K2FFY
 - https://www.youtube.com/watch?v=S9g76vQA1bU
 
-OpenCode es una herramienta de codificación de agencia de código abierto al estilo de
+OpenCode is an open-source agentic coding tool in the style of
 
-- Complemento Continue para VS Code, o más precisamente, su Continue-cli: consulte https://docs.continue.dev/cli/overview#key-capabilities
+- Continue plugin for VS Code, or more precisely, its Continue-cli - see https://docs.continue.dev/cli/overview#key-capabilities
 - Claude Code
-- Códice OpenAI
+- OpenAI Codex
 - Google:
-- Antigravedad (agente local)
-- [Google AI Studio](https://aistudio.google.com/) (en la nube)
-- Ver diferencias entre cada uno en https://rodrigoolivares.com/prototipa-google-ai-studio-antigravity-tutorial/
+  - Antigravity (local agent)
+  - [Google AI Studio](https://aistudio.google.com/) (in the cloud)
+- See differences between each at https://rodrigoolivares.com/prototipa-google-ai-studio-antigravity-tutorial/
 
-... pero no está vinculado a ningún modelo o proveedor de modelos específico.
+... but it's not tied to any specific model or model provider.
 
-## Acceso
+## Login
 
-inicio de sesión de autenticación de código abierto
+    opencode auth login
 
-Incluso si solo utiliza modelos gratuitos, consulte todo lo disponible en https://opencode.ai/docs/zen/#pricing
+Even if you use only free models, check out everything available at https://opencode.ai/docs/zen/#pricing
 
-## Si desea utilizar sus propios modelos recomendados
+## If you want to use their own recommended models
 
-Si no tienes experiencia en el uso de proveedores LLM, te recomendamos OpenCode Zen. Se trata de una lista seleccionada de modelos probados y verificados por el equipo de OpenCode.
+If you are new to using LLM providers, we recommend using OpenCode Zen. It’s a curated list of models that have been tested and verified by the OpenCode team.
 
-Ver https://opencode.ai/zen
+See https://opencode.ai/zen
 
-1. Ejecute el comando /connect en la TUI, seleccione opencode y diríjase a opencode.ai/auth.
+1. Run the /connect command in the TUI, select opencode, and head to opencode.ai/auth.
 
-/connect - selector de proveedores
+    /connect - provider selector
 
-2. Inicie sesión, agregue sus datos de facturación y copie su clave API.
-3. Pegue su clave API.
+2. Sign in, add your billing details, and copy your API key.
+3. Paste your API key.
 
-/models para cambiar los modelos del proveedor. En el caso de Zen, estos son los que certifican.
+    /models to switch the provider models. In the Zen case, these are the ones they certify.
 
-Atajo rápido para todo: Ctrl + p → Cambiar modelo para ir a preguntar a otro modelo
+    Quick shortcut for everything: Ctrl + p → Switch model to go ask another model
 
-Algunos son gratuitos mientras entrenan su modelo: de la lista https://opencode.ai/docs/zen/#pricing
+Some are free while they train their model: from the list https://opencode.ai/docs/zen/#pricing
 
-- -> Big Pickle, por ahora - -> MiniMax M2.1 Gratis
-- -> Kimi K2.5 Gratis
-- -> GLM 4.7 Gratis
-- -> GPT 5 Nano
+  - -> Big Pickle, for now  - -> MiniMax M2.1 Free
+  - -> Kimi K2.5 Free
+  - -> GLM 4.7 Free
+  - -> GPT 5 Nano
 
-También con /connect puedes vincular lo que tengas. La lista es enorme. Por ejemplo,
+Also with /connect you can link to whatever you have. The list is huge. For example,
 
-- Para Github Copilot (no M365 Copilot, desafortunadamente), como se indica en https://opencode.ai/docs/providers/#github-copilot, ejecute `/connect` y vaya a https://github.com/login/device
-- La utilidad de Github Copilot es que actúa como proxy para muchos modelos: https://docs.github.com/en/copilot/reference/ai-models/supported-models, incluidos Claude, Gemini, etc.
-- **Para probar gratis lo que funciona rápido**: de la lista de Copilot al menos me respondieron gratis después de cambiar de modelo con ctrl + p
+- For Github Copilot (not M365 Copilot, unfortunately), as stated at https://opencode.ai/docs/providers/#github-copilot, run `/connect`, and go to https://github.com/login/device
+- The usefulness of Github Copilot is that it acts as a proxy to a lot of models: https://docs.github.com/en/copilot/reference/ai-models/supported-models, including Claude, Gemini, etc.
+- **To try for free, what works fast**: from the Copilot list they at least answered me for free after switching model with ctrl + p
 - -> claude-haiku-4.5
-- -> grok-code-fast-1, también deberían:
+- -> grok-code-fast-1, they should also:
 
-En cualquier caso, después de un rato dando órdenes a esos agentes, me salió "Demasiadas solicitudes: cuota excedida [reintentando en ~4 semanas intento #1]", y de hecho, en Uso de https://github.com/settings/copilot/features, había excedido el límite de "mensajes de chat".
+In any case, after a short while giving commands to those agents, I got "Too Many Requests: quota exceeded [retrying in ~4 weeks attempt #1]", and indeed, in Usage of https://github.com/settings/copilot/features, I had exceeded the "chat messages" limit
 
-- Al conectarte directamente a Gemini con mi clave API gratuita (la versión gratuita está bastante rota, dice "Gemini está demasiado activo en este momento [reintentando en 1 segundo, intento n.° 2]"), puedes volver a intentarlo:
-- Vaya a https://aistudio.google.com
-- Obtener la clave API, asociada a cualquier proyecto, "Proyecto a utilizar desde OpenCode"
-Elige Gemini 2.5 Flash, que es ilimitado. Pero excluye hojas de cálculo y archivos de código. :(
-Puedes elegir Gemini 2.5 Pro si continúas; responde con Flash. ¿O deja de funcionar para programar?
-Según https://www.infobae.com/tecno/2025/12/02/descubre-las-principales-diferencias-entre-la-version-gratuita-y-la-de-pago-de-gemini
-- Los usuarios del plan Google AI Pro pueden realizar hasta 100 consultas diarias con Gemini 2.5 Pro, mientras que los usuarios de AI Ultra disfrutan de acceso casi ilimitado a este modelo.
-Uno de los puntos más diferenciadores es la ventana de contexto, es decir, la cantidad de texto, archivos e indicaciones que la IA puede procesar y recordar. El tamaño de la ventana de contexto se mide en tokens: palabras, puntuación, símbolos, etc. Una vez alcanzado este límite, la IA olvida todo y se crea una nueva ventana de contexto. Esto significa que, con el tiempo, la atención de las IA, al igual que la de los humanos, disminuye y los nuevos resultados son peores.
+- While connecting to Gemini with my free API key directly (the free version is quite broken, it says "gemini is way too hot right now [retrying in 1s attempt #2]"), you can try again:
+  - Go to https://aistudio.google.com
+  - Get the API key, associated to any project, "Project to use from OpenCode"
+  - Choose Gemini 2.5 Flash, which is unlimited. But it "excludes spreadsheet and code files". :(
+  - You can choose Gemini 2.5 Pro if you go through; it responds with Flash. Or does it stop serving for programming?
+  According to https://www.infobae.com/tecno/2025/12/02/descubre-las-principales-diferencias-entre-la-version-gratuita-y-la-de-pago-de-gemini
+    - Google AI Pro plan users can perform up to 100 queries daily with Gemini 2.5 Pro, while AI Ultra users enjoy almost unrestricted access to this model.
+    - One of the most differentiating points is the context window, i.e., the amount of text, files, prompts, that the AI can process and remember. The size of the context window is measured in tokens: words, punctuation, symbols, etc. Once this limit is reached, the IA forgets everything, and a new context window takes place. Which means, over time, attention of AIs, like humans "decay", and new outputs are worse.
 
-Mito: más contexto es mejor para las IA. No lo es. Más específico es mejor, sin más ruido.
+Mith: more context is better for AIs. Is not. More specific is better, no more noise.
 
-Otra diferencia es el *símbolo del sistema*, un mensaje que no controlamos. Supongamos que Claude modela: el mensaje del sistema varía si proviene de claude-cli y código abierto (https://youtu.be/SOxuW5K2FFY?t=687).
+And another difference is the *system prompt*, a prompt that we don't control. Suppose Claude models: the system prompt vary if comes from claude-cli, and opencode (https://youtu.be/SOxuW5K2FFY?t=687)
 
-- Más modelos: Consulta los enlaces de YouTube para aprender a certificarte con más cosas gratis.
+- More models: See the YouTube links to learn how to certify with more things for free.
 
-## Compactación
+## Compacting
 
-Una solución para el contexto agotado: compactar. Si la IA no lo hace cuando está cerca de alcanzar su límite, forzarla y verificar cómo funciona para no contaminar el contexto de la siguiente ventana.
+One solution to exhausted context: compacting. If IA don't do that when is near to reach its limit, force it, and verify how is going on, to not contaminate next window context.
 
-Siguiendo el ejemplo de Gemini, su plan gratuito acepta hasta 32 000 tokens (unas 50 páginas de texto), mientras que Google AI Pro y Ultra elevan este límite a un millón de tokens (unas 1500 páginas). Los modelos premium ofrecen 1 millón de tokens. Sin embargo, el ruido (la larga sesión de chat) sigue ahí, consumiendo y confundiendo todo. Otras soluciones parciales: RAG y DB Vector, reentrenamiento de modelos (lento y costoso), capas de memoria (experimental), engrama (https://github.com/Gentleman-Programming/engram).
+Following this Gemini example, Gemini's free plan accepts up to 32,000 tokens (about 50 pages of text), while Google AI Pro and Ultra raise this limit to one million tokens (about 1,500 pages). Premium models offer 1M of token. But the noise (the long chat session) is still there, consuming and confusing everything. Other -partial- solutions: RAG and DB Vector, Model retraining (slow, expensive), memory layers (Experimental), Engram (https://github.com/Gentleman-Programming/engram)
 
-## Especificación abierta
+## OpenSpec
 
-Ver https://youtu.be/SOxuW5K2FFY?t=1923
+See https://youtu.be/SOxuW5K2FFY?t=1923
 
-Otra solución, cuando el archivo compacto es inexacto o más grande que el contexto, es dividirlo: siga SDD y comprenda cómo funciona OpenSpec, consultando openspec.dev (incluso tienen su propio script, consulte https://github.com/Fission-AI/OpenSpec/blob/main/docs/supported-tools.md)
+Another solution, when compact file is inexact, or more bigger than context, is to divide: follow SDD, and understand how openspec works, by checking openspec.dev -they have even they own script, see https://github.com/Fission-AI/OpenSpec/blob/main/docs/supported-tools.md
 
-Ejemplo de https://github.com/Fission-AI/OpenSpec/ - Requiere Node.js 20.19.0 o superior.
+Example from https://github.com/Fission-AI/OpenSpec/ - Requires Node.js 20.19.0 or higher.
 
-Instalar OpenSpec globalmente:
+Install OpenSpec globally:
 
 npm install -g @fission-ai/openspec@latest
-Luego navegue hasta el directorio de su proyecto e inicialice:
+Then navigate to your project directory and initialize:
 
-cd tu-proyecto
-openspec init --tools opencode, claude, cursor, etc.
+    cd your-project
+    openspec init --tools opencode,claude,cursor, etc
 
-Ahora dile a tu IA: /opsx:propose <what-you-want-to-build> - preparará un esqueleto
+Now tell your AI: /opsx:propose <what-you-want-to-build> - it will prepare a skeleton
 
-``concha
-Tú: /opsx:propose agregar modo oscuro
-IA: Se creó openspec/changes/add-dark-mode/
-✓ propuesta.md — por qué estamos haciendo esto, qué está cambiando
-✓ especificaciones/ — requisitos y escenarios
-✓ design.md — enfoque técnico
-✓ tasks.md — lista de verificación de implementación
-¡Listo para implementación!
+```shell
+You: /opsx:propose add-dark-mode
+AI:  Created openspec/changes/add-dark-mode/
+     ✓ proposal.md — why we're doing this, what's changing
+     ✓ specs/       — requirements and scenarios
+     ✓ design.md    — technical approach
+     ✓ tasks.md     — implementation checklist
+     Ready for implementation!
 
-Tú: /opsx:aplicar
-IA: Implementando tareas...
-✓ 1.1 Agregar proveedor de contexto de tema
-✓ 1.2 Crear componente de alternancia
-✓ 2.1 Agregar variables CSS
-✓ 2.2 Conectar el almacenamiento local
-¡Todas las tareas completadas!
+You: /opsx:apply
+AI:  Implementing tasks...
+     ✓ 1.1 Add theme context provider
+     ✓ 1.2 Create toggle component
+     ✓ 2.1 Add CSS variables
+     ✓ 2.2 Wire up localStorage
+     All tasks complete!
 
-Tú: /opsx:archivo
-IA: Archivado en openspec/changes/archive/2025-01-23-add-dark-mode/
-Especificaciones actualizadas. Listo para la siguiente función.
+You: /opsx:archive
+AI:  Archived to openspec/changes/archive/2025-01-23-add-dark-mode/
+     Specs updated. Ready for the next feature.
 ```
 
-Esto produce (ver nuevamente https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md)
+That produces (see again https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md)
 
-``` concha
-especificación abierta/
-├── especificaciones/ # Fuente de verdad (el comportamiento de su sistema)
-│ └── <dominio>/
-│ └── especificación.md
-├── cambios/ # Actualizaciones propuestas (una carpeta por cambio)
-│ └── <cambiar-nombre>/
-│ ├── propuesta.md
-│ ├── diseño.md
-│ ├── tareas.md
-│ └── especificaciones/ # Especificaciones delta (qué está cambiando)
-│ └── <dominio>/
-│ └── especificación.md
+``` shell
+openspec/
+├── specs/              # Source of truth (your system's behavior)
+│   └── <domain>/
+│       └── spec.md
+├── changes/            # Proposed updates (one folder per change)
+│   └── <change-name>/
+│       ├── proposal.md
+│       ├── design.md
+│       ├── tasks.md
+│       └── specs/      # Delta specs (what's changing)
+│           └── <domain>/
+│               └── spec.md
 └── config.yaml
 ```
 
-Un agente "Orquestador" leería eso y delegaría en subagentes, recibiendo informes y
-utilizando menos tokens y contexto.
+An agent "Orchestator" would, read that, and delegate to subgagents, receiving reports and
+using less tokens and context. 
 
-Sin embargo, estos esqueletos no deberían estar en el repositorio. Deberían estar donde reside la verdad: el sistema de tickets, Notion, Jira, a través de un MCP.
+However, this skeletons should not be in the repo. It should be where the true comes: the tickets system, Notion, Jira, through a MCP
 
-TODO, continúa desde aquí https://youtu.be/SOxuW5K2FFY?t=1981
-
-
+TODO, continue from here https://youtu.be/SOxuW5K2FFY?t=1981
 
 
 
 
 
 
-4. Verifique también cuánto cuestan los puntos finales, https://opencode.ai/docs/zen/#pricing (¿O está incluido?)
 
-Alternativamente, con `/connect`, puede seleccionar uno de los otros proveedores https://opencode.ai/docs/providers#directory
 
-Continuamos con el camino de Ollama
+4. Also check how much endpoints cost, https://opencode.ai/docs/zen/#pricing (Or is this included?)
 
-Prueba esto (Géminis)
+Alternatively, with `/connect`, you can select one of the other providers https://opencode.ai/docs/providers#directory
 
-Para usar OpenCode con Ollama, es necesario tener ambas aplicaciones instaladas y configurar OpenCode para que se conecte al punto final de la API local de Ollama. Los modelos utilizados con OpenCode deben ser compatibles con la llamada a herramientas y, por lo general, requieren una ventana de contexto ampliada para funcionar eficazmente como agente de codificación.
+We continue with the Ollama path
 
-## Configuración paso a paso
-Instalar Ollama: Descargue e instale Ollama desde el sitio web oficial (ollama.com) y asegúrese de que se esté ejecutando en segundo plano (ollama serve).
+Test this (Gemini)
 
-Extraer un modelo: Use la CLI de Ollama para extraer un modelo compatible que admita la llamada a herramientas. Se recomiendan modelos como gpt-oss, qwen3-coder y deepseek-coder-v2.
+To use OpenCode with Ollama, you need to have both applications installed and then configure OpenCode to connect to the local Ollama API endpoint. The models used with OpenCode must support tool calling and typically require an increased context window to function effectively as a coding agent.
 
-ollama tira qwen3-coder:30b
+## Step-by-Step Setup
+Install Ollama: Download and install Ollama from the official website (ollama.com) and ensure it is running in the background (ollama serve).
 
-Aumentar la ventana de contexto (opcional pero recomendado): para un mejor rendimiento con el análisis de la base de código, cree una variante de modelo personalizada con una ventana de contexto más grande utilizando un Modelfile o los comandos de sesión interactiva.
+Pull a Model: Use the Ollama CLI to pull a compatible model that supports tool calling. Models like gpt-oss, qwen3-coder, and deepseek-coder-v2 are recommended.
 
-ollama ejecuta qwen3-coder:30b
+    ollama pull qwen3-coder:30b
 
-> Aquí ellos mismos dicen que funciona con OpenCode, https://ollama.com/library/qwen3-coder
+Increase Context Window (Optional but Recommended): For better performance with codebase analysis, create a custom model variant with a larger context window using a Modelfile or the interactive session commands.
 
-O en nuestro caso
+    ollama run qwen3-coder:30b
 
-ubuntu@prodgpu01:~$ OLLAMA_HOST=10.245.96.1 ollama ejecuta qwen3-coder:latest
+> Here they themselves say that it works with OpenCode, https://ollama.com/library/qwen3-coder
 
-> O hazlo dentro de la interfaz web abierta, https://chat.sensar.nl/admin/settings/models
+Or in our case
 
-## Dentro de la sesión interactiva (con Ollama):
+    ubuntu@prodgpu01:~$ OLLAMA_HOST=10.245.96.1 ollama run qwen3-coder:latest
+
+> Or do it inside the open-webui, https://chat.sensar.nl/admin/settings/models
+
+## Inside the interactive session (with Ollama):
 
 ```
-/establecer parámetro num_ctx 16384
-/guardar qwen3-coder:último
-/adiós
+/set parameter num_ctx 16384
+/save qwen3-coder:latest
+/bye
 ```
 
-Instalar OpenCode: instale la extensión OpenCode CLI, TUI o VS Code según la documentación de OpenCode.
+Install OpenCode: Install the OpenCode CLI, TUI, or VS Code extension as per the OpenCode documentation.
 
-paru opencode-bin o opencode
+    paru opencode-bin o opencode
 
-y
+and
 
-paru opencode-desktop-bin
+    paru opencode-desktop-bin
 
-Si opencode-desktop-bin no está actualizado, verifique la versión en https://github.com/anomalyco/opencode/releases
+If opencode-desktop-bin is not updated, check the release at https://github.com/anomalyco/opencode/releases
 
-Luego para una instalación sin rizo, más arco,
+Then for an installation without curl, more archway,
 
-wget https://aur.archlinux.org/cgit/aur.git/snapshot/opencode-desktop-bin.tar.gz
-tar xvzf opencode-desktop-bin.tar.gz
-cd opencode-desktop-bin
+    wget https://aur.archlinux.org/cgit/aur.git/snapshot/opencode-desktop-bin.tar.gz
+    tar xvzf opencode-desktop-bin.tar.gz 
+    cd opencode-desktop-bin
 
-Modifique el PKGBUILD y en la línea `pkgver=1.1.40` cambie a la última versión, por ejemplo `pkgver=1.1.42`
+Modify the PKGBUILD, and in the line `pkgver=1.1.40` change to the latest release, e.g. `pkgver=1.1.42`
 
-makepkg -i --skipinteg
+    makepkg -i --skipinteg
 
-Si opencode-bin no se actualiza, espere un momento o descargue y toque su PKGBUILD
+If opencode-bin is not updated, wait a bit, or download and touch its PKGBUILD
 
-## Configurar OpenCode
+## Configure OpenCode
 
-Cree un archivo de configuración en ~/.config/opencode/opencode.json y agregue una entrada de proveedor de Ollama. Esto le indica a OpenCode dónde encontrar el servicio local de Ollama.
+Create a configuration file at ~/.config/opencode/opencode.json and add an Ollama provider entry. This tells OpenCode where to find the local Ollama service.
 
-``json
+```json
 {
-"$esquema": "https://opencode.ai/config.json",
-"proveedor": {
-"ollama": {
-"npm": "@ai-sdk/openai-compatible",
-"nombre": "Ollama (local)",
-"opciones": {
-"URL base": "http://localhost:50010/v1"
-},
-"modelos": {
-"qwen3-coder:último": {
-"nombre": "Qwen3 Coder más reciente (16k ctx)",
-"herramientas": verdadero
-}
-}
-}
-}
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama (local)",
+      "options": {
+        "baseURL": "http://localhost:50010/v1"
+      },
+      "models": {
+        "qwen3-coder:latest": {
+          "name": "Qwen3 Coder Latest (16k ctx)",
+          "tools": true
+        }
+      }
+    }
+  }
 }
 ```
 
-Abre el túnel hacia Ollama, en GSTM, o corre
+Open the tunnel to Ollama, in GSTM, or run
 
-ssh mi-máquina-con-una-gpu.mi-dominio.nl -nN -p 22 -i /home/s/.ssh/id_ed25519 -l sergio -o ConnectTimeout=5 -o NumberOfPasswordPrompts=1 -L127.0.0.1:50010:10.245.96.1:11434
+    ssh my-machine-with-a-gpu.my-domain.nl -nN -p 22 -i /home/s/.ssh/id_ed25519 -l sergio -o ConnectTimeout=5 -o NumberOfPasswordPrompts=1 -L127.0.0.1:50010:10.245.96.1:11434
 
-Crea un proyecto o únete a uno. Necesita Git, por ejemplo, ~/Descargas/Economato, con `git init`.
+Create a project or join one. It needs git, e.g., ~/Downloads/Economato, with `git init`
 
-## Para evitar interferir con la configuración de VS Code, utilice otros como vim
+## To avoid interfering with VS Code configuration, and go for others like vim
 
-https://opencode.ai/docs/tui/#configuración-del-editor
+https://opencode.ai/docs/tui/#editor-setup
 
-### Configuración del editor
+### Editor setup
 
-Los comandos /editor y /export utilizan el editor especificado en su variable de entorno EDITOR.
+Both the /editor and /export commands use the editor specified in your EDITOR environment variable.
 
-Ejemplo para nano o vim
+Example for nano or vim
 
-- exportar EDITOR=nano
-- exportar EDITOR=vim
+- export EDITOR=nano
+- export EDITOR=vim
 
-Para editores de GUI, VS Code, Cursor, VSCodium, Windsurf, Zed, etc., incluya --wait
+For GUI editors, VS Code, Cursor, VSCodium, Windsurf, Zed, etc, include --wait
 
-exportar EDITOR="código --esperar"
+    export EDITOR="code --wait"
 
-Para hacerlo permanente, agregue esto a su perfil de shell; ~/.bashrc, ~/.zshrc, etc.
+To make it permanent, add this to your shell profile; ~/.bashrc, ~/.zshrc, etc.
 
-Las opciones de editor más populares incluyen:
+Popular editor options include:
 
-- código - Visual Studio Code
+- code - Visual Studio Code
 - cursor - Cursor
 - windsurf - Windsurf
-- nvim - Editor de Neovim
-- vim - Editor de Vim
-- nano - Editor nano
-- bloc de notas - Bloc de notas de Windows
-- subl - Texto sublime
+- nvim - Neovim editor
+- vim - Vim editor
+- nano - Nano editor
+- notepad - Windows Notepad
+- subl - Sublime Text
 
-Algunos editores como VS Code necesitan iniciarse con el indicador --wait.
-Algunos editores necesitan argumentos de línea de comandos para ejecutarse en modo de bloqueo. El indicador --wait bloquea el proceso del editor hasta que se cierra.
+Some editors like VS Code need to be started with the --wait flag.
+Some editors need command-line arguments to run in blocking mode. The --wait flag makes the editor process block until closed.
 
-También con Antigravity y más proveedores de IA, tenga cuidado con las prohibiciones y verifique si esas IA están certificadas.
+Also with Antigravity, and more AI providers, beware bans and see if those AIs are certified
 
 - https://github.com/NoeFabris/opencode-antigravity-auth
 - https://www.youtube.com/watch?v=H9HMenb9LTk
 - https://www.youtube.com/watch?v=wvmMfu_2xac
 
-Para integrarlo en más cosas, por ejemplo nvim, consulte https://opencode.ai/docs/ecosystem/
+To integrate it into more things, for example nvim, see https://opencode.ai/docs/ecosystem/
 
-## Utilice la búsqueda difusa para incluir explícitamente archivos en el proyecto
+## Use Fuzzy Search to explicitly include files in the project
 
-Por ejemplo, si no entiendo esta biblioteca:
+For example, if I dont understand this library:
 
-¿Cómo se gestiona la autenticación en @packages/functions/src/api/index.ts?
+    How is authentication handled in @packages/functions/src/api/index.ts
 
-## Generar o analizar AGENTS.md
+## Generate or analyze AGENTS.md
 
-Una vez dentro del proyecto, y con OpenCode o OpenCode Desktop ejecutándose:
+Once inside the project, and with the OpenCode or OpenCode Desktop running:
 
-Inicialice OpenCode para el proyecto ejecutando el siguiente comando.
+    initialize OpenCode for the project by running the following command.
 
-/inicio
+    /init
 
-Esto hará que OpenCode analice su proyecto y cree un archivo AGENTS.md en la raíz del proyecto.
+This will get OpenCode to analyze your project and create an AGENTS.md file in the project root.
 
-Debes enviar el archivo AGENTS.md de tu proyecto a Git.
+You should commit your project's AGENTS.md file to Git.
 
-Esto ayuda a OpenCode a comprender la estructura del proyecto y los patrones de codificación utilizados.
+This helps OpenCode understand the project structure and the coding patterns used.
 
-Ejemplo AGENTS.md, en https://opencode.ai/docs/rules/#example
+Example AGENTS.md, at https://opencode.ai/docs/rules/#example
 
-Consejo: genera uno en https://agents.md. Esto te llevará a la búsqueda de GitHub, donde puedes encontrar gemas como
+Tip: generate one at https://agents.md. This takes you to GitHub's search where you can find gems such as
 
-- Para código abierto:
-→ https://github.com/search?q=path%3AAGENTS.md+NOT+is%3Afork+NOT+is%3Aarchived+opencode&type=code
-- Para rieles
--→ https://github.com/diasjorge/siguiente-agente/blob/principal/PLAN.md
+- For Opencode:
+  → https://github.com/search?q=path%3AAGENTS.md+NOT+is%3Afork+NOT+is%3Aarchived+opencode&type=code
+- For Rails
+  -→ https://github.com/diasjorge/following-agent/blob/main/PLAN.md
 
-No estoy seguro de cómo usar Ctrl+x para mostrar los agentes disponibles. Implícitamente, Plan y Agente
+I am not sure how to use: Ctrl x to show available agents. Implicitly, Plan and Agent
 
-## Agregar un plan
+## Add a Plan
 
-Consejo de Iván: si pagas por Gemini o Claude, usa Gemini Pro o Claude Opus para obtener un plan bien hecho y bien construido.
-> También para evitar problemas si Gemini Flash o planes más económicos se quedan atascados.
+> Ivan's tip: if you are paying for Gemini or Claude, use Gemini Pro or Claude Opus for a well-made, well-built plan.
+> Also to avoid issues if Gemini Flash or cheaper plans get stuck.
 
-[TAB] para cambiar al modo Plan, un tipo de Solo lectura:
+[TAB] to switch to Plan mode, a Read Only type:
 
-*Modo restringido diseñado para planificación y análisis. En el modo de planificación, las siguientes herramientas están deshabilitadas por defecto:*
+*A restricted mode designed for planning and analysis. In plan mode, the following tools are disabled by default:*
 
-- escribir - No se pueden crear nuevos archivos
-- editar - No se pueden modificar los archivos existentes, excepto los archivos ubicados en .opencode/plans/*.md para detallar el plan en sí
-- parche - No se pueden aplicar parches
-- bash - No se pueden ejecutar comandos de shell
+- write - Cannot create new files
+- edit - Cannot modify existing files, except for files located at .opencode/plans/*.md to detail the plan itself
+- patch - Cannot apply patches
+- bash - Cannot execute shell commands
 
-Este modo es útil cuando desea que la IA analice el código, sugiera cambios o cree planes sin realizar ninguna modificación real en su base de código.
+This mode is useful when you want the AI to analyze code, suggest changes, or create plans without making any actual modifications to your codebase.
 
-Puedes indicarle que utilice un modelo más simple para el plan y uno más costoso o más lento para la compilación, si planeas dejarlo en ejecución.
+You can tell it to use a simpler model for the plan, and a more expensive or slower one for the build, if you plan to leave it running.
 
-Ejemplo de `opencode.json` en la raíz del proyecto o en ~/.config/opencode/opencode.json
+Example of `opencode.json` in the project root or in ~/.config/opencode/opencode.json
 
-``json
+```json
 {
-"$esquema": "https://opencode.ai/config.json",
-"modo": {
-"construir": {
-"modelo": "antrópico/claude-sonnet-4-20250514",
-"prompt": "{archivo:./prompts/build.txt}",
-"herramientas": {
-"escribir": verdadero,
-"editar": verdadero,
-"bash": verdadero
-}
-},
-"plan": {
-"modelo": "antrópico/claude-haiku-4-20250514",
-"herramientas": {
-"escribir": falso,
-"editar": falso,
-"bash": falso
-}
-}
-}
+  "$schema": "https://opencode.ai/config.json",
+  "mode": {
+    "build": {
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/build.txt}",
+      "tools": {
+        "write": true,
+        "edit": true,
+        "bash": true
+      }
+    },
+    "plan": {
+      "model": "anthropic/claude-haiku-4-20250514",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "bash": false
+      }
+    }
+  }
 }
 ```
 
-Ahora vamos a describir lo que queremos que haga.
+Now let’s describe what we want it to do.
 
-Cuando un usuario elimina una nota, nos gustaría marcarla como eliminada en la base de datos.
-Luego crea una pantalla que muestre todas las notas eliminadas recientemente.
-Desde esta pantalla, el usuario puede recuperar una nota o eliminarla de forma permanente.
+    When a user deletes a note, we'd like to flag it as deleted in the database.
+    Then create a screen that shows all the recently deleted notes.
+    From this screen, the user can undelete a note or permanently delete it.
 
-Debes proporcionar a OpenCode suficientes detalles para que entienda lo que quieres. Es útil hablarle como si fueras un desarrollador junior de tu equipo.
+You want to give OpenCode enough details to understand what you want. It helps to talk to it like you are talking to a junior developer on your team.
 
-> Proporcione a OpenCode mucho contexto y ejemplos para ayudarlo a comprender lo que desea.
+> Give OpenCode plenty of context and examples to help it understand what you want.
 
-Iterar sobre el plan
+Iterate on the plan
 
-Una vez que te proporcione un plan, puedes darle retroalimentación o agregar más detalles.
+Once it gives you a plan, you can give it feedback or add more details.
 
-Nos gustaría diseñar esta nueva pantalla utilizando un diseño que he usado antes.
+    We'd like to design this new screen using a design I've used before.
 
-[Imagen #1] Observa esta imagen y úsala como referencia.
+[Image #1] Take a look at this image and use it as a reference.
 
-> Arrastre y suelte imágenes en la terminal para agregarlas al mensaje.
+> Drag and drop images into the terminal to add them to the prompt.
 
-OpenCode puede escanear cualquier imagen que le proporciones y añadirla al prompt. Puedes hacerlo arrastrando y soltando una imagen en la terminal.
+OpenCode can scan any images you give it and add them to the prompt. You can do this by dragging and dropping an image into the terminal.
 
-Si no funciona en Terminator, usa uno de estos
+If it does not work in Terminator, use one of these
 
-- WezTerm, multiplataforma
-- Alacritty, multiplataforma
-- Ghostty, Linux y macOS
-- Kitty, Linux y macOS
+- WezTerm, cross-platform
+- Alacritty, cross-platform
+- Ghostty, Linux and macOS
+- Kitty, Linux and macOS
 
-O bien, la aplicación de escritorio, https://opencode.ai/download, y recuerda instalar sus complementos para VS Code como se muestra allí
+Or, the Desktop App, https://opencode.ai/download, and remember to install its plugins for VS Code as shown there
 
-## HABILIDADES.md
+## SKILLS.md
 
-Puedes crear una carpeta llamada habilidades en la raíz del proyecto y colocar una habilidad allí.
+You can create a folder named skills at the root of the project and put a skill there.
 
-También vi que se colocan (¿generalmente?) en .opencode/skills/
+I also saw that they are placed (generally?) in .opencode/skills/
 
-Puedes descargar
-- desde https://agentskills.io
-- desde https://skills.sh, tiene su propio comando npx que los instala, las habilidades de Npx las encuentran
-- de los cuales, el primero en instalar sería este, https://skills.sh/vercel-labs/skills/find-skills
+You can download
+- from https://agentskills.io
+- from https://skills.sh, it has its own command npx that installs them, Npx skills find
+  - of which, the first to install would be this, https://skills.sh/vercel-labs/skills/find-skills
 
-Ejemplo de https://skills.sh/docs
+Example from https://skills.sh/docs
 
-``concha
+```shell
 
-Habilidades npx agregan vercel-labs/agent-skills
+npx skills add vercel-labs/agent-skills
 
-Es necesario instalar los siguientes paquetes:
-habilidades@1.4.1
-¿Está bien para continuar? (y)
+eed to install the following packages:
+skills@1.4.1
+Ok to proceed? (y) 
 
-█████████╗██╗ ██╗██╗██╗ ██╗ ███████╗
-██╔════╝██║ ██╔╝██║██║ ██║ ██╔════╝
-████████╗█████╔╝ ██║██║ ████╗ ███████╗
-╚════██║██╔═██╗ ██║██║ ██║ ╚════██║
-██████╔╝██║ ██╗██║███████╗██████║
-╚══════╝╚═╝ ╚═╝╚═╝╚═══════╝╚══════╝╚═════╝
+████████╗██╗  ██╗██╗██╗     ██╗     ███████╗
+██╔════╝██║ ██╔╝██║██║     ██║     ██╔════╝
+███████╗█████╔╝ ██║██║     ████╗    ███████╗
+╚════██║██╔═██╗ ██║██║     ██║     ╚════██║
+██████╔╝██║  ██╗██║███████╗███████║
+╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚══════╝╚══════╝
 
-┌ habilidades
+┌   skills 
 │
-◇ Fuente: https://github.com/vercel-labs/agent-skills.git
+◇  Source: https://github.com/vercel-labs/agent-skills.git
 │
-◇ Repositorio clonado
+◇  Repository cloned
 │
-◇ Se encontraron 4 habilidades
+◇  Found 4 skills
 │
-◆ Seleccione las habilidades que desea instalar (barra espaciadora para alternar)
-│ ◻ patrones de composición de vercel
-│ ◻ mejores prácticas de vercel-react
-│ ◻ habilidades de vercel-react-native
-│ ◻ pautas de diseño web (Revisar el código de la interfaz de usuario para verificar su cumplimiento con las Pautas de interfaz web. U...) <<<<<------
-│ pautas de diseño web
+◆  Select skills to install (space to toggle)
+│  ◻ vercel-composition-patterns
+│  ◻ vercel-react-best-practices
+│  ◻ vercel-react-native-skills
+│  ◻ web-design-guidelines (Review UI code for Web Interface Guidelines compliance. U...) <<<<<------
+│  web-design-guidelines
 │
-◇ 41 agentes
-◆ ¿Qué agentes quieres instalar?
+◇  41 agents
+◆  Which agents do you want to install to?
 ```
 
-Los universales se instalan por defecto
+The universal ones install by default
 
-``concha
-│ ── Universal (.agentes/habilidades) ── siempre incluido ────────────
-│ • Amplificador
-│ • Códice
-│ • Cursor
-│ • CLI de Géminis
-│ • Copiloto de GitHub
-│ • CLI del código Kimi
-│ • Código abierto ←←←←←←←←←←←←←←←←←←←←←←←←←←
+```shell
+│  ── Universal (.agents/skills) ── always included ────────────
+│    • Amp
+│    • Codex
+│    • Cursor
+│    • Gemini CLI
+│    • GitHub Copilot
+│    • Kimi Code CLI
+│    • OpenCode ←←←←←←←←←←←←←←←←←←←←←←←←←←
 │
-│ ── Agentes adicionales ────────────────────────────
-│ Buscar:
-│ ↑↓ mover, espacio seleccionar, enter confirmar
+│  ── Additional agents ─────────────────────────────
+│  Search:  
+│  ↑↓ move, space select, enter confirm
 │
-│ ❯ ○ Antigravedad (.agente/habilidades)
-│ ○ Aumentar (.aumentar/habilidades)
-│ ○ Claude Code (.claude/habilidades)
-│ ○ OpenClaw (habilidades)
-│ ○ Cline (.cline/habilidades)
-│ ○ CodeBuddy (.codebuddy/skills)
-│ ○ Código de comando (.commandcode/skills)
-│ ○ Continuar (.continue/skills) ←←←←←←←←←←←←←←←←←←←←←←←← elegirt tambien este
-│ ↓ 24 más
+│ ❯ ○ Antigravity (.agent/skills)
+│   ○ Augment (.augment/skills)
+│   ○ Claude Code (.claude/skills)
+│   ○ OpenClaw (skills)
+│   ○ Cline (.cline/skills)
+│   ○ CodeBuddy (.codebuddy/skills)
+│   ○ Command Code (.commandcode/skills)
+│   ○ Continue (.continue/skills) ←←←←←←←←←←←←←←←←←←←←←←←← elegirt tambien este
+│  ↓ 24 more
 ```
 
-Elegí extras, por si los instala, Zencoder, Windsurf, Openclaw, Claude Code, Antigravity, y Continuar
+Elegí extras, por si los instalo, Zencoder, Windsurf, Openclaw, Claude Code, Antigravity, y Continue
 
-``concha
-◆ Alcance de la instalación
-│ ● Proyecto (Instalar en el directorio actual (comprometido con su proyecto))
-│ ○ Global
+```shell
+◆  Installation scope
+│  ● Project (Install in current directory (committed with your project))
+│  ○ Global
 ```
 
 Funciona así: si se dice Global, lo pone en ~/.agents
 
 Si se dice Project, lo pone en .agent de la carpeta donde hayamos ejecutado el comando
-y lo enlaza hacia ~/.agents
+y lo linkea hacia ~/.agents
 
-``concha
-Método de instalación
-│ ● Enlace simbólico (recomendado) (fuente única de información veraz, actualizaciones fáciles)
-│ ○ Copiar a todos los agentes
+```shell
+Installation method
+│  ● Symlink (Recommended) (Single source of truth, easy updates)
+│  ○ Copy to all agents
 └
 ```
 
-◇ Resumen de la instalación ────────────────────────────────────────────────────────╮
-│ │
-│ ~/.agents/skills/pautas-de-diseño-web │
-│ universal: Amp, Codex, Cursor, Gemini CLI, GitHub Copilot +2 más │
-│ enlace simbólico → Claude Code, OpenClaw, Antigravity, Continue, Zencoder +1 más │
-│ │
-├───────────────────────────────────────────────────────────────────────────────────────────────────╯
+◇  Installation Summary ───────────────────────────────────────────────────────╮
+│                                                                              │
+│  ~/.agents/skills/web-design-guidelines                                      │
+│    universal: Amp, Codex, Cursor, Gemini CLI, GitHub Copilot +2 more         │
+│    symlink → Claude Code, OpenClaw, Antigravity, Continue, Zencoder +1 more  │
+│                                                                              │
+├──────────────────────────────────────────────────────────────────────────────╯
 
-◆ ¿Continuar con la instalación?
-│ ● Sí / ○ No
+◆  Proceed with installation?
+│  ● Yes / ○ No
 
-◇ Instalación completada
-◇ 1 habilidad instalada ─────────────────────────────────────────────────────────────╮
-│ │
-│ ✓ ~/.agents/skills/pautas-de-diseño-web │
-│ universal: Amp, Codex, Cursor, Gemini CLI, GitHub Copilot +2 más │
-│ Enlace simbólico: Claude Code, OpenClaw, Antigravity, Continue, Zencoder, +1 más │
+◇  Installation complete
+◇  Installed 1 skill ───────────────────────────────────────────────────────────╮
+│                                                                               │
+│  ✓ ~/.agents/skills/web-design-guidelines                                     │
+│    universal: Amp, Codex, Cursor, Gemini CLI, GitHub Copilot +2 more          │
+│    symlinked: Claude Code, OpenClaw, Antigravity, Continue, Zencoder, +1 more  │
 
 ```
 
 Se clona desde https://github.com/vercel-labs/skills.git y ya puedes tener
 
-Habilidades npx para encontrar Docker
+    npx skills find docker
 
 y otros como (ver uso en https://skills.sh/vercel-labs/skills/find-skills)
 
-npx skills add <package> - Instalar una habilidad desde GitHub u otras fuentes
-Comprobación de habilidades de npx: comprobar si hay actualizaciones de habilidades
-Actualización de habilidades de npx
+    npx skills add <package> - Install a skill from GitHub or other sources
+    npx skills check - Check for skill updates
+    npx skills update 
 ```
 
 También puedes seguir instalando copiando y pegando desde skills.sh
 
-Leer las habilidades por dentro, algunos, como este que instalé globalmente
+Leer los skills por dentro, algunos, como este que instalé global
 (y no se si tengo que vincularlo a mano si se me ocurre usarlo en algún proyecto)
 por si tienen disparadores, como creo haber visto por ahí
 
-Las habilidades npx agregan sickn33/antigravity-awesome-skills@docker-expert
+    npx skills add sickn33/antigravity-awesome-skills@docker-expert
 
-Ahora estará disponible escribiendo `/docker-expert` o `/skills`
+Now that will be available by typing `/docker-expert` or `/skills`
 
-<img ancho="544" alto="518" alt="imagen" src="https://github.com/user-attachments/assets/1f0915f3-e5ca-4bfb-be91-9098d1b55702" />
+<img width="544" height="518" alt="image" src="https://github.com/user-attachments/assets/1f0915f3-e5ca-4bfb-be91-9098d1b55702" />
 
 
 ## SDD
 
 Ver como los usa para SDD el Gentleman Programming, https://www.youtube.com/watch?v=aKF1JHNDCkY
 
-En su repositorio muestra que maneja Opencode con montones de Skills SDD: https://github.com/Gentleman-Programming/Gentleman.Dots/tree/main/GentlemanOpenCode/skill
+En su repo muestra que maneja Opencode con montones de Skills SDD: https://github.com/Gentleman-Programming/Gentleman.Dots/tree/main/GentlemanOpenCode/skill
 
-## Construir la función
+## Build the feature
 
-Una vez que se sienta cómodo con el plan, vuelva al modo Construir presionando la tecla Tabulador nuevamente.
+Once you feel comfortable with the plan, switch back to Build mode by hitting the Tab key again.
 
-<TAB> o /agentes
+<TAB> o /agents
 
-Y pedirle que haga los cambios. Ejemplo: empezar a implementar el plan.
+And asking it to make the changes. Example: start implementing the plan
 
-¡Suena bien! Adelante, haz los cambios.
+Sounds good! Go ahead and make the changes.
 
-## Reutilizar un plan
+## Reuse a plan
 
-Aquí habría un complemento para pasarlo y reutilizar un .md como plan.
+Here there would be a plugin to pass it, and reuse a .md as a plan.
 
-https://github.com/IgorWarzocha/kit de herramientas de planificación de código abierto
+https://github.com/IgorWarzocha/opencode-planning-toolkit
 
-Resumen: Creé una carpeta de complementos en ~/.config/opencode/
+Summary: I created a plugins folder in ~/.config/opencode/
 
-Adentro,
+Inside,
 
-clon de git https://github.com/IgorWarzocha/opencode-planning-toolkit
+    git clone https://github.com/IgorWarzocha/opencode-planning-toolkit
 
-Y luego en `~/.config/opencode/opencode.json` agregué, entre "$schema" y "provider"
+And then in `~/.config/opencode/opencode.json` I added, between  "$schema" and "provider"
 
-``json
-"complemento": [
-"/home/s/.config/opencode/plugins/kit de herramientas de planificación de opencode/index.ts"
-],
+```json
+"plugin": [
+    "/home/s/.config/opencode/plugins/opencode-planning-toolkit/index.ts"
+  ],
 ```
 
-Ahora sí, puedes crear un plan reutilizable, como se describe en https://github.com/IgorWarzocha/opencode-planning-toolkit
+Now yes, you can create a reusable plan, as described in https://github.com/IgorWarzocha/opencode-planning-toolkit
 
-Crear un plan para el sistema de Control de Inventarios para restaurantes, formalmente conocido como economato
+    Create a plan for Inventory Control system for restaurants, formally known as economato
 
-Lo crea en una subcarpeta docs dentro del proyecto.
+It creates it in a subfolder docs inside the project
 
-Para reutilizarlo después de modificarlo, habría algo así como un plan de lectura.
+To reuse it after modifying, there would be something like a read plan
 
-## Resumir la sesión para reducir el tamaño del contexto
+## Summarize the session to reduce context size
 
-/compacto
+    /compact
 
-## Invocar al editor para escribir un mensaje largo
+## Invoke the editor to write a long prompt
 
-Como Ctrl x Ctrl + e en Bash, pero Ctrl x aquí es el líder
+Like Ctrl x Ctrl + e in Bash, but Ctrl x here is the Leader
 
-Es decir, Ctrl + xe
+That is, Ctrl + x e
 
-Vea más combinaciones de teclas en https://gist.github.com/johnlindquist/e2a9c28e8dd6c6434a635507b5a32540
+See more key combos at https://gist.github.com/johnlindquist/e2a9c28e8dd6c6434a635507b5a32540
 
-## Explora el proyecto, por si es nuevo o no mío
+## Explore the project, in case it is new or not mine
 
-@explore y luego Ctrl x →
+@explore and then Ctrl x →
 
-Da una idea bastante clara del proyecto, lo que hace, su estado, lo que entiende al respecto.
+Gives a pretty good sense of the project, what it does, its status, what it understands about it
