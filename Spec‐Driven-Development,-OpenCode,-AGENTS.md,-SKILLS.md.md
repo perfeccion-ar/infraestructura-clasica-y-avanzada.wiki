@@ -82,7 +82,7 @@ And another difference is the *system prompt*, a prompt that we don't control. S
 
 One solution to exhausted context: compacting. If IA don't do that when is near to reach its limit, force it, and verify how is going on, to not contaminate next window context.
 
-Following this Gemini example, Gemini's free plan accepts up to 32,000 tokens (about 50 pages of text), while Google AI Pro and Ultra raise this limit to one million tokens (about 1,500 pages). Premium models offer 1M of token. But the noise is still there. Other -partial- solutions: RAG and DB Vector, Model retraining (slow, expensive), memory layers (Experimental), Engram (https://github.com/Gentleman-Programming/engram)
+Following this Gemini example, Gemini's free plan accepts up to 32,000 tokens (about 50 pages of text), while Google AI Pro and Ultra raise this limit to one million tokens (about 1,500 pages). Premium models offer 1M of token. But the noise (the long chat session) is still there, consuming and confusing everything. Other -partial- solutions: RAG and DB Vector, Model retraining (slow, expensive), memory layers (Experimental), Engram (https://github.com/Gentleman-Programming/engram)
 
 ## OpenSpec
 
