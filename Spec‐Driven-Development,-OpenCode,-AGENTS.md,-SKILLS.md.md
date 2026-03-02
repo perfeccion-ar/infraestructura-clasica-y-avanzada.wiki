@@ -94,13 +94,23 @@ Example from https://github.com/Fission-AI/OpenSpec/ - Requires Node.js 20.19.0 
 
 Install OpenSpec globally:
 
+```shell
 npm install -g @fission-ai/openspec@latest
+```
+
 Then navigate to your project directory and initialize:
 
-    cd your-project
-    openspec init --tools opencode,claude,cursor, etc
+```shell
+cd your-project
+openspec init --tools opencode,claude,cursor, etc
+```
+Now tell your AI: 
 
-Now tell your AI: /opsx:propose <what-you-want-to-build> - it will prepare a skeleton
+```
+/opsx:propose <what-you-want-to-build>
+```
+
+... it will prepare a skeleton
 
 ```shell
 You: /opsx:propose add-dark-mode
