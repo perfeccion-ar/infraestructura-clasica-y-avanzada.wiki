@@ -152,12 +152,18 @@ openspec/
 └── config.yaml
 ```
 
+## Orchestator
+
 An agent "Orchestator" would, read that, and delegate to subgagents, receiving reports and
 using less tokens and context. 
 
-However, this skeletons should not be in the repo. It should be where the true comes: the tickets system, Notion, Jira, through a MCP
+> However, this skeletons should not be in the repo "and" where the true comes: the tickets system: Notion, Jira, Trello,, etc, and should run through an MCP, a protocol between agents. Thanks to MCP, a service, a page can expose what "you can do" with them. 
 
-TODO, continue from here https://youtu.be/SOxuW5K2FFY?t=1981
+Como funciona el Orquestador: https://youtu.be/SOxuW5K2FFY?t=2102
+
+1. Explora, mira que hay en todas sus subcarpetas
+2. Revisa los requisitos, los specs
+3. Aplica
 
 
 
