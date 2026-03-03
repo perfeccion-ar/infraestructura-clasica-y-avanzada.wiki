@@ -1,5 +1,3 @@
-.
-
 # OpenCode, Agents, Skills, my HowTo
 
 Curated link of resources, by Sergio Alonso - sergio@eim.esc.edu.ar
@@ -165,11 +163,15 @@ Como funciona el Orquestador: https://youtu.be/SOxuW5K2FFY?t=2102
 2. Revisa los requisitos, los specs
 3. Aplica
 
-Nuestros propios agentes:
+Para esas etapas, hay que implementar nuestros propios agentes:
 
-Explorer (lee código, analiza el contexto), Proposer (define que cambiar y por que)
-
-
+- Explorer (lee código, analiza el contexto)
+- Proposer (define que cambiar y por que)
+- Spec Writer (Requisitos y escenarios)
+- Designer (Arquitectura y decisiones técnicas)
+- Task Palnner (Divide en tareas implementables)
+- Implementar (Escribe código siguiendo el plan)
+- Verifier (Valida contra specs y diseño)
 
 
 
