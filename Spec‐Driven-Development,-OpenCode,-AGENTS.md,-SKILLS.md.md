@@ -167,26 +167,48 @@ Para esas etapas, hay que implementar nuestros propios agentes:
 
 - Explorer (lee código, analiza el contexto)
 - Proposer (define que cambiar y por que)
-- Spec Writer (Requisitos y escenarios)
-- Designer (Arquitectura y decisiones técnicas)
+- Pueden ser en paralelo, como un en DAG, gráfico Acíclico Dirigido:
+  - Spec Writer (Requisitos y escenarios)
+  - Designer (Arquitectura y decisiones técnicas)
 - Task Planner (Divide en tareas implementables)
 - Implementar (Escribe código siguiendo el plan)
 - Verifier (Valida contra specs y diseño)
 
+Si lo presentamos como DAG, https://youtu.be/SOxuW5K2FFY?t=2180, el flujo sería
 
+- Proposal → Specs y/o Design → Tasks a realizar → Apply → Verify → Archive
 
+Ejemplo de SDD Orchestator: https://youtu.be/SOxuW5K2FFY?t=2204 - crear endpoints de usuarios
 
-4. Also check how much endpoints cost, https://opencode.ai/docs/zen/#pricing (Or is this included?)
+- `/sdd:new create-users-endpoint` → Es una skill 
+  - Explora, 
+  - detecta React, un stack Prisma, etc
+- Proposer: define alcance. 
+  - IA propone POST /api/users/etc
+  - Propone también validación con Zod
+- Spec: genera requerimientos y escenarios, al mismo tiempo Design trabaja arquitectura técnica
+- Tasks: divide entre tareas, ejemplo
+  - Hacer Modelos
+  - Crear la API
+  - Validaciones
+  - Testing
+- Implementador: codea siguiendo spec + design
+- Verificador: valida contra specs
+
+TODO: Me quedé en https://youtu.be/SOxuW5K2FFY?t=2258
+
+## Costs 
+
+To check how much endpoints cost, https://opencode.ai/docs/zen/#pricing
+
+## Switch more models
 
 Alternatively, with `/connect`, you can select one of the other providers https://opencode.ai/docs/providers#directory
 
-We continue with the Ollama path
+## Ollama
 
-Test this (Gemini)
+### Step-by-Step Setup
 
-To use OpenCode with Ollama, you need to have both applications installed and then configure OpenCode to connect to the local Ollama API endpoint. The models used with OpenCode must support tool calling and typically require an increased context window to function effectively as a coding agent.
-
-## Step-by-Step Setup
 Install Ollama: Download and install Ollama from the official website (ollama.com) and ensure it is running in the background (ollama serve).
 
 Pull a Model: Use the Ollama CLI to pull a compatible model that supports tool calling. Models like gpt-oss, qwen3-coder, and deepseek-coder-v2 are recommended.
@@ -205,7 +227,7 @@ Or in our case
 
 > Or do it inside the open-webui, https://chat.sensar.nl/admin/settings/models
 
-## Inside the interactive session (with Ollama):
+### Inside the interactive session (with Ollama):
 
 ```
 /set parameter num_ctx 16384
@@ -213,7 +235,9 @@ Or in our case
 /bye
 ```
 
-Install OpenCode: Install the OpenCode CLI, TUI, or VS Code extension as per the OpenCode documentation.
+## Install OpenCode
+
+Install the OpenCode CLI, TUI, or VS Code extension as per the OpenCode documentation.
 
     paru opencode-bin o opencode
 
