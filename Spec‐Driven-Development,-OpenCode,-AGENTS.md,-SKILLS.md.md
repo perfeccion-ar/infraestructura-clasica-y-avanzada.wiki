@@ -165,7 +165,9 @@ Como funciona el Orquestador: https://youtu.be/SOxuW5K2FFY?t=2102
 2. Revisa los requisitos, los specs
 3. Aplica
 
+Nuestros propios agentes:
 
+Explorer (lee código, analiza el contexto), Proposer (define que cambiar y por que)
 
 
 
