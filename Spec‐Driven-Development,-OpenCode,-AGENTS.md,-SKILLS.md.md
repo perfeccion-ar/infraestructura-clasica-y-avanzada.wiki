@@ -169,7 +169,7 @@ Para esas etapas, hay que implementar nuestros propios agentes:
 - Proposer (define que cambiar y por que)
 - Spec Writer (Requisitos y escenarios)
 - Designer (Arquitectura y decisiones técnicas)
-- Task Palnner (Divide en tareas implementables)
+- Task Planner (Divide en tareas implementables)
 - Implementar (Escribe código siguiendo el plan)
 - Verifier (Valida contra specs y diseño)
 
