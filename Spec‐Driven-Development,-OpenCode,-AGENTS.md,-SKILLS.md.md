@@ -174,15 +174,15 @@ Para esas etapas, hay que implementar nuestros propios agentes:
 - Implementar (Escribe código siguiendo el plan)
 - Verifier (Valida contra specs y diseño)
 
-Si lo presentamos como DAG, https://youtu.be/SOxuW5K2FFY?t=2180, el flujo sería
+Si lo presentamos como **DAG**, https://youtu.be/SOxuW5K2FFY?t=2180, el flujo sería
 
 - Proposal → Specs y/o Design → Tasks a realizar → Apply → Verify → Archive
 
 Ejemplo de SDD Orchestator: https://youtu.be/SOxuW5K2FFY?t=2204 - crear endpoints de usuarios
 
-- `/sdd:new create-users-endpoint` → Es una skill 
-  - Explora, 
-  - detecta React, un stack Prisma, etc
+- `/sdd:new create-users-endpoint` → Es una skill (medio agente, dirá en el otro video)
+- Explora lo que hay 
+  - Detecta React, un stack Prisma, etc
 - Proposer: define alcance. 
   - IA propone POST /api/users/etc
   - Propone también validación con Zod
@@ -195,7 +195,30 @@ Ejemplo de SDD Orchestator: https://youtu.be/SOxuW5K2FFY?t=2204 - crear endpoint
 - Implementador: codea siguiendo spec + design
 - Verificador: valida contra specs
 
-TODO: Me quedé en https://youtu.be/SOxuW5K2FFY?t=2258
+Por qué todo esto escala ↑ https://youtu.be/SOxuW5K2FFY?t=2293
+
+1. Aislamiento de Contexto: porque cada agente solo ve lo que necesita. Sin ruido acumulado.
+2. Checkpoints de calidad: el Verifier rechaza si no se cumplen los specs
+3. Memoria "Institucional": se guarda en Engram, Openspec las decisiones, y la próxima sesión sigue donde se quedó la otra.
+
+## El SDD Orchestator de Gentleman
+
+Para lograr lo anterior, hay un orquestador llamado SDD Agent Team que busca "solo delegar". Usa DAG de dependencias. Maneja sub agentes con skills, se integra con su Engram.
+
+```shell
+git clone https://github.com/Gentleman-Programming/agent-teams-lite
+cd agents-teams-lite
+./scripts/install.sh
+```
+
+Ver 
+
+
+
+
+TODO: Me quedé en 
+- https://youtu.be/SOxuW5K2FFY?t=2258
+- https://www.youtube.com/watch?v=c5Gwx0RcxNE&t=959s
 
 ## Costs 
 
