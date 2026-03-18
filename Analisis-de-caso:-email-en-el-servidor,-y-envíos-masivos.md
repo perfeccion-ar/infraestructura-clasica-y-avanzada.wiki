@@ -206,4 +206,6 @@ Ya estamos en condiciones de configurar un cliente de correo (Ej: Thunderbird) c
 
 También podemos poner estos valores en nuestro Wordpress o en nuestro Moodle, para que envíen todos los correos que necesiten.
 
-Finalmente, es muy posible que hayamos programado algún sistema que requiera de envío de alertas. Lo mismo scripts (shell Bash, Powershell) de backups o de monitoreo. Ya podemos configurar un Postfix o un SSMTP básico en nuestro server para que mande alertas de todo tipo al SMTP principal que hay en Mail Relay. A esto justamente se dice hacer... relay. También podemos usar alguna librería de [Python](https://docs.python.org/es/3/library/email.examples.html), Ruby, o el lenguaje que queramos, para enviar mensajes desde nuestros propios programas. Podemos por ejemplo, hacer nuestros propios programas de email marketing, avisos a usuarios, a clientes, etc.
+Finalmente, es muy posible que hayamos programado algún sistema que requiera de envío de alertas. Lo mismo scripts (shell Bash, Powershell) de backups o de monitoreo. Ya podemos configurar un Postfix o un SSMTP básico en nuestro server para que mande alertas de todo tipo al SMTP principal que hay en Mail Relay. A esto justamente se dice hacer... relay. 
+
+ambién podemos usar alguna librería de [Python](https://docs.python.org/es/3/library/email.examples.html), Ruby, o el lenguaje que queramos, para enviar mensajes desde nuestros propios programas. Podemos por ejemplo, hacer nuestros propios programas de email marketing, avisos a usuarios, a clientes, etc.
