@@ -4,7 +4,7 @@ Estado del Arte, link curados - Copyleft 2026 Sergio Alonso - <sergio@eim.esc.ed
 
 Fuente
 
-Básico, para el que recien empieza, o para el programador que solo promptea.:
+Básico, para el que recién empieza, o para el programador que solo promptea.:
 
 - <https://www.youtube.com/watch?v=S9g76vQA1bU> - Esto es lo que hace un programador moderno en 2026
 
@@ -29,7 +29,7 @@ OpenCode is an open-source agentic coding tool in the style of
   - Gemini-cli
   - Antigravity (local agent), un VSCode toqueteado, y menos mal, porque el plugin Gemini Code Assist para VSCode es muy mañoso.
   - [Google AI Studio](https://aistudio.google.com/) (in the cloud)
-- See differences between each at <https://rodrigoolivares.com/prototipa-google-ai-studio-antigravity-tutorial/>
+  - See differences between each at <https://rodrigoolivares.com/prototipa-google-ai-studio-antigravity-tutorial/>
 
 ... but it's not tied to any specific model or model provider.
 
@@ -39,11 +39,11 @@ Propuesta: trabajar por Model Router, con cambio de motor por fase según DAG
 
 > Ver <https://youtu.be/SOxuW5K2FFY?t=3887>
 
-Lo que quiere decir: Opencode, agnostico del modelo de IA, entrega, vía AGENTS.md, a cada modelo le entrega solo lo que tiene que hacer, las skills que necesita, controla la ruta con especificaciones basadas en Openspec y/o sdd-agent-team, y persiste ciertos pasos en Engram.
+Lo que quiere decir: Opencode, agnóstico del modelo de IA, entrega, vía AGENTS.md, a cada modelo le entrega solo lo que tiene que hacer, las skills que necesita, controla la ruta con especificaciones basadas en Openspec y/o sdd-agent-team, y persiste ciertos pasos en Engram.
 
 Todo este DAG, switcheando, mediante, ver abajo, el comando `/models`
 
-- Gemini Pro para Arquitectura, tambien Opus
+- Gemini Pro para Arquitectura, también Opus
 - Sonnet, Kimi: para implementación
 - Codex: Testing, bugs hunting
 - Claude pelado: para review, pr
@@ -60,7 +60,7 @@ If you are new to using LLM providers, we recommend using OpenCode Zen. It’s a
 
 See <https://opencode.ai/zen>
 
-> Sin embargo Alan menciona que se paga Codex, CLaude y Gemini PRO (y de seguro mete las API en OpenCode, no se si en el ppanel de control o en el opencode.json)
+> Sin embargo Alan menciona que se paga Codex, Claude y Gemini PRO (y de seguro mete las API en OpenCode)
 > Por qué? Porque posiblemente le es más redituable pagar "tarifa plana por mes" en lugar de usar Opencode Zen como pasarela, "por token".
 > Y por eso debe estar considerando Opencode Black
 
@@ -77,7 +77,7 @@ See <https://opencode.ai/zen>
 
 Some are free while they train their model: from the list <https://opencode.ai/docs/zen/#pricing>
 
-- -> Big Pickle, for now - -> MiniMax M2.1 Free
+- -> Big Pickle, and MiniMax M2.1 gratis por ahora, entrenando sus modelos.
 - -> Kimi K2.5 Free
 - -> GLM 4.7 Free
 - -> GPT 5 Nano
@@ -87,8 +87,8 @@ Also with /connect you can link to whatever you have. The list is huge. For exam
 - For Github Copilot (not M365 Copilot, unfortunately), as stated at <https://opencode.ai/docs/providers/#github-copilot>, run `/connect`, and go to <https://github.com/login/device>
 - The usefulness of Github Copilot is that it acts as a proxy to a lot of models: <https://docs.github.com/en/copilot/reference/ai-models/supported-models>, including Claude, Gemini, etc.
 - **To try for free, what works fast**: from the Copilot list they at least answered me for free after switching model with ctrl + p
-- -> claude-haiku-4.5
-- -> grok-code-fast-1, they should also:
+  - -> claude-haiku-4.5
+  - -> grok-code-fast-1, they should also:
 
 In any case, after a short while giving commands to those agents, I got "Too Many Requests: quota exceeded [retrying in ~4 weeks attempt #1]", and indeed, in Usage of <https://github.com/settings/copilot/features>, I had exceeded the "chat messages" limit
 
@@ -114,6 +114,8 @@ One solution to exhausted context: compacting. If IA don't do that when is near 
 Following this Gemini example, Gemini's free plan accepts up to 32,000 tokens (about 50 pages of text), while Google AI Pro and Ultra raise this limit to one million tokens (about 1,500 pages). Premium models offer 1M of token. But the noise (the long chat session) is still there, consuming and confusing everything. Other -partial- solutions: RAG and DB Vector, Model retraining (slow, expensive), memory layers (Experimental), Engram (<https://github.com/Gentleman-Programming/engram>)
 
 ## Add a Plan
+
+Yo creo que no está mal, si el propósito tras algo de charla de darle imágenes, se vuelca como un PRD.md, ver abajo.
 
 > Ivan's tip: if you are paying for Gemini or Claude, use Gemini Pro or Claude Opus for a well-made, well-built plan.
 > Also to avoid issues if Gemini Flash or cheaper plans get stuck.
@@ -161,6 +163,7 @@ If it does not work in Terminator, use one of these
 - Kitty, Linux and macOS
 
 Or, the Desktop App, <https://opencode.ai/download>, and remember to install its plugins for VS Code as shown there
+Or, the Opencode Web mode, ver abajo.
 
 ## OpenSpec
 
@@ -336,7 +339,7 @@ Comandos: <https://github.com/Gentleman-Programming/agent-teams-lite?tab=readme-
 
 ## Conexión con Engram
 
-- <https://youtu.be/SOxuW5K2FFY?t=2462> - es para resolver problema de la ventana de contexto, muy propio de claude code
+- <https://youtu.be/SOxuW5K2FFY?t=2462> - es para resolver el problema de la ventana de contexto, muy propio de claude code
   en la cual, para cuando empiece a programar, ya se haya olvidado de la arquitectura que definió al principio. Por ejemplo que
   queríamos trabajar con el patrón Clean Architecture con DI (inyección de dependencias, con capas y baja acoplación) y de golpe
   se pone a compactar. Hasta que ya no puede compactar más.
