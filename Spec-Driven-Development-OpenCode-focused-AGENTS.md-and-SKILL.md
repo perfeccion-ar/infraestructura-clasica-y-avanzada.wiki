@@ -19,22 +19,22 @@ Problemas principales a resolver:
 
 Aquí proponemos un flujo de trabajo basado en Spec-Driven-Development (SDD), usando OpenCode como agente principal.
 
-Opencode es un agente de terminal de linux, cmd, powershell, llamadas todas, "CLI" o "Command Line Interface". 
+Opencode es un agente de terminal de linux, cmd, powershell, llamadas todas, "CLI" o "Command Line Interface".
 
-Alternativas: 
+Alternativas:
 
 - Claude Code - atado a los modelos de Antrophic
 - OpenAI Codex - atado a ChatGPT
 - Google:
   - Gemini-cli - atado a los modelos de Google
-            ↓
-  No confundir con otras cosas que tiene Google:
+    ↓
+    No confundir con otras cosas que tiene Google:
 
   - IDE: Antigravity (local agent), un VSCode toqueteado, bastante mejor que el plugin **Gemini Code Assist** para VSCode es muy mañoso.
   - IDE en Cloud [Google AI Studio](https://aistudio.google.com/) lo mismo que jules.google.com
   - Ver las diferencias entre cada uno en <https://rodrigoolivares.com/prototipa-google-ai-studio-antigravity-tutorial/>
 
-No confundir tampoco con los siguientes editores, o "IDEs": 
+No confundir tampoco con los siguientes editores, o "IDEs":
 
 - Visual Code Editor, atado a Github Copilot, un broker de OpenAI, Antrophic y Google
 - Continue, plugin para VS Code, para los que no quieren atarse a Github Copilot
@@ -46,11 +46,9 @@ No confundir tampoco con los siguientes editores, o "IDEs":
 
 Opencode es también agnóstico, y aunque pacta (hace de broker) en su versión Zen, con los modelos grandes, no está atado a ninguno. Acepta Ollama, OpenRouter... es el que brinda mas opciones.
 
-Y si se quiere usar Opencode como un plugin de VSCode, o de Antigravity, Vim, etc, ver abajo en "### Extras: Meter a Opencode adentro de mis editores"
-
 ## Instalar OpenCode
 
-Opencode se puede instalar 
+Opencode se puede instalar
 
 - En la terminal
 - Hay una versión desktop
@@ -58,10 +56,10 @@ Opencode se puede instalar
 
 Instala la CLI de OpenCode, la TUI o la extensión de VS Code según la documentación de OpenCode.
 
-En Arch:
+### En Arch
 
     paru opencode-desktop-bin
-    
+
 Si `opencode-desktop-bin` no está actualizado en paru o en yay, consultar las últimas versiones en <https://github.com/anomalyco/opencode/releases> e instalar manualmente desde AUR
 
     wget https://aur.archlinux.org/cgit/aur.git/snapshot/opencode-desktop-bin.tar.gz
@@ -72,7 +70,22 @@ Allí, se modifica el archivo `PKGBUILD`, y en la línea `pkgver=1.1.40` se camb
 
     makepkg -i --skipinteg
 
-Y recuerde instalar sus complementos (plugins). Viene tambien un atajo para lanzarlo desde de  Opencode y de Antigravity
+Ya se lo puede llamar por `opencode-cli` o como `opencode-desktop`
+
+### En Ubuntu / Ubuntu bajo WSL
+
+    sudo dpkg -i /mnt/c/Users/Kito/Downloads/opencode-desktop-linux-amd64.deb
+    sudo apt-get -f install
+
+Se puede llamar incluso de WSL, al modo desktop
+
+    OpenCode
+
+Y al modo consola
+
+    opencode-cli
+
+Y recuerde instalar sus complementos (plugins). Viene tambien un atajo para lanzarlo desde de Opencode y de Antigravity
 
 ## Login
 
@@ -81,7 +94,7 @@ Y recuerde instalar sus complementos (plugins). Viene tambien un atajo para lanz
 Se puede usar sin loguearse, pero no pasa nada si uno se loguea y no carga crédito.
 
 Tambien un jefe, un amigo, puede darte su token API. Compra un monto específico, ej 20 usd
-y todos usan de ahí. 
+y todos usan de ahí.
 
 Y puede usar Ollama (ver mas abajo)
 
@@ -116,7 +129,7 @@ Some are free while they train their model: from the list <https://opencode.ai/d
 
 También con /connect puedes vincular cualquier cosa que tengas. La lista es enorme. Por ejemplo,
 
-- Todos los proveedores: <https://opencode.ai/docs/providers#directory> 
+- Todos los proveedores: <https://opencode.ai/docs/providers#directory>
 
 y entre los mas conocidos:
 
@@ -129,12 +142,12 @@ y entre los mas conocidos:
   En cualquier caso, después de un corto tiempo dando comandos a esos agentes, recibí un "Too Many Requests: quota exceeded [retrying in ~4 weeks attempt #1]", y de hecho, en el Uso de <https://github.com/settings/copilot/features>, había excedido el límite de "chat messages"
 
 - Gemini, si no se paga, no se puede usar en Opencode el modelo Pro: por lo tanto
-  - defaultear en Flash, 
+  - defaultear en Flash,
   - o usar del crédito de Zen, en /models → Zen → buscar ahí Gemini
   - rebuscarselas con algún plugin, pero podrían banearnos de Gemini, o
-  - Si queremos mas de Gemini Pro, gratis, y que sean más generosos, conviene usar sus propios agentes: 
-    - AntiGravity (VSCode de Google), 
-    - Google AI Studio (Cloud), 
+  - Si queremos mas de Gemini Pro, gratis, y que sean más generosos, conviene usar sus propios agentes:
+    - AntiGravity (VSCode de Google),
+    - Google AI Studio (Cloud),
     - Gemini-Cli
 
 ## Costos de los modelos
@@ -210,7 +223,7 @@ Open the tunnel to Ollama, in GSTM, or run
 
 Mi GPU no tiene infinita ram para contextos. Una solución al contexto agotado: compactar. Si la IA no lo hace cuando está cerca de su límite, fuérzala y verifica cómo va para no contaminar el contexto de la siguiente ventana.
 
-Siguiendo este ejemplo de Gemini, el plan gratuito de Gemini acepta hasta 32.000 tokens (unas 50 páginas de texto), mientras que Google AI Pro y Ultra elevan este límite a un millón de tokens (unas 1.500 páginas). Los modelos premium ofrecen 1M de tokens. Pero el ruido (la sesión larga de chat) sigue ahí, consumiéndolo y confundiéndolo todo. 
+Siguiendo este ejemplo de Gemini, el plan gratuito de Gemini acepta hasta 32.000 tokens (unas 50 páginas de texto), mientras que Google AI Pro y Ultra elevan este límite a un millón de tokens (unas 1.500 páginas). Los modelos premium ofrecen 1M de tokens. Pero el ruido (la sesión larga de chat) sigue ahí, consumiéndolo y confundiéndolo todo.
 
 Otras soluciones -parciales-: RAG y DB Vector, reentrenamiento de modelos (lento, costoso), capas de memoria (experimental), Engram (<https://github.com/Gentleman-Programming/engram>) que lo veremos mas abajo.
 
@@ -235,7 +248,7 @@ Once you feel comfortable with the plan, switch back to Build mode by hitting th
 
 And asking it to make the changes. Example: start implementing the plan
 
-*Sounds good! Go ahead and make the changes.*
+_Sounds good! Go ahead and make the changes._
 
 ## Usa búsqueda difusa (Fuzzy Search) para incluir archivos explícitamente en el proyecto
 
@@ -243,9 +256,11 @@ Por ejemplo, si no entiendo esta librería:
 
     ¿Cómo se maneja la autenticación en @packages/functions/src/api/index.ts?
 
----------------------------------------------------------------------------------------------
-## 💡 Flujo de Trabajo Recomendado ##########################################################
----------------------------------------------------------------------------------------------
+---
+
+## 💡 Flujo de Trabajo Recomendado
+
+---
 
 En tanto que para proyectos chicos, un pequeño PLAN.md sería suficiente, para un proyecto a largo plazo, conviene que se organice así:
 
@@ -253,14 +268,15 @@ Parafraseando a The Gentleman Programmer
 
 1. Instalas Agent Teams Lite, y Engram
 2. Alternativamente, Openspec
-3. Sería momento de inyectar el Agent Teams Lite 
-4. Ver abajo: Creas el `AGENT.md` en tu proyecto definiendo qué skills tiene disponibles el Orquestador y cómo routear cada tarea. El `AGENT.md` es básicamente el **Menú de Capacidades** que le das al Orquestador. Sin él, el Orquestador no sabe qué sub-agentes puede invocar ni para qué sirve cada uno. 
+3. Sería momento de inyectar el Agent Teams Lite
+4. Ver abajo: Creas el `AGENT.md` en tu proyecto definiendo qué skills tiene disponibles el Orquestador y cómo routear cada tarea. El `AGENT.md` es básicamente el **Menú de Capacidades** que le das al Orquestador. Sin él, el Orquestador no sabe qué sub-agentes puede invocar ni para qué sirve cada uno.
 5. Te bajas, le copias, le linkeas skills o usas alguna de Gentleman. Ver la sección de skills.
 6. Entrevistas a tus usuarios. Generas un PRD.md para el Orquestador, con la visión de lo que queremos tener. Ejemplo abajo y también en <https://github.com/Gentleman-Programming/gentle-ai/blob/main/PRD.md>
 7. El Orquestador lee el PRD, consulta el `AGENT.md` para saber qué agentes/skills tiene disponibles, y distribuye las tareas
 8. Y si entiendo bien, luego pedir la generación del PLAN.md,que serán los pasos.
-  - **Ejecución Dirigida:** Indica a la IA: _"Lee el PLAN.md, ejecuta la tarea 1.2 y actualiza el archivo al terminar"_.
-> - **Tip:** Mantener el `PLAN.md` con las tareas completadas permite que, si abres un nuevo chat o cambias de modelo, la IA "recupere la memoria" del proyecto instantáneamente.
+
+- **Ejecución Dirigida:** Indica a la IA: _"Lee el PLAN.md, ejecuta la tarea 1.2 y actualiza el archivo al terminar"_.
+  > - **Tip:** Mantener el `PLAN.md` con las tareas completadas permite que, si abres un nuevo chat o cambias de modelo, la IA "recupere la memoria" del proyecto instantáneamente.
 
 ## Generar o analizar el archivo AGENTS.md
 
@@ -270,7 +286,7 @@ Opciones
 - Usar el /sdd-init del Agents Teams Lite,
 - Ver los ejemplos de <https://opencode.ai/docs/rules/#example>
 - Generate one at <https://agents.md>. This takes you to GitHub's search where you can find gems such as
-- Ejemplos para 
+- Ejemplos para
   - Opencode: <https://github.com/search?q=path%3AAGENTS.md+NOT+is%3Afork+NOT+is%3Aarchived+opencode&type=code>
   - Rails: <https://github.com/diasjorge/following-agent/blob/main/PLAN.md>
 
@@ -631,9 +647,9 @@ Le dice, o le diría, que al formar parte (del scope) ui, vaya al [root] AGENTS.
 la carpeta api/, y a su vez el AGENTS.md que haya ahí. Sería... un agente llamando a otros agentes,
 y esos agentes cargando sus skills.
 
-### El camino de skills.sh 
+### El camino de skills.sh
 
-Entrar a  <https://skills.sh/docs> - es un "Registry" general, de donde se puede copiar o linkear hacia ~/.agents/skills/
+Entrar a <https://skills.sh/docs> - es un "Registry" general, de donde se puede copiar o linkear hacia ~/.agents/skills/
 
 ```shell
 
@@ -759,7 +775,6 @@ Now that will be available by typing `/docker-expert` or `/skills`
 
 <img width="544" height="518" alt="image" src="https://github.com/user-attachments/assets/1f0915f3-e5ca-4bfb-be91-9098d1b55702" />
 
-
 ## PRD.md
 
 TODO: Me quedé en <https://www.youtube.com/watch?v=c5Gwx0RcxNE&t=959s>
@@ -785,7 +800,6 @@ Gemini: <https://gemini.google.com/app/c914ab046298a225>
 
 Puedes decirle que use un modelo más simple para el plan, y uno más caro o lento para la construcción (build), si planeas dejarlo funcionando.
 
-
 # PRD vs. Plan de Implementación (IA Workflow)
 
 En el desarrollo asistido por IA (Cursor, Windsurf, Agentes), la separación de responsabilidades entre
@@ -795,13 +809,13 @@ el **"Qué"** y el **"Cómo"** es vital para evitar alucinaciones y código redu
 
 ## 📊 Comparativa de Documentos
 
-| Característica  | `PRD.md` (Product Requirements)    | `PLAN.md` (Implementation Plan)                                    |
-| :-------------- | :--------------------------------- | :----------------------------------------------------------------- |
-| **Enfoque**     | El **Qué** y el **Por qué**.       | El **Cómo** y el **Cuándo**.                                       |
-| **Audiencia**   | Visión estratégica (Usuario + IA). | Ejecución técnica (Dev + IA).                                      |
-| **Estabilidad** | Estático (cambia con la idea).     | Dinámico (cambia con el código).                                   |
+| Característica  | `PRD.md` (Product Requirements)                             | `PLAN.md` (Implementation Plan)                                    |
+| :-------------- | :---------------------------------------------------------- | :----------------------------------------------------------------- |
+| **Enfoque**     | El **Qué** y el **Por qué**.                                | El **Cómo** y el **Cuándo**.                                       |
+| **Audiencia**   | Visión estratégica (Usuario + IA).                          | Ejecución técnica (Dev + IA).                                      |
+| **Estabilidad** | Estático (cambia con la idea).                              | Dinámico (cambia con el código).                                   |
 | Contenido       | Visión, objetivos, historias de usuario, reglas de negocio. | Arquitectura técnica, pasos de código, archivos a crear/modificar. |
-| **Propósito**   | Define el destino final.           | Define la ruta paso a paso.                                        |
+| **Propósito**   | Define el destino final.                                    | Define la ruta paso a paso.                                        |
 
 ---
 
@@ -856,7 +870,6 @@ Como quedaría armado el plan? Algo así:
 - **Checklist de Tareas:** Lista granular con `[ ]` para marcar progreso.
 - **Estructura de Archivos:** Mapa visual de dónde irá cada componente.
 
-
 ---
 
 ## Orquestador
@@ -864,6 +877,7 @@ Como quedaría armado el plan? Algo así:
 Es una mejora de Openspec - como se puede ver en <https://youtu.be/SOxuW5K2FFY?t=2170>
 
 > Ver ademas
+>
 > - <https://youtu.be/SOxuW5K2FFY?t=2180>
 > - <https://youtu.be/SOxuW5K2FFY?t=3887>
 
@@ -935,7 +949,7 @@ Por qué todo esto escala ↑ <https://youtu.be/SOxuW5K2FFY?t=2293>
 
 ## Agent Teams Lite: el SDD Orquestador de Gentleman
 
-Fuentes: 
+Fuentes:
 
 - <https://www.youtube.com/watch?v=aKF1JHNDCkY>
 - <https://github.com/Gentleman-Programming/Gentleman.Dots/tree/main/GentlemanOpenCode/skill>
@@ -951,6 +965,8 @@ Repasemos
 - Usa DAG de dependencias.
 - Maneja sub agentes con skills, se integra con su Engram.
 
+**Se puede instalar todo esto con gentle-ai (ver abajo)** - pero si se quiere una instalación separada:
+
 ```shell
 git clone https://github.com/Gentleman-Programming/agent-teams-lite
 cd agents-teams-lite
@@ -961,7 +977,7 @@ Luego se instala sobre nuestra tool (Opencode, Claude cli, Gemini-cli, VSCode + 
 
 - <https://github.com/Gentleman-Programming/agent-teams-lite#installation>
 
-Como es esto? Pues se instalaría en el _system prompt_ (indicación del sistema), que es un prompt de la herramienta cuando arranca, 
+Como es esto? Pues se instalaría en el _system prompt_ (indicación del sistema), que es un prompt de la herramienta cuando arranca,
 algo que no controlamos, y que varía según si es claude-cli, opencode (<https://youtu.be/SOxuW5K2FFY?t=687>), etc.
 
 Se instala como una skill, no como un agente, para hacerse agnóstico (<https://www.youtube.com/watch?v=c5Gwx0RcxNE&t=959s>)
@@ -973,23 +989,23 @@ Y se usa así:
 
 Comandos: <https://github.com/Gentleman-Programming/agent-teams-lite?tab=readme-ov-file#commands>
 
-| Comando                | Qué hace                                                                             |
-| ---------------------- | ------------------------------------------------------------------------------------ |
+| Comando               | Qué hace                                                                               |
+| --------------------- | -------------------------------------------------------------------------------------- |
 | `/sdd-init`           | Inicializa el contexto SDD. Detecta stack y arranca el backend de persistencia activo. |
-| `/sdd-explore <tema>` | Investiga una idea. Lee el código fuente y compara enfoques. No se crean archivos.    |
-| `/sdd-new <nombre>`   | Inicia un nuevo cambio delegando la exploración + propuesta a sub-agentes.           |
-| `/sdd-continue`       | Ejecuta la siguiente fase lista por dependencias a través de sub-agente(s).          |
-| `/sdd-ff <nombre>`    | Adelanta la planificación con sub-agentes (propuesta → specs → diseño → tareas).   |
-| `/sdd-apply`          | Implementa tareas en lotes. Va marcando los ítems a medida que avanza.              |
-| `/sdd-verify`         | Valida la implementación contra los specs. Informa CRITICAL / WARNING / SUGGESTION. |
-| `/sdd-archive`        | Cierra un cambio y persiste el estado final en el almacén de artefactos activo.    |
+| `/sdd-explore <tema>` | Investiga una idea. Lee el código fuente y compara enfoques. No se crean archivos.     |
+| `/sdd-new <nombre>`   | Inicia un nuevo cambio delegando la exploración + propuesta a sub-agentes.             |
+| `/sdd-continue`       | Ejecuta la siguiente fase lista por dependencias a través de sub-agente(s).            |
+| `/sdd-ff <nombre>`    | Adelanta la planificación con sub-agentes (propuesta → specs → diseño → tareas).       |
+| `/sdd-apply`          | Implementa tareas en lotes. Va marcando los ítems a medida que avanza.                 |
+| `/sdd-verify`         | Valida la implementación contra los specs. Informa CRITICAL / WARNING / SUGGESTION.    |
+| `/sdd-archive`        | Cierra un cambio y persiste el estado final en el almacén de artefactos activo.        |
 
 ## Conexión con Engram
 
-> Fuente: <https://youtu.be/SOxuW5K2FFY?t=2462> 
+> Fuente: <https://youtu.be/SOxuW5K2FFY?t=2462>
 
 Se usa para resolver el problema de la ventana de contexto, muy propio de claude code
-en la cual, para cuando empiece a programar, ya se haya olvidado de la arquitectura que definió al principio. 
+en la cual, para cuando empiece a programar, ya se haya olvidado de la arquitectura que definió al principio.
 
 Por ejemplo que, queríamos trabajar con el patrón Clean Architecture con DI (inyección de dependencias, con capas y baja acoplación) y de golpe se pone a compactar. Todo bien... hasta que ya no puede compactar más, y reduce
 a la manera cientifica, recortando.
@@ -999,7 +1015,7 @@ A menos, supongo, que te pagues el plan del millon de tokens, que es a lo que ju
 
 > Arquitectura previa: para situarlo, sería como RAG/Vector o Fine tuning, pero no requiere instalación, es gratis, y no pide un server
 
-Instalarlo desde <https://github.com/Gentleman-Programming/engram>
+Instalarlo desde <https://github.com/Gentleman-Programming/engram> o con gentle-ai (ver abajo)
 
 Enlazarlo con opencode, `engram setup opencode` - Como dice en el README.md de Engram, aunque desde adentro del tui también se puede hacer <https://youtu.be/SOxuW5K2FFY?t=3408>
 
@@ -1016,8 +1032,8 @@ The plugin also needs the HTTP server running for session tracking:\*
 
 > Algúnas se auto disparan proactivamente:
 
-| Tool                    | Purpose                                                        |
-| ----------------------- | -------------------------------------------------------------- |
+| Tool                    | Purpose                                                                                          |
+| ----------------------- | ------------------------------------------------------------------------------------------------ |
 | `mem_save`              | Guarda una decision o descubrimiento, a structured observation (decision, bugfix, pattern, etc.) |
 | `mem_update`            | Update an existing observation by ID                                                             |
 | `mem_delete`            | Delete an observation (soft-delete by default, hard-delete optional)                             |
@@ -1078,7 +1094,7 @@ Ademas, Engram se auto inyecta en el system prompt de Claude, de OpenCode cuando
 
 > Recordemos que Claude busca un CLAUDE.md cuando arranca
 > Opencode busca el AGENTS.md que se definió durante el `/init`, como prioridad, luego `~/.config/opencode/AGENTS.md`
-  Si es así, estaría cargando a nuestro Orquestador cuando arranca.
+> Si es así, estaría cargando a nuestro Orquestador cuando arranca.
 > También carga `~/.config/opencode/opencode.json`, e incluso `~/.claude/CLAUDE.md`
 
 ## Engram funcionando
@@ -1168,7 +1184,6 @@ openspec/
 yaml
 ```
 
-
 ### Extras: Meter a Opencode adentro de mis editores
 
 To avoid interfering with VS Code configuration, and go for others like vim, <https://opencode.ai/docs/tui/#editor-setup>
@@ -1197,7 +1212,6 @@ Also with Antigravity, and more AI providers, beware bans and see if those AIs a
 - <https://www.youtube.com/watch?v=wvmMfu_2xac>
 
 To integrate it into more things, for example nvim, see <https://opencode.ai/docs/ecosystem/>
-
 
 ## Extras: Reuse a plan
 
@@ -1246,3 +1260,98 @@ See more key combos at <https://gist.github.com/johnlindquist/e2a9c28e8dd6c6434a
 @explore and then Ctrl x →
 
 Gives a pretty good sense of the project, what it does, its status, what it understands about it
+
+## gentle-ai
+
+<https://www.youtube.com/watch?v=UoS_LP-PCG8&t=801s>
+
+Instalación de todo, con un comando. Pasos realizados:
+
+- backup de mi opencode
+- No quería instalar con curl, porque no hace update automático. Por lo tanto, instalé linuxbrew en mi Archlinux, haciendo
+
+Segun <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
+
+```shell
+sudo pacman -Sy base-devel curl git
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+echo >> /home/s/.zshrc
+echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"' >> /home/s/.zshrc
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
+brew install gcc
+```
+
+o reiniciar terminales, o llamar de nuevo a bash o a zsh. Probar, ademas:
+
+```shell
+
+whereis gcc
+brew doctor
+```
+
+En el caso de Ubuntu: mismo caso, instalar linuxbrew primero para poder actualizar luego fácil, sin curl
+
+```shell
+sudo apt update
+sudo apt install build-essential procps curl file git -y
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"' >> $HOME/.bashrc
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+brew doctor
+```
+
+Listo: instalar:
+
+    brew install gentle-ai
+
+y hacer seguido
+
+    brew upgrade gentle-ai
+    brew update
+    brew upgrade engram
+
+O
+
+    brew update && brew upgrade
+
+Ahora si: instalación de todo el ecosistema de Gentleman
+
+> Video: <https://www.youtube.com/watch?v=UoS_LP-PCG8&t=801s>
+
+Ademas de instalar todo, seleccionar multi agente, si se quiere personalizar el ahorro
+
+```
+sdd-orchestrator (coordinator) OpenCode Zen / Claude Opus 4.6
+  Set all phases       (OpenCode Zen / Claude Sonnet 4.5)
+  sdd-init             OpenCode Zen / Claude Sonnet 4.5
+  sdd-explore          OpenCode Zen / Claude Sonnet 4.6
+  sdd-propose          OpenCode Zen / Gemini 3.1 Pro Preview
+  sdd-spec             OpenCode Zen / Gemini 3.1 Pro Preview
+  sdd-design           OpenCode Zen / Claude Opus 4.6
+  sdd-tasks            OpenCode Zen / GPT-5.4
+  sdd-apply            OpenCode Zen / Claude Sonnet 4.6
+  sdd-verify           OpenCode Zen / GPT-5.4
+▸ sdd-archive          OpenCode Zen / Claude Sonnet 4.6
+```
+
+## Más bananas gratis
+
+Por ejemplo, se puede conectar a Ollama Cloud y usar el model Kimi 2.5 cloud
+
+Solo hace falta la API de Ollama
+
+Y si necesitamos afinar código en local:
+
+    ollama login
+
+Para probar nomas: se baja unos pocos k, y manda todo a la nube, privado. Dicen.
+
+    ollama run kimi-k2.5:cloud
+
+> Consumo: 250.000 token horas. Loguearse y ver quota restante en <https://ollama.com/settings>
+
+Ademas, para VSCode Copilot:
+
+    ollama serve # Y VSCode puede tunelearse gratis por adentro de ollama.
+
+Y si se quiere usar Opencode como un plugin de VSCode, o de Antigravity, Vim, etc, ver abajo en "### Extras: Meter a Opencode adentro de mis editores"
