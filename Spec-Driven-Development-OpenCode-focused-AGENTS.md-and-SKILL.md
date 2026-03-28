@@ -74,8 +74,11 @@ Ya se lo puede llamar por `opencode-cli` o como `opencode-desktop`
 
 ### En Ubuntu / Ubuntu bajo WSL
 
-    sudo dpkg -i /mnt/c/Users/Kito/Downloads/opencode-desktop-linux-amd64.deb
+    cd /tmp
+    wget https://opencode.ai/download/stable/linux-x64-deb
+    sudo dpkg -i opencode-desktop-linux-amd64.deb
     sudo apt-get -f install
+    cd -
 
 Se puede llamar incluso de WSL, al modo desktop
 
