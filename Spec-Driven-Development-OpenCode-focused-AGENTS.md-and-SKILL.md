@@ -76,19 +76,25 @@ Ya se lo puede llamar por `opencode-cli` o como `opencode-desktop`
 
     cd /tmp
     wget https://opencode.ai/download/stable/linux-x64-deb
+    mv linux-x64-deb opencode-desktop-linux-amd64.deb
     sudo dpkg -i opencode-desktop-linux-amd64.deb
+    
+    # Si diera error el comando anterior, por falta de librerias
+    # Luego el dpkg -i
     sudo apt-get -f install
+
     cd -
 
 Se puede llamar incluso de WSL, al modo desktop
 
     OpenCode
 
-Y al modo consola
+Y al modo consola, que sirve para lanzarlo adentro de servers remotos, o adentro de
+la terminal de Visual Code Editor, Antigravity, etc
 
     opencode-cli
 
-Y recuerde instalar sus complementos (plugins). Viene tambien un atajo para lanzarlo desde de Opencode y de Antigravity
+Y recuerde instalar sus complementos (plugins). 
 
 ## Login
 
@@ -96,14 +102,14 @@ Y recuerde instalar sus complementos (plugins). Viene tambien un atajo para lanz
 
 Se puede usar sin loguearse, pero no pasa nada si uno se loguea y no carga crédito.
 
-Tambien un jefe, un amigo, puede darte su token API. Compra un monto específico, ej 20 usd
+También un jefe, un amigo, puede darte su token API. Compra un monto específico, ej 20 usd
 y todos usan de ahí.
 
 Y puede usar Ollama (ver mas abajo)
 
 ## Modelos homologados por OpenCode "Zen"
 
-Segun sus palabras: "Si eres nuevo en el uso de proveedores de LLM, te recomendamos usar OpenCode Zen por USD 20. Tiene detras una lista curada de modelos que han sido probados y verificados por el equipo de OpenCode".
+Según sus palabras: "Si eres nuevo en el uso de proveedores de LLM, te recomendamos usar OpenCode Zen por USD 20. Tiene detras una lista curada de modelos que han sido probados y verificados por el equipo de OpenCode".
 
 See <https://opencode.ai/zen>
 
@@ -1187,34 +1193,6 @@ openspec/
 yaml
 ```
 
-### Extras: Meter a Opencode adentro de mis editores
-
-To avoid interfering with VS Code configuration, and go for others like vim, <https://opencode.ai/docs/tui/#editor-setup>
-
-Both the /editor and /export commands use the editor specified in your EDITOR environment variable.
-
-Example for nano or vim
-
-- export EDITOR=nano
-- export EDITOR=vim
-
-For GUI editors, VS Code, Cursor, VSCodium, Windsurf, Zed, etc, include --wait
-
-    export EDITOR="code --wait"
-
-To make it permanent, add this to your shell profile; ~/.bashrc, ~/.zshrc, etc.
-
-Some editors like VS Code need to be started with the --wait flag.
-
-Some editors need command-line arguments to run in blocking mode. The --wait flag makes the editor process block until closed.
-
-Also with Antigravity, and more AI providers, beware bans and see if those AIs are certified
-
-- <https://github.com/NoeFabris/opencode-antigravity-auth>
-- <https://www.youtube.com/watch?v=H9HMenb9LTk>
-- <https://www.youtube.com/watch?v=wvmMfu_2xac>
-
-To integrate it into more things, for example nvim, see <https://opencode.ai/docs/ecosystem/>
 
 ## Extras: Reuse a plan
 
@@ -1305,6 +1283,7 @@ brew doctor
 
 Listo: instalar:
 
+    brew tap Gentleman-Programming/homebrew-tap
     brew install gentle-ai
 
 y hacer seguido
@@ -1357,4 +1336,3 @@ Ademas, para VSCode Copilot:
 
     ollama serve # Y VSCode puede tunelearse gratis por adentro de ollama.
 
-Y si se quiere usar Opencode como un plugin de VSCode, o de Antigravity, Vim, etc, ver abajo en "### Extras: Meter a Opencode adentro de mis editores"
