@@ -154,3 +154,28 @@ root@hetzner01 ~ # exportfs
 Otras opciones para asegurar NFS es [implementar Kerberos](https://ubuntu.com/server/docs/network-file-system-nfs#nfs-with-kerberos), o situar al server NFS dentro de una red privada, y accederlo por un túnel VPN, [o vía SSH](https://superuser.com/a/1631634/1714148).
 
 Ambos métodos exceden este artículo, pero se proponen para investigación conjunta en alguna Hackaton durante el cursado. Sin embargo, no olvide que NFS es un método elemental. Por ejemplo, no resuelve sharding ni escala bien horizontalmente, y que llegado ese punto, directamente quizás sea mejor pasar a Ceph, que ya tiene mecanismos propios de autenticación.
+
+## Desinstalar NFS
+
+```shell
+systemctl stop nfs-kernel-server.service 
+systemctl disable nfs-kernel-server.service 
+```
+
+Pero tras un nmap es muy posible que el puerto 111 siga abierto, porque quien gestiona esa parte es rcpbind. 
+
+    systemctl list-dependencies --reverse rpcbind.service
+
+Y no es tan simple como parar el servicio rcpbind, porque podrían haber otros servicios dependiendo de él.
+
+Chequemos entonces:
+
+rpcinfo -p
+
+Si solo el 111 está siendo gestionado por rcpbind, entonces hacemos
+
+    sudo systemctl stop rpcbind.socket
+
+    sudo systemctl stop rpcbind.service
+
+    sudo systemctl disable rpcbind.service
