@@ -1254,49 +1254,60 @@ Instalación de todo, con un comando. Pasos realizados:
 Segun <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
 
 ```shell
-sudo pacman -Sy base-devel curl git
+sudo pacman -Sy base-devel curl git nodejs npm golang-go
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 echo >> /home/s/.zshrc
 echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"' >> /home/s/.zshrc
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
-brew install gcc
-```
-
-o reiniciar terminales, o llamar de nuevo a bash o a zsh. Probar, ademas:
-
-```shell
-
-whereis gcc
-brew doctor
 ```
 
 En el caso de Ubuntu: mismo caso, instalar linuxbrew primero para poder actualizar luego fácil, sin curl
 
 ```shell
 sudo apt update
-sudo apt install build-essential procps curl file git -y
+sudo apt install build-essential procps curl file git nodejs npm golang-go -y
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"' >> $HOME/.bashrc
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-brew doctor
 ```
+
+Probar si brew anda bien:
+
+```shell
+brew doctor
+brew install btop # para testear
+btop # se sale con letra q
+whereis btop
+```
+
+Si se está en Ubuntu bajo WSL, y se quiere que gentle-ai configure al vscode, 
+instale vscode adentro del WLS, siguiendo la opción "To automatically install the apt repository" de https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux
 
 Listo: instalar:
 
-    brew tap Gentleman-Programming/homebrew-tap
-    brew install gentle-ai
+```shell
+brew tap Gentleman-Programming/homebrew-tap
+brew install gentle-ai
+brew install engram
+```
 
 y hacer seguido
 
-    brew upgrade gentle-ai
-    brew update
-    brew upgrade engram
-
-O
-
-    brew update && brew upgrade
+```shell
+brew upgrade gentle-ai
+brew update && brew upgrade
+brew upgrade engram
+```
 
 Ahora si: instalación de todo el ecosistema de Gentleman
+
+Probar si engram anda, con `engram tui`, salir
+
+Correr el comando
+
+    gentle-ai
+
+Ver el el resto de la instalación en
 
 > Video: <https://www.youtube.com/watch?v=UoS_LP-PCG8&t=801s>
 
