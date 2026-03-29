@@ -1254,7 +1254,7 @@ Instalación de todo, con un comando. Pasos realizados:
 Segun <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
 
 ```shell
-sudo pacman -Sy base-devel curl git nodejs npm golang-go
+sudo pacman -Sy base-devel curl git nodejs npm golang-go github-cli
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 echo >> /home/s/.zshrc
 echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"' >> /home/s/.zshrc
@@ -1265,9 +1265,13 @@ En el caso de Ubuntu: mismo caso, instalar linuxbrew primero para poder actualiz
 
 ```shell
 sudo apt update
-sudo apt install build-essential procps curl file git nodejs npm golang-go -y
+
+sudo apt install build-essential procps curl file git nodejs npm golang-go software-properties-common -y
+
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
 echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"' >> $HOME/.bashrc
+
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 ```
 
@@ -1280,8 +1284,30 @@ btop # se sale con letra q
 whereis btop
 ```
 
-Si se está en Ubuntu bajo WSL, y se quiere que gentle-ai configure al vscode, 
-instale vscode adentro del WLS, siguiendo la opción "To automatically install the apt repository" de https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux
+Gentle-ai además usará gh (el cli de Github) para entender mejor lo que está pasando "arriba" antes de pushear, sobre todo durante los releases. De modo que agregaremos a github-cli. En Ubuntu:
+
+```shell
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key C99B11DEB97541F0
+
+sudo apt-add-repository https://cli.github.com/packages
+
+sudo apt install gh
+```
+
+**WSL**
+
+Si se está en Ubuntu bajo WSL, y se quiere permitir que gentle-ai configure al vscode, 
+instale vscode adentro del WSL, siguiendo la opción "To automatically install the apt repository" de https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux
+
+Luego, gentle-ai necesitará acceso al ~/.copilot para sincronizar ahí sus skills con opencode, codex, etc, de modo que debe interceptar al comando `code` que llama e instala al VSCode para Windows.
+
+Eso se hace llamando a `/usr/share/code/bin/code`. Si se quiere dejar más fácil:
+
+    mv /usr/bin/code /usr/bin/code.windows
+    ln -s /usr/share/code/bin/code /usr/bin/code
+    code # Code para linux pedirá "yes" para continuar
+
+Luego, puede usar opencode-cli en una terminal de de VSCode, o enlazarlo con Ollama Cloud y algún modelo barato y potente como Kimi. Ver la sección *Mas Bananas gratis*
 
 Listo: instalar:
 
@@ -1299,7 +1325,7 @@ brew update && brew upgrade
 brew upgrade engram
 ```
 
-Ahora si: instalación de todo el ecosistema de Gentleman
+## Ahora si: instalación de todo el ecosistema de Gentleman
 
 Probar si engram anda, con `engram tui`, salir
 
