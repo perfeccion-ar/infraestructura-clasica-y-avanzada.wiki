@@ -1381,7 +1381,7 @@ sdd-orchestrator (coordinator) OpenCode Zen / GPT-5.4
 ## Más bananas gratis
 
 Por ejemplo, si necesitamos afinar el código generado por Opencode,
-se puede conectar a Ollama Cloud y usar el model Kimi 2.5 cloud dentro de VSCode
+se puede conectar a Ollama Cloud y usar el model Kimi 2.5 cloud dentro de Opencode, e incluso VSCode
 
 Solo hace falta la API de Ollama:
 
@@ -1397,7 +1397,24 @@ Se puede escoger más modelos en Ollama, ver aquellos que dicen "cloud" para que
 
 Luego correr local:
 
-    ollama serve # Y VSCode puede tunelearse gratis por adentro de ollama. Ver las siguientes capturas
+    ollama serve
+
+Para enlazar Opencode, escribir `/connect` y buscar Ollama Cloud
+
+<img width="710" height="783" alt="image" src="https://github.com/user-attachments/assets/1c5595a3-c010-478f-9531-915fdd9c3050" />
+
+Pegar la API que nos ha dado (no requiere tarjeta de crédito), y ya podemos acceder a los modelos
+
+<img width="710" height="783" alt="image" src="https://github.com/user-attachments/assets/33ec46aa-b6f4-41c3-a293-ace2167c098a" />
+
+<img width="710" height="783" alt="image" src="https://github.com/user-attachments/assets/64967d65-7901-46a7-8749-58e90484066d" />
+
+En este ejemplo, se puede ver que el agente elegido es solo "Build", no Gentleman, ni Sdd-Orchestator, a los que normalmente se le pone planes pagos, para tener al menos 1 M de tokens. De esa forma no te auto switchea de proveedor, y no ocasiona gastos sorpresivos.
+
+<img width="1090" height="999" alt="image" src="https://github.com/user-attachments/assets/ba62407c-3327-44d1-927b-866371196597" />
+
+
+ # Y VSCode puede tunelearse gratis por adentro de ollama. Ver las siguientes capturas
 
 <img width="659" height="383" alt="image" src="https://github.com/user-attachments/assets/dbc5e6bb-729d-4f18-ac38-d56ce29f1e71" />
 
