@@ -1379,21 +1379,31 @@ sdd-orchestrator (coordinator) OpenCode Zen / GPT-5.4
 
 ## Más bananas gratis
 
-Por ejemplo, se puede conectar a Ollama Cloud y usar el model Kimi 2.5 cloud
+Por ejemplo, si necesitamos afinar el código generado por Opencode,
+se puede conectar a Ollama Cloud y usar el model Kimi 2.5 cloud dentro de VSCode
 
-Solo hace falta la API de Ollama
-
-Y si necesitamos afinar código en local:
+Solo hace falta la API de Ollama:
 
     ollama login
 
-Para probar nomas: se baja unos pocos k, y manda todo a la nube, privado. Dicen.
+Para probar nomas: se baja unos pocos k, y manda todo a la nube. Es privado... dicen en el disclaimer.
 
     ollama run kimi-k2.5:cloud
 
+Se puede escoger mas modelos en Ollam, ver aquellos que dicen "cloud" para que se ejecuten arriba, contenidos.
+
 > Consumo: 250.000 token horas. Loguearse y ver quota restante en <https://ollama.com/settings>
 
-Ademas, para VSCode Copilot:
+Luego correr local:
 
-    ollama serve # Y VSCode puede tunelearse gratis por adentro de ollama.
+    ollama serve # Y VSCode puede tunelearse gratis por adentro de ollama. Ver las siguientes capturas
 
+<img width="659" height="383" alt="image" src="https://github.com/user-attachments/assets/dbc5e6bb-729d-4f18-ac38-d56ce29f1e71" />
+
+<img width="659" height="383" alt="image" src="https://github.com/user-attachments/assets/232a46aa-e93b-41b0-9a27-e4a9c6c0f400" />
+
+<img width="868" height="580" alt="image" src="https://github.com/user-attachments/assets/827fd826-27b0-4d1d-a5c4-525bba414b20" />
+
+<img width="874" height="465" alt="image" src="https://github.com/user-attachments/assets/dc24ff55-2f02-4176-9e02-436234b2097b" />
+
+<img width="410" height="225" alt="image" src="https://github.com/user-attachments/assets/e10a13d8-edb4-498e-a7d7-9d04cb729d50" />
