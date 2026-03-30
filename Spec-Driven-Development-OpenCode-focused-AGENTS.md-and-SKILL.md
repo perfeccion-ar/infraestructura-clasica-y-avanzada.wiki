@@ -1407,3 +1407,7 @@ Luego correr local:
 <img width="874" height="465" alt="image" src="https://github.com/user-attachments/assets/dc24ff55-2f02-4176-9e02-436234b2097b" />
 
 <img width="410" height="225" alt="image" src="https://github.com/user-attachments/assets/e10a13d8-edb4-498e-a7d7-9d04cb729d50" />
+
+Mas tarde, en https://ollama.com/settings
+
+<img width="800" height="446" alt="image" src="https://github.com/user-attachments/assets/a7ffa38b-9b0c-44aa-a9e2-18c4cf34dc71" />
