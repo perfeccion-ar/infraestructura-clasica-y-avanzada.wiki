@@ -1254,8 +1254,13 @@ Instalación de todo, con un comando. Pasos realizados:
 Segun <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
 
 ```shell
-sudo pacman -Sy base-devel curl git nodejs npm golang-go github-cli
+sudo pacman -Sy base-devel curl git nodejs npm go github-cli
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+Correr las instrucciones que dice alli, sobre poner brew en el PATH. En el caso especial de zsh, usar estas intrucciones:
+
+```shell
 echo >> /home/s/.zshrc
 echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"' >> /home/s/.zshrc
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
@@ -1309,7 +1314,7 @@ Eso se hace llamando a `/usr/share/code/bin/code`. Si se quiere dejar más fáci
 
 Luego, puede usar opencode-cli en una terminal de de VSCode, o enlazarlo con Ollama Cloud y algún modelo barato y potente como Kimi. Ver la sección *Mas Bananas gratis*
 
-Listo: instalar:
+## Ahora si: instalación de todo el ecosistema de Gentleman
 
 ```shell
 brew tap Gentleman-Programming/homebrew-tap
@@ -1325,7 +1330,8 @@ brew update && brew upgrade
 brew upgrade engram
 ```
 
-## Ahora si: instalación de todo el ecosistema de Gentleman
+
+Ambos SO: correr `gh auth login`
 
 Probar si engram anda, con `engram tui`, salir
 
@@ -1351,6 +1357,24 @@ sdd-orchestrator (coordinator) OpenCode Zen / Claude Opus 4.6
   sdd-apply            OpenCode Zen / Claude Sonnet 4.6
   sdd-verify           OpenCode Zen / GPT-5.4
 ▸ sdd-archive          OpenCode Zen / Claude Sonnet 4.6
+```
+
+En prueba Low Cost (29/03/2026) - https://github.com/perfeccion-ar/DM-Encounters
+
+Ver mas en https://www.kimi.com/share/19d3c3b7-dbd2-8370-8000-0000304325a9
+
+```
+sdd-orchestrator (coordinator) OpenCode Zen / GPT-5.4
+  Set all phases       (OpenCode Zen / MiMo V2 Pro Free)
+  sdd-init             OpenCode Zen / MiMo V2 Pro Free
+  sdd-explore          OpenCode Zen / MiMo V2 Pro Free
+  sdd-propose          OpenCode Zen / MiMo V2 Pro Free
+  sdd-spec             OpenCode Zen / MiMo V2 Pro Free
+  sdd-design           OpenCode Zen / GPT-5.4
+  sdd-tasks            OpenCode Zen / GPT-5.4
+  sdd-apply            OpenCode Zen / MiMo V2 Pro Free
+▸ sdd-verify           OpenCode Zen / GPT-5.4
+  sdd-archive          OpenCode Zen / MiMo V2 Pro Free
 ```
 
 ## Más bananas gratis
