@@ -1390,7 +1390,7 @@ Para probar nomas: se baja unos pocos k, y manda todo a la nube. Es privado... d
 
     ollama run kimi-k2.5:cloud
 
-Se puede escoger mas modelos en Ollam, ver aquellos que dicen "cloud" para que se ejecuten arriba, contenidos.
+Se puede escoger más modelos en Ollama, ver aquellos que dicen "cloud" para que se ejecuten arriba, contenidos: https://ollama.com/search?c=cloud
 
 > Consumo: 250.000 token horas. Loguearse y ver quota restante en <https://ollama.com/settings>
 
