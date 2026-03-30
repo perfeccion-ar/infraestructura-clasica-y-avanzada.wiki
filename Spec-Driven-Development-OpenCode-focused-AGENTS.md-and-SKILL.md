@@ -1399,7 +1399,9 @@ Luego correr local:
 
     ollama serve
 
-Para enlazar Opencode, escribir `/connect` y buscar Ollama Cloud
+### Para enlazar Opencode con Ollama Cloud
+
+Escribir `/connect` y buscar Ollama Cloud
 
 <img width="710" height="783" alt="image" src="https://github.com/user-attachments/assets/1c5595a3-c010-478f-9531-915fdd9c3050" />
 
@@ -1414,7 +1416,9 @@ En este ejemplo, se puede ver que el agente elegido es solo "Build", no Gentlema
 <img width="1090" height="999" alt="image" src="https://github.com/user-attachments/assets/ba62407c-3327-44d1-927b-866371196597" />
 
 
- # Y VSCode puede tunelearse gratis por adentro de ollama. Ver las siguientes capturas
+### Para enlazar VSCode con Ollama cloud
+
+VSCode puede tunelearse gratis por adentro de ollama. Ver las siguientes capturas
 
 <img width="659" height="383" alt="image" src="https://github.com/user-attachments/assets/dbc5e6bb-729d-4f18-ac38-d56ce29f1e71" />
 
