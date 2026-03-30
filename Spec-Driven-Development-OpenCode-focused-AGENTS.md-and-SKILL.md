@@ -195,6 +195,7 @@ O en nuestro caso:
 /bye
 ```
 
+Sin embargo, para trabajar cómodamente con Qwen3, lo ideal es  tener 256K de contexto. Para mover eso hace falta 40 GB de VRAM, dos GPUs en la misma máquina. En ese caso, quizás convenga utilizar planes gratis en Ollama Cloud. Ver más abajo, en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Spec-Driven-Development-OpenCode-focused-AGENTS.md-and-SKILL#m%C3%A1s-bananas-gratis
 ## Configurar OpenCode con Ollama
 
 Crea un archivo de configuración en `~/.config/opencode/opencode.json` y añade una entrada para el proveedor Ollama. Esto le indica a OpenCode dónde encontrar el servicio local de Ollama.
