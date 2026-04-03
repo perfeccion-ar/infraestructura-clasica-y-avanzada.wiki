@@ -1245,6 +1245,8 @@ Gives a pretty good sense of the project, what it does, its status, what it unde
 
 ## gentle-ai
 
+Permite integrar todo lo que hemos mencionado anteriormente. Setea SDD, Engram, GGA y otras cosas en el system prompt de OpenCode, Vsual Code Editor, y toda otra herramientas compatible.
+
 Ver <https://www.youtube.com/watch?v=UoS_LP-PCG8&t=801s>
 
 Instalar primero Opencode, ver arriba en "Instalar OpenCode"
@@ -1259,7 +1261,7 @@ Dependencias:
 
   De modo que los PR Reviews los haga alguien que tenga Linux / Mac / WSL
 
-- Instalar antes Visual Code Editor, no desde la Tienda, sino desde https://code.visualstudio.com - poner en el path.
+- Instalar antes Visual Code Editor, no desde la Tienda, sino desde https://code.visualstudio.com - poner en el PATH.
 Arrancarlo al menos una vez y habilitar alabjo a la derecho las funciones de AI. Necesitamos esa secuencia para que gentle-ai detecte un .copilot en el home del usuario.
 
 - Evitar instalar con curl (linux) o irm (Windows): usar un manejador de paquetes, para que hagan updates automáticos o triggereados por gentle-ai
