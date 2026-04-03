@@ -1253,9 +1253,14 @@ A continuación, instalación del ecosistema de Gentle-ai
 
 ### Windows: nativo (no WSL)
 
+Dependencias:
+
 - GGA no tiene instalador para Windows nativo:, solo en WSL - https://github.com/Gentleman-Programming/gentleman-guardian-angel/blob/main/README.md#windows-git-bash
 
-  De modo que los PR Reviews que lo haga alguien que tenga Linux / Mac / WSL
+  De modo que los PR Reviews los haga alguien que tenga Linux / Mac / WSL
+
+- Instalar antes Visual Code Editor, no desde la Tienda, sino desde https://code.visualstudio.com - poner en el path.
+Arrancarlo al menos una vez y habilitar alabjo a la derecho las funciones de AI. Necesitamos esa secuencia para que gentle-ai detecte un .copilot en el home del usuario.
 
 - Evitar instalar con curl (linux) o irm (Windows): usar un manejador de paquetes, para que hagan updates automáticos o triggereados por gentle-ai
 
@@ -1302,12 +1307,19 @@ Probar:
 
     engram tui
 
-
-
 Ahora si, cumplidas las dependencias de Gentle-ai, reiniciamos la terminal para que tome los nuevos PATHs, e instalamos así:
 
     scoop bucket add gentleman https://github.com/Gentleman-Programming/scoop-bucket
     scoop install gentle-ai
+
+Lo ejecutamos con
+
+    gentle-ai
+
+En **Start installation**, las dependencias se deberían ver asi:
+
+<img width="388" height="1083" alt="image" src="https://github.com/user-attachments/assets/45d10761-259a-41b1-840f-1c4465dae3c0" />
+
 
 ### Gentlei-ai en Archlinux
 
