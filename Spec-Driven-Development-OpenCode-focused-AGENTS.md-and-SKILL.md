@@ -1262,7 +1262,7 @@ Dependencias:
   De modo que los PR Reviews los haga alguien que tenga Linux / Mac / WSL
 
 - Instalar antes Visual Code Editor, no desde la Tienda, sino desde https://code.visualstudio.com - poner en el PATH.
-Arrancarlo al menos una vez y habilitar alabjo a la derecho las funciones de AI. Necesitamos esa secuencia para que gentle-ai detecte un .copilot en el home del usuario.
+Arrancarlo al menos una vez y habilitar alabo a la derecho las funciones de AI. Haga el paso de loguearse a Github, etc. Necesitamos esa secuencia para que gentle-ai detecte un .copilot en el home del usuario.
 
 - Evitar instalar con curl (linux) o irm (Windows): usar un manejador de paquetes, para que hagan updates automáticos o triggereados por gentle-ai
 
@@ -1314,16 +1314,13 @@ Ahora si, cumplidas las dependencias de Gentle-ai, reiniciamos la terminal para 
     scoop bucket add gentleman https://github.com/Gentleman-Programming/scoop-bucket
     scoop install gentle-ai
 
-Lo ejecutamos con
+Ya tiene Opencode instalado? Ahora en la parte de Providers (/connect, /models) "alimente" OpenCode con todas las APIs. De las pagass: OpenCode Zen, OpenCode Go (es la misma), y si ya tiene APIs pagadas, como el caso de OpenAI, póngalas tambien. Vea los video de Gentleman sobre algúnos temas legales de usar la API de Claude o de Gemini en forma directa sin pasar por un Broker, como OpenCode Zen, Copilot, OpenRouter, etc.
 
-    gentle-ai
+Agregue toda otra alternativa. LAs siguientes por ejemplo, no requieren tarjeta de crédito, y tienen muchos modelos gratis en la nube, muy poderosos, como QWen 3.6, Mimo, etc: Ollama Cloud, OpenRouter, e ioncluso Ollama Local, si lo ha instalado.
 
-En **Start installation**, las dependencias se deberían ver asi:
+Baje ahora hasta la sección donde gentle-ai corre por primera vez.
 
-<img width="388" height="1083" alt="image" src="https://github.com/user-attachments/assets/45d10761-259a-41b1-840f-1c4465dae3c0" />
-
-
-### Gentlei-ai en Archlinux
+### Instalar Gentle-ai en Archlinux
 
 Se instala primero linuxbrew. Fuente: <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
 
@@ -1373,7 +1370,7 @@ sudo apt-add-repository https://cli.github.com/packages
 sudo apt install gh
 ```
 
-### Gentle-ai en WSL
+### Instalar Gentle-ai en Ubuntu y en WSL
 
 Si se está en Ubuntu bajo WSL, y se quiere permitir que gentle-ai configure al vscode, 
 instale vscode adentro del WSL, siguiendo la opción "To automatically install the apt repository" de https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux
@@ -1390,6 +1387,8 @@ Luego, puede usar opencode-cli en una terminal de de VSCode, o enlazarlo con Oll
 
 ## Ahora si: instalación de todo el ecosistema de Gentleman
 
+Caso Linux:
+
 ```shell
 brew tap Gentleman-Programming/homebrew-tap
 brew install gentle-ai
@@ -1404,7 +1403,6 @@ brew update && brew upgrade
 brew upgrade engram
 ```
 
-
 Ambos SO: correr `gh auth login`
 
 Probar si engram anda, con `engram tui`, salir
@@ -1416,6 +1414,20 @@ Correr el comando
 Ver el el resto de la instalación en
 
 > Video: <https://www.youtube.com/watch?v=UoS_LP-PCG8&t=801s>
+
+Caso Windows:
+
+Por fin: Ahora Gente-ai tiene dependencias cumplidas, y varios agentes para el paso (multi)
+
+Lo ejecutamos con
+
+    gentle-ai
+
+En **Start installation**, las dependencias se deberían ver asi:
+
+<img width="388" height="1083" alt="image" src="https://github.com/user-attachments/assets/45d10761-259a-41b1-840f-1c4465dae3c0" />
+
+
 
 Ademas de instalar todo, seleccionar multi agente, si se quiere personalizar el ahorro
 
