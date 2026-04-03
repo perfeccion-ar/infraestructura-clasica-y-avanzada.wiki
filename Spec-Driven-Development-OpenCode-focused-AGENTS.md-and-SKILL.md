@@ -1249,10 +1249,39 @@ Gives a pretty good sense of the project, what it does, its status, what it unde
 
 Instalación de todo, con un comando. Pasos realizados:
 
-- backup de mi opencode
-- No quería instalar con curl, porque no hace update automático. Por lo tanto, instalé linuxbrew en mi Archlinux, haciendo
+- Evitar instalar con curl (linux) o irm (Windows): usar un manejador de paquetes, para que hagan updates automáticos o triggereados por gentle-ai
 
-Segun <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
+Windows, usar Scoop, o Chocolatey. Si no se tiene scoop, en Powershell:
+
+    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+    Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+
+Si no se tiene Chocolatey, instalarlo como dice en https://chocolatey.org/install, en un powershell elevado
+
+    Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+
+Luego, con scoop
+
+    scoop install nodejs
+    scoop install go
+
+Si fallan, instalarlos con chocolatey
+
+    choco install nodejs
+    choco install go
+
+GIT necesita estar en el PATH: revisar, escribiendo `git`: de otra forma, instalar en forma clásica, bajándolo de la página, o usar scoop o chocolatey (no probado)
+
+Ahora si, cumplidas las dependencias de Gentle-ai, reiniciamos la terminal para que tome los nuevos PATHs, e instalamos así:
+
+    scoop bucket add gentleman https://github.com/Gentleman-Programming/scoop-bucket
+    scoop install gentle-ai
+
+
+
+
+Archlinux: se instala primero linuxbrew. Fuente: <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
 
 ```shell
 sudo pacman -Sy base-devel curl git nodejs npm go github-cli
