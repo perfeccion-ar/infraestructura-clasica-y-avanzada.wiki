@@ -1280,11 +1280,13 @@ Luego, con scoop
 
     scoop install nodejs
     scoop install go
+    scoop install gh
 
 Si fallan, instalarlos con chocolatey
 
     choco install nodejs
     choco install go
+    scoop install gh
 
 GIT necesita estar en el PATH: revisar, escribiendo `git`: de otra forma, instalar en forma clásica, bajándolo de la página, o usar scoop o chocolatey (no probado)
 
