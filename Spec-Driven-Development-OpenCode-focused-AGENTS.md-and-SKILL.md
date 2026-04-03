@@ -1479,6 +1479,28 @@ sdd-orchestrator (coordinator) OpenCode Zen / GPT-5.4
   sdd-archive          OpenCode Zen / MiMo V2 Pro Free
 ```
 
+En prueba 3/4/2026:
+
+```text
+Assign Models to SDD Phases
+
+Current assignments:
+
+  sdd-orchestrator (coordinator) OpenRouter / Qwen3.6 Plus (free)
+  Set all phases       (OpenCode Zen / MiMo V2 Pro Free)
+  sdd-init             OpenCode Zen / MiMo V2 Pro Free
+  sdd-explore          OpenCode Zen / MiMo V2 Pro Free
+  sdd-propose          OpenCode Zen / MiMo V2 Pro Free
+  sdd-spec             OpenCode Zen / MiMo V2 Pro Free
+  sdd-design           OpenCode Zen / Qwen3.6 Plus Free
+  sdd-tasks            OpenCode Zen / Qwen3.6 Plus Free
+  sdd-apply            OpenCode Zen / MiMo V2 Pro Free
+  sdd-verify           OpenCode Zen / Qwen3.6 Plus Free
+  sdd-archive          OpenCode Zen / MiMo V2 Pro Free
+
+▸ Continue
+```
+
 ## Más bananas gratis
 
 Por ejemplo, si necesitamos afinar el código generado por Opencode,
