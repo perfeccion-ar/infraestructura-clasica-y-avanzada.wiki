@@ -1431,9 +1431,9 @@ Ver el el resto de la instalación en
 
 Caso Windows:
 
-Por fin: Ahora Gente-ai tiene dependencias cumplidas, y varios agentes para el paso (multi)
+Por fin: Ahora Gente-ai tiene dependencias cumplidas, y varios agentes para el paso (multi):
 
-Lo ejecutamos con
+**Cerramos Opencode, Visual Code Editor, claude-cli, antigravity, etc*, cuestión que gentle-ai les modifique los system prompt. Y ejecutamos
 
     gentle-ai
 
