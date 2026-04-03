@@ -1245,9 +1245,17 @@ Gives a pretty good sense of the project, what it does, its status, what it unde
 
 ## gentle-ai
 
-<https://www.youtube.com/watch?v=UoS_LP-PCG8&t=801s>
+Ver <https://www.youtube.com/watch?v=UoS_LP-PCG8&t=801s>
 
-Instalación de todo, con un comando. Pasos realizados:
+Instalar primero Opencode, ver arriba en "Instalar OpenCode"
+
+A continuación, instalación del ecosistema de Gentle-ai
+
+### Windows: nativo (no WSL)
+
+- GGA no tiene instalador para Windows nativo:, solo en WSL - https://github.com/Gentleman-Programming/gentleman-guardian-angel/blob/main/README.md#windows-git-bash
+
+  De modo que los PR Reviews que lo haga alguien que tenga Linux / Mac / WSL
 
 - Evitar instalar con curl (linux) o irm (Windows): usar un manejador de paquetes, para que hagan updates automáticos o triggereados por gentle-ai
 
@@ -1273,15 +1281,37 @@ Si fallan, instalarlos con chocolatey
 
 GIT necesita estar en el PATH: revisar, escribiendo `git`: de otra forma, instalar en forma clásica, bajándolo de la página, o usar scoop o chocolatey (no probado)
 
+Engram también conviene que esté disponible: hay varias formas de instalarlo: aquí se la opción C de ellas. Ver los otros métodos en https://github.com/Gentleman-Programming/engram/blob/main/docs/INSTALLATION.md#windows
+
+Bajar en Descargas/Downloads la ultima release, `engram_<version>_windows_amd64.zip` desde https://github.com/Gentleman-Programming/engram/releases
+
+```powershell
+
+cd Downloads
+
+# Example: extract and add to PATH (PowerShell)
+Expand-Archive engram_*_windows_amd64.zip -DestinationPath "$env:USERPROFILE\bin"
+
+# Add to PATH permanently (run once):
+[Environment]::SetEnvironmentVariable("Path", "$env:USERPROFILE\bin;" + [Environment]::GetEnvironmentVariable("Path", "User"), "User")
+```
+
+Reiniciar Powershell
+
+Probar:
+
+    engram tui
+
+
+
 Ahora si, cumplidas las dependencias de Gentle-ai, reiniciamos la terminal para que tome los nuevos PATHs, e instalamos así:
 
     scoop bucket add gentleman https://github.com/Gentleman-Programming/scoop-bucket
     scoop install gentle-ai
 
+### Gentlei-ai en Archlinux
 
-
-
-Archlinux: se instala primero linuxbrew. Fuente: <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
+Se instala primero linuxbrew. Fuente: <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
 
 ```shell
 sudo pacman -Sy base-devel curl git nodejs npm go github-cli
@@ -1329,7 +1359,7 @@ sudo apt-add-repository https://cli.github.com/packages
 sudo apt install gh
 ```
 
-**WSL**
+### Gentle-ai en WSL
 
 Si se está en Ubuntu bajo WSL, y se quiere permitir que gentle-ai configure al vscode, 
 instale vscode adentro del WSL, siguiendo la opción "To automatically install the apt repository" de https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux
