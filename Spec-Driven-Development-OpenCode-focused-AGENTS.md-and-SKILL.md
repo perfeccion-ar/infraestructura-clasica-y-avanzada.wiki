@@ -1314,9 +1314,23 @@ Ahora si, cumplidas las dependencias de Gentle-ai, reiniciamos la terminal para 
     scoop bucket add gentleman https://github.com/Gentleman-Programming/scoop-bucket
     scoop install gentle-ai
 
-Ya tiene Opencode instalado? Ahora en la parte de Providers (/connect, /models) "alimente" OpenCode con todas las APIs. De las pagass: OpenCode Zen, OpenCode Go (es la misma), y si ya tiene APIs pagadas, como el caso de OpenAI, póngalas tambien. Vea los video de Gentleman sobre algúnos temas legales de usar la API de Claude o de Gemini en forma directa sin pasar por un Broker, como OpenCode Zen, Copilot, OpenRouter, etc.
+Ya tiene Opencode instalado? Ahora en la parte de Providers (/connect, /models) "alimente" OpenCode con todas las APIs. De las pagas: 
 
-Agregue toda otra alternativa. LAs siguientes por ejemplo, no requieren tarjeta de crédito, y tienen muchos modelos gratis en la nube, muy poderosos, como QWen 3.6, Mimo, etc: Ollama Cloud, OpenRouter, e ioncluso Ollama Local, si lo ha instalado.
+- OpenCode Zen
+- OpenCode Go (es la misma), 
+
+y si ya tiene APIs pagadas, póngalas también
+
+- OpenAI
+- Kimi (moonshot)
+- Nvidia,
+- etc
+
+Respecto de Claude o Gemini, vea ciertas precauciones en los videos de Gentleman, sobre usar sus API sin pasar por por sus "-cli": claude-cli, gemini-cli, antigravity, etc.
+
+En cualquier caso, puede contratar esos modelos mediante cualquier broker de IAs, como OpenCode Zen, Copilot, OpenRouter, etc.
+
+Agregue **toda otra alternativa**. Las siguientes por ejemplo, no requieren tarjeta de crédito, y tienen muchos modelos gratis en la nube, muy poderosos, como QWen 3.6, Mimo, etc: Ollama Cloud, OpenRouter, e incluso Ollama Local, si lo ha instalado.
 
 Baje ahora hasta la sección donde gentle-ai corre por primera vez.
 
