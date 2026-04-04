@@ -1501,6 +1501,17 @@ Current assignments:
 ▸ Continue
 ```
 
+Además, aportes de la comunidad de discord, en https://discord.com/channels/769863833996754944/1488462617524703252/1488462617524703252
+
+![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_001.jpg "Title")
+![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_002.jpg "Title")
+![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_003.jpg "Title")
+![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_004.jpg "Title")
+![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_005.jpg "Title")
+![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_006.jpg "Title")
+![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_007.jpg "Title")
+![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_008.jpg "Title")
+
 ## Más bananas gratis
 
 Por ejemplo, si necesitamos afinar el código generado por Opencode,
