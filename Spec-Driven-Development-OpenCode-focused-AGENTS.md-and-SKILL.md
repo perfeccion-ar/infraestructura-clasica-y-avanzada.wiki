@@ -1311,6 +1311,35 @@ Probar:
 
     engram tui
 
+Python: el método recomendado es utilizar Miniconda
+
+1. Desinstale desde **Programas y Características** todo otro Python
+2. Descargue el instalador de Miniconda, de https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe
+3. Active opciones: "Just me", y aunque aparezca desaconsejado, active todas las opciones:
+
+<img width="376" height="290" alt="image" src="https://github.com/user-attachments/assets/27a06f58-ab6c-4dc5-bcb4-fe521e37263d" />
+
+<img width="374" height="287" alt="image" src="https://github.com/user-attachments/assets/287a0bf4-3be8-4861-b43e-cc0990280efd" />
+
+4. Reinicie toda terminal. En una nueva, corra
+
+    conda update conda
+    conda update --all
+
+5. Lea https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html
+6. Fabrique un entorno con un python actualizado, al menos 3.12 - ejmplo
+
+    conda create -n py3.12 python=3.12
+
+7. Instale todo lo que quiera ahí.
+8. Los agentes de Opencode deben tener como instrucción que cada vez que hagan referencia a python, deben primero activar esos entornos, con
+
+    conda activate py3.12
+
+Lo mismo antes de levantar cualquier proyecto.
+
+---
+
 Ahora si, cumplidas las dependencias de Gentle-ai, reiniciamos la terminal para que tome los nuevos PATHs, e instalamos así:
 
     scoop bucket add gentleman https://github.com/Gentleman-Programming/scoop-bucket
