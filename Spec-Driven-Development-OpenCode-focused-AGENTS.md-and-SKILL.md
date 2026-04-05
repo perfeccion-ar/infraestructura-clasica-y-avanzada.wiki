@@ -195,7 +195,8 @@ O en nuestro caso:
 /bye
 ```
 
-Sin embargo, para trabajar cómodamente con Qwen3, lo ideal es  tener 256K de contexto. Para mover eso hace falta 40 GB de VRAM, dos GPUs en la misma máquina. En ese caso, quizás convenga utilizar planes gratis en Ollama Cloud. Ver más abajo, en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Spec-Driven-Development-OpenCode-focused-AGENTS.md-and-SKILL#m%C3%A1s-bananas-gratis
+Sin embargo, para trabajar cómodamente con Qwen3, lo ideal es  tener 256K de contexto. Para mover eso hace falta 40 GB de VRAM, dos GPUs en la misma máquina. En ese caso, quizás convenga utilizar planes gratis en Ollama Cloud. Ver al final.
+
 ## Configurar OpenCode con Ollama
 
 Crea un archivo de configuración en `~/.config/opencode/opencode.json` y añade una entrada para el proveedor Ollama. Esto le indica a OpenCode dónde encontrar el servicio local de Ollama.
@@ -1441,7 +1442,7 @@ Eso se hace llamando a `/usr/share/code/bin/code`. Si se quiere dejar más fáci
     ln -s /usr/share/code/bin/code /usr/bin/code
     code # Code para linux pedirá "yes" para continuar
 
-Luego, puede usar opencode-cli en una terminal de de VSCode, o enlazarlo con Ollama Cloud y algún modelo barato y potente como Kimi. Ver la sección *Mas Bananas gratis*
+Luego, puede usar opencode-cli en una terminal de de VSCode, o enlazarlo con Ollama Cloud y algún modelo barato y potente como Kimi. Ver al final.
 
 ## Ahora si: instalación de todo el ecosistema de Gentleman
 
@@ -1485,9 +1486,9 @@ En **Start installation**, las dependencias se deberían ver asi:
 
 <img width="388" height="1083" alt="image" src="https://github.com/user-attachments/assets/45d10761-259a-41b1-840f-1c4465dae3c0" />
 
-
-
 Además de instalar todo, seleccionar multi agente, si se quiere personalizar el ahorro
+
+## Modelos gratis y/o de bajo costo
 
 Personalización 5/4/2026 en base a algunos aportes de la comunidad de discord, en https://discord.com/channels/769863833996754944/1488462617524703252/1488462617524703252
 
@@ -1496,9 +1497,6 @@ Personalización 5/4/2026 en base a algunos aportes de la comunidad de discord, 
 ... nuestra brigada de ratas ingenieras
 
 <img width="1200" height="678" alt="image" src="https://github.com/user-attachments/assets/424ffb6f-5b30-41fb-b92d-156bb3191990" />
-
-
-## Más bananas gratis
 
 Por ejemplo, si necesitamos afinar el código generado por Opencode,
 se puede conectar a Ollama Cloud y usar el model Kimi 2.5 cloud dentro de Opencode, e incluso VSCode
@@ -1509,7 +1507,7 @@ Solo hace falta la API de Ollama:
 
 Para probar nomas: se baja unos pocos k, y manda todo a la nube. Es privado... dicen en el disclaimer.
 
-    ollama run kimi-k2.5:cloud
+    ollama run kimi-k2.5:cloud # Ya no está gratis)
 
 Se puede escoger más modelos en Ollama, ver aquellos que dicen "cloud" para que se ejecuten arriba, contenidos: https://ollama.com/search?c=cloud
 
