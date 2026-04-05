@@ -1487,11 +1487,16 @@ En **Start installation**, las dependencias se deberían ver asi:
 
 
 
-Ademas de instalar todo, seleccionar multi agente, si se quiere personalizar el ahorro
+Además de instalar todo, seleccionar multi agente, si se quiere personalizar el ahorro
 
-Personalización 5/4/2026 en base a algúnos aportes de la comunidad de discord, en https://discord.com/channels/769863833996754944/1488462617524703252/1488462617524703252
+Personalización 5/4/2026 en base a algunos aportes de la comunidad de discord, en https://discord.com/channels/769863833996754944/1488462617524703252/1488462617524703252
 
 <img width="1193" height="695" alt="image" src="https://github.com/user-attachments/assets/5324daa9-f6ea-40bf-bf0a-07dfbd9e6004" />
+
+... nuestra brigada de ratas ingenieras
+
+<img width="1200" height="678" alt="image" src="https://github.com/user-attachments/assets/424ffb6f-5b30-41fb-b92d-156bb3191990" />
+
 
 ## Más bananas gratis
 
