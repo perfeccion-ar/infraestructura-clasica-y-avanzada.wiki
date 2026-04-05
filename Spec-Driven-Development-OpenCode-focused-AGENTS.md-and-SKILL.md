@@ -1489,70 +1489,9 @@ En **Start installation**, las dependencias se deberían ver asi:
 
 Ademas de instalar todo, seleccionar multi agente, si se quiere personalizar el ahorro
 
-```
-sdd-orchestrator (coordinator) OpenCode Zen / Claude Opus 4.6
-  Set all phases       (OpenCode Zen / Claude Sonnet 4.5)
-  sdd-init             OpenCode Zen / Claude Sonnet 4.5
-  sdd-explore          OpenCode Zen / Claude Sonnet 4.6
-  sdd-propose          OpenCode Zen / Gemini 3.1 Pro Preview
-  sdd-spec             OpenCode Zen / Gemini 3.1 Pro Preview
-  sdd-design           OpenCode Zen / Claude Opus 4.6
-  sdd-tasks            OpenCode Zen / GPT-5.4
-  sdd-apply            OpenCode Zen / Claude Sonnet 4.6
-  sdd-verify           OpenCode Zen / GPT-5.4
-▸ sdd-archive          OpenCode Zen / Claude Sonnet 4.6
-```
+Personalización 5/4/2026 en base a algúnos aportes de la comunidad de discord, en https://discord.com/channels/769863833996754944/1488462617524703252/1488462617524703252
 
-En prueba Low Cost (29/03/2026) - https://github.com/perfeccion-ar/DM-Encounters
-
-Ver mas en https://www.kimi.com/share/19d3c3b7-dbd2-8370-8000-0000304325a9
-
-```
-sdd-orchestrator (coordinator) OpenCode Zen / GPT-5.4
-  Set all phases       (OpenCode Zen / MiMo V2 Pro Free)
-  sdd-init             OpenCode Zen / MiMo V2 Pro Free
-  sdd-explore          OpenCode Zen / MiMo V2 Pro Free
-  sdd-propose          OpenCode Zen / MiMo V2 Pro Free
-  sdd-spec             OpenCode Zen / MiMo V2 Pro Free
-  sdd-design           OpenCode Zen / GPT-5.4
-  sdd-tasks            OpenCode Zen / GPT-5.4
-  sdd-apply            OpenCode Zen / MiMo V2 Pro Free
-▸ sdd-verify           OpenCode Zen / GPT-5.4
-  sdd-archive          OpenCode Zen / MiMo V2 Pro Free
-```
-
-En prueba 3/4/2026:
-
-```text
-Assign Models to SDD Phases
-
-Current assignments:
-
-  sdd-orchestrator (coordinator) OpenRouter / Qwen3.6 Plus (free)
-  Set all phases       (OpenCode Zen / MiMo V2 Pro Free)
-  sdd-init             OpenCode Zen / MiMo V2 Pro Free
-  sdd-explore          OpenCode Zen / MiMo V2 Pro Free
-  sdd-propose          OpenCode Zen / MiMo V2 Pro Free
-  sdd-spec             OpenCode Zen / MiMo V2 Pro Free
-  sdd-design           OpenCode Zen / Qwen3.6 Plus Free
-  sdd-tasks            OpenCode Zen / Qwen3.6 Plus Free
-  sdd-apply            OpenCode Zen / MiMo V2 Pro Free
-  sdd-verify           OpenCode Zen / Qwen3.6 Plus Free
-  sdd-archive          OpenCode Zen / MiMo V2 Pro Free
-
-▸ Continue
-```
-
-Además, aportes de la comunidad de discord, en https://discord.com/channels/769863833996754944/1488462617524703252/1488462617524703252
-
-![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_001.jpg "Title")
-![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_002.jpg "Title")
-![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_003.jpg "Title")
-![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_004.jpg "Title")
-![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_005.jpg "Title")
-![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_006.jpg "Title")
-![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_007.jpg "Title")
-![alt text](imagenes/MEJORES_SDD_OPENCODE_2026_008.jpg "Title")
+<img width="1193" height="695" alt="image" src="https://github.com/user-attachments/assets/5324daa9-f6ea-40bf-bf0a-07dfbd9e6004" />
 
 ## Más bananas gratis
 
