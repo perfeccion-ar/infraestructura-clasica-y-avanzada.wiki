@@ -1341,6 +1341,12 @@ conda activate py3.12
 
 Lo mismo antes de levantar cualquier proyecto.
 
+9. Deje instalada algunas cosas que la IA agradecerá, y agregue ipdb para debuggear por consola:
+
+```shell
+pip install ipdb pytest pylint ruff black
+```
+
 ---
 
 Ahora si, cumplidas las dependencias de Gentle-ai, reiniciamos la terminal para que tome los nuevos PATHs, e instalamos así:
