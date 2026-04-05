@@ -1333,7 +1333,7 @@ Python: el método recomendado es utilizar Miniconda
 conda create -n py3.12 python=3.12
 ```
 7. Instale todo lo que quiera ahí.
-8. Los agentes de Opencode deben tener como instrucción que cada vez que hagan referencia a python, deben primero activar esos entornos, con
+8. Los agentes de Opencode deben tener como instrucción que cada vez que hagan referencia a python, **deben primero activar esos entornos**, con
 
 ```shell
 conda activate py3.12
