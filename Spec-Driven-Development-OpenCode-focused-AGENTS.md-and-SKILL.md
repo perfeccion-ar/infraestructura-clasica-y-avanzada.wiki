@@ -1316,6 +1316,10 @@ Ahora si, cumplidas las dependencias de Gentle-ai, reiniciamos la terminal para 
     scoop bucket add gentleman https://github.com/Gentleman-Programming/scoop-bucket
     scoop install gentle-ai
 
+Para actualizar: cierre gentle-ai, y corra
+
+    scoop install gentle-ai
+
 Ya tiene Opencode instalado? Ahora en la parte de Providers (/connect, /models) "alimente" OpenCode con todas las APIs. De las pagas: 
 
 - OpenCode Zen
