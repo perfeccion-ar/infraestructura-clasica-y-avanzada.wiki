@@ -1329,12 +1329,15 @@ Python: el método recomendado es utilizar Miniconda
 5. Lea https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html
 6. Fabrique un entorno con un python actualizado, al menos 3.12 - ejmplo
 
-    conda create -n py3.12 python=3.12
-
+```shell
+conda create -n py3.12 python=3.12
+```
 7. Instale todo lo que quiera ahí.
 8. Los agentes de Opencode deben tener como instrucción que cada vez que hagan referencia a python, deben primero activar esos entornos, con
 
-    conda activate py3.12
+```shell
+conda activate py3.12
+```
 
 Lo mismo antes de levantar cualquier proyecto.
 
