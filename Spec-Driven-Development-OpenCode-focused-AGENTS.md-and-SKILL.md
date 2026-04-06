@@ -199,6 +199,8 @@ Sin embargo, para trabajar cómodamente con Qwen3, lo ideal es  tener 256K de co
 
 ## Configurar OpenCode con Ollama
 
+Puedo tener mi propio modelo corriendo local con Ollama, y consumirlo desde Opencode? Si, pero primero deberias ir a https://www.canirun.ai y verificar que corra en tu hardware.
+
 Crea un archivo de configuración en `~/.config/opencode/opencode.json` y añade una entrada para el proveedor Ollama. Esto le indica a OpenCode dónde encontrar el servicio local de Ollama.
 
 Puede ser una simple, como la siguiente, o una super completa, como la de Alan
