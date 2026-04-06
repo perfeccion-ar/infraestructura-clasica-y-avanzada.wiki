@@ -55,7 +55,11 @@ Opencode se puede instalar
 - E incluso puede correr en modo web - <https://opencode.ai/docs/web/> - muy útil para controlar un server remoto tipo OpenClaw. Ejemplo:
 
 ```shell
-OPENCODE_SERVER_PASSWORD=12345678 opencode web --hostname 0.0.0.0
+export OPENCODE_SERVER_USERNAME=Tony
+
+export OPENCODE_SERVER_PASSWORD=UN_PASSWORD_COMPLICADO
+
+opencode web --hostname 0.0.0.0
 ```
 
 ### En Arch
