@@ -52,7 +52,9 @@ Opencode se puede instalar
 
 - En la terminal
 - Hay una versión desktop
-- E incluso puede correr en modo web - <https://opencode.ai/docs/web/>
+- E incluso puede correr en modo web - <https://opencode.ai/docs/web/> - muy útil para controlar un server remoto tipo OpenClaw. Ejemplo:
+
+    OPENCODE_SERVER_PASSWORD=12345678 opencode web --hostname 0.0.0.0
 
 Instala la CLI de OpenCode, la TUI o la extensión de VS Code según la documentación de OpenCode.
 
