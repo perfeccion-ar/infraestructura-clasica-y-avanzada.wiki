@@ -50,13 +50,13 @@ Opencode es también agnóstico, y aunque pacta (hace de broker) en su versión 
 
 Opencode se puede instalar
 
-- En la terminal
-- Hay una versión desktop
+- En la terminal, llamando con `opencode-cli`
+- Hay una versión desktop, llamando con `OpenCode`, `opencode-desktop`, o desde algún menú.
 - E incluso puede correr en modo web - <https://opencode.ai/docs/web/> - muy útil para controlar un server remoto tipo OpenClaw. Ejemplo:
 
-    OPENCODE_SERVER_PASSWORD=12345678 opencode web --hostname 0.0.0.0
-
-Instala la CLI de OpenCode, la TUI o la extensión de VS Code según la documentación de OpenCode.
+```shell
+OPENCODE_SERVER_PASSWORD=12345678 opencode web --hostname 0.0.0.0
+```
 
 ### En Arch
 
