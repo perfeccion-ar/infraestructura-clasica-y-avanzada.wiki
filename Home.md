@@ -20,17 +20,14 @@ Contáctese a los correos mencionados. Espere confirmación y fecha de ingreso p
 A manera de examen "pre universitario", para comenzar a cursar, el aspirante debe haber completado las siguientes tareas:
 
 * Tener Linux instalado en su propia PC. Si ya tiene Windows, puede tener también Linux en una segunda partición o en un segundo disco. Hay cientos de tutoriales sobre el tema en Internet. 
-  * Nos basamos en Debian y en Ubuntu, por practicidad. Pero puede traer la distro que prefiera, probablemente la sabemos usar también.
-  * Para instalarlo, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la [Comunidad Underc0de](https://underc0de.org/comunidad)  o la [Andes Tech](https://andestech.xyz) - estamos en ambas, preguntando y contestando todo el tiempo.
-* **Debe haber visto y practicado** [los videos 1 al 17 de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva. 
+  * Cualquier Linux sirve. Para las clases, por practicidad, nos manejamos con Debian y Ubuntu.
+  * Para instalar y usar Linux, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la [Comunidad Underc0de](https://underc0de.org/comunidad)  o la [Andes Tech](https://andestech.xyz) - estamos en ambas, preguntando y contestando todo el tiempo.
 
-Cuando estés listo, nos encontras aquí: https://discord.gg/qzZhhpgesM - hay una entrevista para ser admitido.
+* **Hay una entrevista automática para entrar al Discord** [las respuestas las conoce cualquier usuario con un nivel mínimo en Windows y en Linux. Si no está seguro, las respuestas de seguro, estarán en los videos 1 al 17 de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva. 
 
 Recomendado, mire hasta el video 23.
 
-Cuando haya terminado de practicar los videos, solicite una meeting para mostrarnos lo aprendido, los errores con los que se encontró, solicitar ayuda si está bloqueado, etc.
-
-La idea es que vaya adelantando lo básico, y que  practique con nosotros lo que en definitiva se encontrará en el futuro: la "[Entrevista técnica](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Linkedin-Consejos)".
+Cuando esté listo para comenzar el cursado, nos encontrará aquí: https://discord.gg/qzZhhpgesM - como dijimos, hay una pequeña entrevista para ser admitido. Puede usar ChatGPT para pasarla, por supuesto. Pero lo descubriremos.
 
 ## Cursado
 
