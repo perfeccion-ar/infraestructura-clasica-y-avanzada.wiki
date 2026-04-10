@@ -21,17 +21,13 @@ A manera de examen "pre universitario", para comenzar a cursar, el aspirante deb
 
 * Tener Linux instalado en su propia PC. Si ya tiene Windows, puede tener también Linux en una segunda partición o en un segundo disco. Hay cientos de tutoriales sobre el tema en Internet. 
   * Cualquier Linux sirve. Para las clases, por practicidad, nos manejamos con Debian y Ubuntu.
-  * Para instalar y usar Linux, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la [Comunidad Underc0de](https://underc0de.org/comunidad)  o la [Andes Tech](https://andestech.xyz) - estamos en ambas, preguntando y contestando todo el tiempo.
-
-* **Hay una entrevista automática para entrar al Discord** [las respuestas las conoce cualquier usuario con un nivel mínimo en Windows y en Linux. Si no está seguro, las respuestas de seguro, estarán en los videos 1 al 17 de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva. 
-
-Recomendado, mire hasta el video 23.
-
-Cuando esté listo para comenzar el cursado, nos encontrará aquí: https://discord.gg/qzZhhpgesM - como dijimos, hay una pequeña entrevista para ser admitido. Puede usar ChatGPT para pasarla, por supuesto. Pero lo descubriremos.
+  * Para instalar y usar Linux, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la [Comunidad Underc0de](https://underc0de.org/comunidad)  o la [Andes Tech](https://andestech.xyz) - estamos en ambas comunidades, preguntando y contestando todo el tiempo.
+* Mirarse los videos de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva.
+* Acceder a nuestro Discord, y superar las preguntas de admisión. https://discord.gg/qzZhhpgesM - las respuestas las conoce cualquier usuario con un nivel mínimo en Windows y en Linux. O que haya mirado los videos. Puede usar ChatGPT para pasarlas, por supuesto. Pero lo descubriremos.
 
 ## Cursado
 
-Nos reunimos una vez por semana online, y otra vez por semana presencialmente, según disponibilidad de los miembros. El cursado dura aproximadamente dos años, porque vamos despacio: nuestro ritmo es esencialmente el de un grupo de amigos que tratan de tener al menos dos juntadas al mes para nerdear, e instalar "cosas" entre todos.
+Nos reunimos una vez por semana online, [en el Discord](https://discord.gg/qzZhhpgesM), y otra vez por semana presencialmente, según disponibilidad de los miembros. El cursado dura aproximadamente dos años, porque vamos despacio: nuestro ritmo es esencialmente el de un grupo de amigos que tratan de tener al menos dos juntadas al mes para nerdear, e instalar "cosas" entre todos.
 
 Durante los encuentros aprendemos a crear nuestros propios ambientes, a instalar servidores caseros, VPS y Cloud. Hacemos, en definitiva, autohosting, server housing para nuestras páginas y nuestras aplicaciones web.
 
