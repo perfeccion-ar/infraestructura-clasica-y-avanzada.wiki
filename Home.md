@@ -24,6 +24,8 @@ A manera de examen "pre universitario", para comenzar a cursar, el aspirante deb
   * Para instalarlo, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la [Comunidad Underc0de](https://underc0de.org/comunidad)  o la [Andes Tech](https://andestech.xyz) - estamos en ambas, preguntando y contestando todo el tiempo.
 * **Debe haber visto y practicado** [los videos 1 al 17 de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva. 
 
+Cuando estés listo, nos encontras aquí: https://discord.gg/qzZhhpgesM - hay una entrevista para ser admitido.
+
 Recomendado, mire hasta el video 23.
 
 Cuando haya terminado de practicar los videos, solicite una meeting para mostrarnos lo aprendido, los errores con los que se encontró, solicitar ayuda si está bloqueado, etc.
@@ -44,8 +46,6 @@ También instalamos servicios, por ejemplo, cualquiera de estos: https://selfh.s
 - [Taller en Underc0de Day 06-09-2025](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Taller-en-Underc0de-Day-06%E2%80%9009%E2%80%902025)
 
 En pocas palabras, vemos lo necesario para convertirnos en SysAdmin Linux, Devops Juniors. Sentamos además las bases de Seguridad, DBA, Networking, Programación y Automatización. No hacemos Hacking Ético, pero usamos varias de sus herramientas para detectar problemas en los servicios y posibles vulnerabilidades. Todos aprendemos de todos, y todos deben corregir y actualizar las secciones en nuestro wiki.
-
-Para las sesiones online, este es el link permanente, vía Google Meet: www.eim.esc.edu.ar/sala2
 
 ## Entidades que certifican
 
