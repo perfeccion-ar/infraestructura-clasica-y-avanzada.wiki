@@ -100,7 +100,12 @@ la terminal de Visual Code Editor, Antigravity, etc
 
     opencode-cli
 
-Y recuerde instalar sus complementos (plugins). 
+Y recuerde instalar sus complementos (plugins). Ejemplo
+
+    opencode plugin oc-plugin-vault-tec
+
+<img width="1822" height="1312" alt="image" src="https://github.com/user-attachments/assets/145ecdcc-0c93-482c-813a-251fae3cbd4e" />
+
 
 ## Login
 
