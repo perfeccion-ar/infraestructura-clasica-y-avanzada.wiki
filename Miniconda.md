@@ -1,0 +1,1 @@
+Ver https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD,-Virtualhosts-y-Docker#como-instalar-miniconda-pip-y-un-django-de-prueba
