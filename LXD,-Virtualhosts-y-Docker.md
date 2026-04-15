@@ -134,7 +134,7 @@ La siguiente es una práctica sumamente aconsejada: Linux usa muchas librerías 
 
 Finalmente, las librerías de Python conviene administrarlas mediante **pip** en su propio espacio de usuario.
 
-A continuación, como instalar Miniconda, Pip, y un Django de prueba.
+## A continuación, como instalar Miniconda, Pip, y un Django de prueba.
 
 > Si no le salen los siguientes pasos, simplemente levante un miniserver http, con `python3 -m http.server`
 
