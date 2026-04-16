@@ -24,7 +24,7 @@ Opencode es un agente de terminal de linux, cmd, powershell, llamadas todas, "CL
 Alternativas:
 
 - Claude Code - atado a los modelos de Antrophic
-- OpenAI Codex - atado a ChatGPT
+- OpenAI Codex - atado a ChatGPT, valores bastante mejores que los de Claudio: https://developers.openai.com/codex/pricing
 - Google:
   - Gemini-cli - atado a los modelos de Google
     ↓
