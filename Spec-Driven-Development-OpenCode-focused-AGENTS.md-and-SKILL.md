@@ -1341,11 +1341,13 @@ Python: el método recomendado es utilizar Miniconda
 
 4. Reinicie toda terminal. En una nueva, corra
 
+```powershell
     conda update conda
     conda update --all
+```
 
 5. Lea https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html
-6. Fabrique un entorno con un python actualizado, al menos 3.12 - ejmplo
+6. Fabrique un entorno con un python actualizado, al menos 3.12 - ejemplo
 
 ```shell
 conda create -n py3.12 python=3.12
@@ -1374,7 +1376,7 @@ Ahora si, cumplidas las dependencias de Gentle-ai, reiniciamos la terminal para 
 
 Para actualizar: cierre gentle-ai, y corra
 
-    scoop install gentle-ai
+    scoop update gentle-ai
 
 Ya tiene Opencode instalado? Ahora en la parte de Providers (/connect, /models) "alimente" OpenCode con todas las APIs. De las pagas: 
 
