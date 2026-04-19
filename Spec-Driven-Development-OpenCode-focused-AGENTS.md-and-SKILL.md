@@ -1286,9 +1286,13 @@ Windows, usar Scoop, o Chocolatey. Si no se tiene scoop, en Powershell:
 
     Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 
-Si no se tiene Chocolatey, instalarlo como dice en https://chocolatey.org/install, en un powershell elevado
+Si ya tiene scoop, actualice con `scoop update`
+
+Si no tiene Chocolatey, instalarlo como dice en https://chocolatey.org/install, en un powershell elevado. 
 
     Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+
+Si ya tiene chocolatey, actualice con `choco upgrade cocholatey -y`
 
 Luego, con scoop
 
