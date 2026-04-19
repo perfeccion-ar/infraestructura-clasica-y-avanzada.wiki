@@ -1378,7 +1378,7 @@ Para actualizar: cierre gentle-ai, y corra
 
     scoop update gentle-ai
 
-Ya tiene Opencode instalado? Ahora en la parte de Providers (/connect, /models) "alimente" OpenCode con todas las APIs. De las pagas: 
+Ya tiene Opencode instalado? Vaya arriba a a ver como se hace, y [no olvide de loguearse a Opencode](Ya tiene Opencode instalado? A) (es gratis) Ahora en la parte de Providers (/connect, /models) "alimente" OpenCode con todas las APIs. De las pagas: 
 
 - OpenCode Zen
 - OpenCode Go (es la misma), 
