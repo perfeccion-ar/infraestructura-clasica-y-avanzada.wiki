@@ -1276,7 +1276,7 @@ Dependencias:
   De modo que los PR Reviews los haga alguien que tenga Linux / Mac / WSL
 
 - Instalar antes Visual Code Editor, no desde la Tienda, sino desde https://code.visualstudio.com - poner en el PATH.
-Arrancarlo al menos una vez y habilitar alabo a la derecho las funciones de AI. Haga el paso de loguearse a Github, etc. Necesitamos esa secuencia para que gentle-ai detecte un .copilot en el home del usuario.
+Arrancarlo al menos una vez y habilitar a la derecha las funciones de AI. Haga el paso de loguearse a Github, etc. Necesitamos esa secuencia para que gentle-ai detecte un .copilot en el home del usuario.
 
 - Evitar instalar con curl (linux) o irm (Windows): usar un manejador de paquetes, para que hagan updates automáticos o triggereados por gentle-ai
 
