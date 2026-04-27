@@ -10,7 +10,7 @@ Fuentes
 - Avanzado, enfocado en lo que trata esta guía:
   - <https://www.youtube.com/watch?v=SOxuW5K2FFY> - Cómo ser TONY STARK con IA: Agentes, Subagentes, Memoria y Skills | Curso Completo
 
-Problemas principales a resolver:
+## Problemas principales a resolver
 
 - Las IA **no son deterministas** - decirle a una IA que programe de vuelta, no significa que corrija solo el problema: puede introducir toda clase de errores nuevos.
 - Si se cambia de modelo para ahorrar dinero, aún peor. Hay que explicar todo de vuelta, compactar, mostrar el plan de nuevo.
@@ -24,12 +24,11 @@ Opencode es un agente de terminal de linux, cmd, powershell, llamadas todas, "CL
 Alternativas:
 
 - Claude Code - atado a los modelos de Antrophic
-- OpenAI Codex - atado a ChatGPT, valores bastante mejores que los de Claudio: https://developers.openai.com/codex/pricing
+- OpenAI Codex - atado a ChatGPT, valores bastante mejores que los de Claudio: <https://developers.openai.com/codex/pricing>
 - Google:
   - Gemini-cli - atado a los modelos de Google
     ↓
     No confundir con otras cosas que tiene Google:
-
   - IDE: Antigravity (local agent), un VSCode toqueteado, bastante mejor que el plugin **Gemini Code Assist** para VSCode es muy mañoso.
   - IDE en Cloud [Google AI Studio](https://aistudio.google.com/) lo mismo que jules.google.com
   - Ver las diferencias entre cada uno en <https://rodrigoolivares.com/prototipa-google-ai-studio-antigravity-tutorial/>
@@ -64,7 +63,7 @@ opencode web --hostname 0.0.0.0
 
 ### En Arch
 
-    paru opencode-desktop-bin
+    yay opencode-desktop-bin
 
 Si `opencode-desktop-bin` no está actualizado en paru o en yay, consultar las últimas versiones en <https://github.com/anomalyco/opencode/releases> e instalar manualmente desde AUR
 
@@ -78,8 +77,9 @@ Allí, se modifica el archivo `PKGBUILD`, y en la línea `pkgver=1.1.40` se camb
 
 Ya se lo puede llamar por `opencode-cli` o como `opencode-desktop`
 
-### En Ubuntu / Ubuntu bajo WSL
+### En Ubuntu / Ubuntu
 
+```shell
     cd /tmp
     wget https://opencode.ai/download/stable/linux-x64-deb
     mv linux-x64-deb opencode-desktop-linux-amd64.deb
@@ -90,6 +90,7 @@ Ya se lo puede llamar por `opencode-cli` o como `opencode-desktop`
     sudo apt-get -f install
 
     cd -
+```
 
 Se puede llamar incluso de WSL, al modo desktop
 
@@ -106,17 +107,14 @@ Y recuerde instalar sus complementos (plugins). Ejemplo
 
 <img width="1822" height="1312" alt="image" src="https://github.com/user-attachments/assets/145ecdcc-0c93-482c-813a-251fae3cbd4e" />
 
-
 ## Login
 
     opencode auth login
 
-Se puede usar sin loguearse, pero no pasa nada si uno se loguea y no carga crédito.
+Loguearse es gratis. Saque cuenta, obtenga API, que sirve también para usar modelos gratis.
 
 También un jefe, un amigo, puede darte su token API. Compra un monto específico, ej 20 usd
 y todos usan de ahí.
-
-Y puede usar Ollama (ver mas abajo)
 
 ## Modelos homologados por OpenCode "Zen"
 
@@ -200,7 +198,7 @@ O en nuestro caso:
 
 ### Setear modelo de la sesión interactiva de Ollama
 
-```
+```shell
 /set parameter num_ctx 16384
 /save qwen3-coder:latest
 /bye
@@ -210,7 +208,7 @@ Sin embargo, para trabajar cómodamente con Qwen3, lo ideal es  tener 256K de co
 
 ## Configurar OpenCode con Ollama
 
-Puedo tener mi propio modelo corriendo local con Ollama, y consumirlo desde Opencode? Si, pero primero deberias ir a https://www.canirun.ai y verificar que corra en tu hardware.
+Puedo tener mi propio modelo corriendo local con Ollama, y consumirlo desde Opencode? Si, pero primero deberias ir a <https://www.canirun.ai> y verificar que corra en tu hardware.
 
 Crea un archivo de configuración en `~/.config/opencode/opencode.json` y añade una entrada para el proveedor Ollama. Esto le indica a OpenCode dónde encontrar el servicio local de Ollama.
 
@@ -1208,7 +1206,6 @@ openspec/
 yaml
 ```
 
-
 ## Extras: Reuse a plan
 
 Sería la versión super básica del Engram y del Agents Team Lite de Gentleman
@@ -1271,11 +1268,11 @@ A continuación, instalación del ecosistema de Gentle-ai
 
 Dependencias:
 
-- GGA no tiene instalador para Windows nativo:, solo en WSL - https://github.com/Gentleman-Programming/gentleman-guardian-angel/blob/main/README.md#windows-git-bash
+- GGA no tiene instalador para Windows nativo:, solo en WSL - <https://github.com/Gentleman-Programming/gentleman-guardian-angel/blob/main/README.md#windows-git-bash>
 
   De modo que los PR Reviews los haga alguien que tenga Linux / Mac / WSL
 
-- Instalar antes Visual Code Editor, no desde la Tienda, sino desde https://code.visualstudio.com - poner en el PATH.
+- Instalar antes Visual Code Editor, no desde la Tienda, sino desde <https://code.visualstudio.com> - poner en el PATH.
 Arrancarlo al menos una vez y habilitar a la derecha las funciones de AI. Haga el paso de loguearse a Github, etc. Necesitamos esa secuencia para que gentle-ai detecte un .copilot en el home del usuario.
 
 - Evitar instalar con curl (linux) o irm (Windows): usar un manejador de paquetes, para que hagan updates automáticos o triggereados por gentle-ai
@@ -1288,7 +1285,7 @@ Windows, usar Scoop, o Chocolatey. Si no se tiene scoop, en Powershell:
 
 Si ya tiene scoop, actualice con `scoop update`
 
-Si no tiene Chocolatey, instalarlo como dice en https://chocolatey.org/install, en un powershell elevado. 
+Si no tiene Chocolatey, instalarlo como dice en <https://chocolatey.org/install>, en un powershell elevado.
 
     Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
 
@@ -1308,9 +1305,9 @@ Si fallan, instalarlos con chocolatey
 
 GIT necesita estar en el PATH: revisar, escribiendo `git`: de otra forma, instalar en forma clásica, bajándolo de la página, o usar scoop o chocolatey (no probado)
 
-Engram también conviene que esté disponible: hay varias formas de instalarlo: aquí se la opción C de ellas. Ver los otros métodos en https://github.com/Gentleman-Programming/engram/blob/main/docs/INSTALLATION.md#windows
+Engram también conviene que esté disponible: hay varias formas de instalarlo: aquí se la opción C de ellas. Ver los otros métodos en <https://github.com/Gentleman-Programming/engram/blob/main/docs/INSTALLATION.md#windows>
 
-Bajar en Descargas/Downloads la ultima release, `engram_<version>_windows_amd64.zip` desde https://github.com/Gentleman-Programming/engram/releases
+Bajar en Descargas/Downloads la ultima release, `engram_<version>_windows_amd64.zip` desde <https://github.com/Gentleman-Programming/engram/releases>
 
 ```powershell
 
@@ -1332,28 +1329,29 @@ Probar:
 Python: el método recomendado es utilizar Miniconda
 
 1. Desinstale desde **Programas y Características** todo otro Python
-2. Descargue el instalador de Miniconda, de https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe
+2. Descargue el instalador de Miniconda, de <https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe>
 3. Active opciones: "Just me", y aunque aparezca desaconsejado, active todas las opciones:
 
 <img width="376" height="290" alt="image" src="https://github.com/user-attachments/assets/27a06f58-ab6c-4dc5-bcb4-fe521e37263d" />
 
 <img width="374" height="287" alt="image" src="https://github.com/user-attachments/assets/287a0bf4-3be8-4861-b43e-cc0990280efd" />
 
-4. Reinicie toda terminal. En una nueva, corra
+1. Reinicie toda terminal. En una nueva, corra
 
 ```powershell
     conda update conda
     conda update --all
 ```
 
-5. Lea https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html
-6. Fabrique un entorno con un python actualizado, al menos 3.12 - ejemplo
+1. Lea <https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html>
+2. Fabrique un entorno con un python actualizado, al menos 3.12 - ejemplo
 
 ```shell
 conda create -n py3.12 python=3.12
 ```
-7. Instale todo lo que quiera ahí.
-8. Los agentes de Opencode deben tener como instrucción que cada vez que hagan referencia a python, **deben primero activar esos entornos**, con
+
+1. Instale todo lo que quiera ahí.
+2. Los agentes de Opencode deben tener como instrucción que cada vez que hagan referencia a python, **deben primero activar esos entornos**, con
 
 ```shell
 conda activate py3.12
@@ -1361,7 +1359,7 @@ conda activate py3.12
 
 Lo mismo antes de levantar cualquier proyecto.
 
-9. Deje instalada algunas cosas que la IA agradecerá, y agregue ipdb para debuggear por consola:
+1. Deje instalada algunas cosas que la IA agradecerá, y agregue ipdb para debuggear por consola:
 
 ```shell
 pip install ipdb pytest pylint ruff black
@@ -1378,10 +1376,10 @@ Para actualizar: cierre gentle-ai, y corra
 
     scoop update gentle-ai
 
-Ya tiene Opencode instalado? Vaya arriba a a ver como se hace, y [no olvide de loguearse a Opencode](Ya tiene Opencode instalado? A) (es gratis) Ahora en la parte de Providers (/connect, /models) "alimente" OpenCode con todas las APIs. De las pagas: 
+Ya tiene Opencode instalado? Vaya arriba a a ver como se hace, y [no olvide de loguearse a Opencode](Ya tiene Opencode instalado? A) (es gratis) Ahora en la parte de Providers (/connect, /models) "alimente" OpenCode con todas las APIs. De las pagas:
 
 - OpenCode Zen
-- OpenCode Go (es la misma), 
+- OpenCode Go (es la misma),
 
 y si ya tiene APIs pagadas, póngalas también
 
@@ -1398,7 +1396,7 @@ Agregue **toda otra alternativa**. Las siguientes por ejemplo, no requieren tarj
 
 Baje ahora hasta la sección donde gentle-ai corre por primera vez.
 
-### Instalar Gentle-ai en Archlinux
+### Instalar Gentle-ai: preparación en Archlinux
 
 Se instala primero linuxbrew. Fuente: <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
 
@@ -1407,15 +1405,19 @@ sudo pacman -Sy base-devel curl git nodejs npm go github-cli
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-Correr las instrucciones que dice alli, sobre poner brew en el PATH. En el caso especial de zsh, usar estas intrucciones:
+Correr las instrucciones que dice alli, sobre poner brew en el PATH. En el caso especial de bash, usar estas intrucciones:
 
 ```shell
-echo >> /home/s/.zshrc
-echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"' >> /home/s/.zshrc
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
+echo >> /home/s/.bashrc
+echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"' >> /home/s/.bashrc
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
 ```
 
-En el caso de Ubuntu: mismo caso, instalar linuxbrew primero para poder actualizar luego fácil, sin curl
+### Instalar Gentle-ai: preparacion en Ubuntu
+
+> No use esta guía para Ubuntu bajo WSL. Aunque WSL me encanta, gentle-ai tendrá problemas para inseminar todos los agentes. Trabaje bajo Powershell.
+
+En el caso de Ubuntu: mismo caso, instalar linuxbrew primero, para que luego gentle-ai y engram se auto actualicen fácil.
 
 ```shell
 sudo apt update
@@ -1447,21 +1449,6 @@ sudo apt-add-repository https://cli.github.com/packages
 
 sudo apt install gh
 ```
-
-### Instalar Gentle-ai en Ubuntu y en WSL
-
-Si se está en Ubuntu bajo WSL, y se quiere permitir que gentle-ai configure al vscode, 
-instale vscode adentro del WSL, siguiendo la opción "To automatically install the apt repository" de https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux
-
-Luego, gentle-ai necesitará acceso al ~/.copilot para sincronizar ahí sus skills con opencode, codex, etc, de modo que debe interceptar al comando `code` que llama e instala al VSCode para Windows.
-
-Eso se hace llamando a `/usr/share/code/bin/code`. Si se quiere dejar más fácil:
-
-    mv /usr/bin/code /usr/bin/code.windows
-    ln -s /usr/share/code/bin/code /usr/bin/code
-    code # Code para linux pedirá "yes" para continuar
-
-Luego, puede usar opencode-cli en una terminal de de VSCode, o enlazarlo con Ollama Cloud y algún modelo barato y potente como Kimi. Ver al final.
 
 ## Ahora si: instalación de todo el ecosistema de Gentleman
 
@@ -1497,7 +1484,7 @@ Caso Windows:
 
 Por fin: Ahora Gente-ai tiene dependencias cumplidas, y varios agentes para el paso (multi):
 
-**Cerramos Opencode, Visual Code Editor, claude-cli, antigravity, etc*, cuestión que gentle-ai les modifique los system prompt. Y ejecutamos
+*_Cerramos Opencode, Visual Code Editor, claude-cli, antigravity, etc_, cuestión que gentle-ai les modifique los system prompt. Y ejecutamos
 
     gentle-ai
 
@@ -1509,7 +1496,7 @@ Además de instalar todo, seleccionar multi agente, si se quiere personalizar el
 
 ## Modelos gratis y/o de bajo costo
 
-Personalización 5/4/2026 en base a algunos aportes de la comunidad de discord, en https://discord.com/channels/769863833996754944/1488462617524703252/1488462617524703252
+Personalización 5/4/2026 en base a algunos aportes de la comunidad de discord, en <https://discord.com/channels/769863833996754944/1488462617524703252/1488462617524703252>
 
 <img width="1193" height="695" alt="image" src="https://github.com/user-attachments/assets/5324daa9-f6ea-40bf-bf0a-07dfbd9e6004" />
 
@@ -1528,7 +1515,7 @@ Para probar nomas: se baja unos pocos k, y manda todo a la nube. Es privado... d
 
     ollama run kimi-k2.5:cloud # Ya no está gratis)
 
-Se puede escoger más modelos en Ollama, ver aquellos que dicen "cloud" para que se ejecuten arriba, contenidos: https://ollama.com/search?c=cloud
+Se puede escoger más modelos en Ollama, ver aquellos que dicen "cloud" para que se ejecuten arriba, contenidos: <https://ollama.com/search?c=cloud>
 
 > Consumo: 250.000 token horas. Loguearse y ver quota restante en <https://ollama.com/settings>
 
@@ -1552,7 +1539,6 @@ En este ejemplo, se puede ver que el agente elegido es solo "Build", no Gentlema
 
 <img width="1090" height="999" alt="image" src="https://github.com/user-attachments/assets/ba62407c-3327-44d1-927b-866371196597" />
 
-
 ### Para enlazar VSCode con Ollama cloud
 
 VSCode puede tunelearse gratis por adentro de ollama. Ver las siguientes capturas
@@ -1567,15 +1553,15 @@ VSCode puede tunelearse gratis por adentro de ollama. Ver las siguientes captura
 
 <img width="410" height="225" alt="image" src="https://github.com/user-attachments/assets/e10a13d8-edb4-498e-a7d7-9d04cb729d50" />
 
-Mas tarde, en https://ollama.com/settings
+Mas tarde, en <https://ollama.com/settings>
 
 <img width="800" height="446" alt="image" src="https://github.com/user-attachments/assets/a7ffa38b-9b0c-44aa-a9e2-18c4cf34dc71" />
 
-## TODO:
+## TODO
 
 - Plugins con workarounds para superar ban de Anthropic a otros agentes que no sean claude-cli
 
-- https://github.com/griffinmartin/opencode-claude-auth
-- https://github.com/cemalturkcan/opencode-anthropic-login-via-cli - ver https://www.youtube.com/watch?v=Xhdb2JWrZFM
+- <https://github.com/griffinmartin/opencode-claude-auth>
+- <https://github.com/cemalturkcan/opencode-anthropic-login-via-cli> - ver <https://www.youtube.com/watch?v=Xhdb2JWrZFM>
 
-Gemini: https://github.com/jenslys/opencode-gemini-auth, mismo video que el anterior
+Gemini: <https://github.com/jenslys/opencode-gemini-auth>, mismo video que el anterior
