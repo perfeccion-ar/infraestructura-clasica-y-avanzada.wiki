@@ -65,7 +65,7 @@ opencode web --hostname 0.0.0.0
 
     yay opencode-desktop-bin
 
-Si `opencode-desktop-bin` no está actualizado en paru o en yay, consultar las últimas versiones en <https://github.com/anomalyco/opencode/releases> e instalar manualmente desde AUR
+En caso de que `opencode-desktop-bin` no está actualizado en paru o en yay, consultar las últimas versiones en <https://github.com/anomalyco/opencode/releases> e instalar manualmente desde AUR
 
     wget https://aur.archlinux.org/cgit/aur.git/snapshot/opencode-desktop-bin.tar.gz
     tar xvzf opencode-desktop-bin.tar.gz
@@ -77,7 +77,7 @@ Allí, se modifica el archivo `PKGBUILD`, y en la línea `pkgver=1.1.40` se camb
 
 Ya se lo puede llamar por `opencode-cli` o como `opencode-desktop`
 
-### En Ubuntu / Ubuntu
+### En Ubuntu / Debian
 
 ```shell
     cd /tmp
@@ -113,14 +113,14 @@ Y recuerde instalar sus complementos (plugins). Ejemplo
 
 Loguearse es gratis. Saque cuenta, obtenga API, que sirve también para usar modelos gratis.
 
-También un jefe, un amigo, puede darte su token API. Compra un monto específico, ej 20 usd
+También un jefe, un amigo, puede darte su token API. Compra un monto específico, por ejemplo: 20 usd
 y todos usan de ahí.
 
 ## Modelos homologados por OpenCode "Zen"
 
 Según sus palabras: "Si eres nuevo en el uso de proveedores de LLM, te recomendamos usar OpenCode Zen por USD 20. Tiene detras una lista curada de modelos que han sido probados y verificados por el equipo de OpenCode".
 
-See <https://opencode.ai/zen>
+Podes revisar en: <https://opencode.ai/zen>
 
 > Sin embargo Alan menciona que él se paga también Codex, Claude y Gemini PRO (y de seguro mete las API en OpenCode)
 > Por qué? Porque posiblemente le es más redituable pagar "tarifa plana por mes" en lugar de usar Opencode Zen como pasarela, "por token".
@@ -1398,19 +1398,35 @@ Baje ahora hasta la sección donde gentle-ai corre por primera vez.
 
 ### Instalar Gentle-ai: preparación en Archlinux
 
-Se instala primero linuxbrew. Fuente: <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
+Se instala primero linuxbrew. 
+Fuente: <https://linuxconfig.org/how-to-install-brew-on-linux#:~:text=How%20to%20Install%20and%20Use,official%20website%20and%20installation%20instructions>.
 
+Primero instalamos dependecias basicas (curl, nodejs, npm, etc.)
 ```shell
 sudo pacman -Sy base-devel curl git nodejs npm go github-cli
+```
+Ahora instalamos Homebrew que como vimos en el video de Alan(Gentleman Programming) lo necesitamos para instalar y mas importante actualizar facilmente nuesto GentleAI:
+```shell
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
 Correr las instrucciones que dice alli, sobre poner brew en el PATH. En el caso especial de bash, usar estas intrucciones:
 
+!!CUIDADO ACA!!
+El comando que aparece debajo tiene que ser modificado en base al nombre de tu usuario y la terminal en tu arch, recuerda que luego del ultimo curl que realizamos, la terminal deberia darte el comando exacto para que copies y pegues.
+Por lo que dicho esto se coloca el comando con el usuario 's' y un bash, en tu caso podria ser fish por ejemplo.
 ```shell
 echo >> /home/s/.bashrc
 echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"' >> /home/s/.bashrc
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
+```
+Probar si brew anda bien:
+
+```shell
+brew doctor
+brew install btop # para testear
+btop # se sale con letra q
+whereis btop # si ves que esta en linuxbrew vamos bien
 ```
 
 ### Instalar Gentle-ai: preparacion en Ubuntu
@@ -1479,6 +1495,8 @@ Correr el comando
 Ver el el resto de la instalación en
 
 > Video: <https://www.youtube.com/watch?v=UoS_LP-PCG8&t=801s>
+
+Excelente, ya tenes todo instalado, ahora solo falta la configuracion, en este momento podrias abrir un cerveza o gaseosa carbonatada zero y regodearte sobre tu victoria.
 
 Caso Windows:
 
