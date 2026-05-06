@@ -14,9 +14,14 @@ Miniconda **protege** al Python del sistema operativo Linux, de instalación de 
 
 Cuando hablamos del "*python del sistema operativo*" nos referimos a `/usr/bin/python` (versión "la que traiga por defecto el Linux que he instalado). Es tradicionalmente, el Python al cual se le agregan librerias mediante apt-get (Ubuntu, Debian), pacman, yay (Archlinux), o pipx.
 
-¿Y si necesito varias versiones de Python? Versiones viejas para proyectos viejos. Versiones nuevas para proyectos nuevos.
+¿Y si necesito varias versiones de Python?
 
-Miniconda es una solución simple, rápida y aislada. 
+- Versiones viejas para proyectos viejos.
+- Versiones nuevas para proyectos nuevos.
+
+El problema es que si actualizamos el sistema operativo, actualizamos también al Python por defecto. Y los sistemas viejos podrían romperse, llamar a funciones que se tratan de otra forma, con distintos parámetros, etc. 
+
+Miniconda es una solución simple, rápida y aislada.
 
 > Otra opción para son los containers Docker. Pero Docker es una solución mucho más compleja, que distrae al programador, quien debe ponerse a estudiar temas que competen más que todo a Devops y a SREs, enfocados en proyectos grandes, CI/CD, y desempeño en Producción.
 
