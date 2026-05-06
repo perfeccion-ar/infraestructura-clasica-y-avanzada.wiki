@@ -1,8 +1,16 @@
 Miniconda es un manejador de versiones de Python. Mantiene separadas librerías y distintas versiones de Python, apuntadas por variables de entorno.
 
-Ejemplo, `conda activate py3.12` nos configurará la terminal para que el comando `python` vaya por ejemplo, siempre a `/home/$USER/miniconda3/envs/py3.12/bin/python`
+> Miniconda es una versión liviana de Conda, una versión pensada más que todo para científicos, mucho más grande y con miles de paquetes para casi todo... como para trabajar desde una base en Antártida, sin Internet, por un año entero. Probablemente, *demasiado grande** para nuestros proyectos.
 
-Miniconda **protege** además al Python del sistema operativo Linux, de instalación de librerías que podrían dañarlo. 
+## ¿Cómo funcionan Conda / Miniconda? 
+
+Nos mantienen separado el **Python del Sistema Operativo**, del **Python de nuestros proyectos**
+
+Conda y Miniconda usan ambos el comando `conda`
+
+Ejemplo, el comando `conda activate py3.12` nos reconfigurará la terminal para que el comando `python` vaya por ejemplo, siempre a `/home/$USER/miniconda3/envs/py3.12/bin/python`
+
+Miniconda **protege** al Python del sistema operativo Linux, de instalación de librerías que podrían dañarlo. 
 
 Cuando hablamos del "*python del sistema operativo*" nos referimos a `/usr/bin/python` (versión "la que traiga por defecto el Linux que he instalado). Es tradicionalmente, el Python al cual se le agregan librerias mediante apt-get (Ubuntu, Debian), pacman, yay (Archlinux), o pipx.
 
@@ -63,15 +71,15 @@ A partir de ahora nuestra sesión de terminal usará `/home/$USER/miniconda3/env
 
 > Si la respuesta es `/bin/python`, o `/usr/bin/python` o `/usr/bin/python3`, tiene un error en los pasos anteriores.
 
-So en cambio dice `/home/$USER/miniconda3/envs/py3.12/bin/python`, ya tenemos nuestro Python 3.12 totalmente aparte del sistema operativo.
+Si en cambio dice `/home/$USER/miniconda3/envs/py3.12/bin/python`, ya tenemos nuestro Python 3.12 totalmente aparte del sistema operativo.
 
-Supongamos ahora que quisiéramos programar un sistema en Streamlit
+Supongamos ahora que quisiéramos programar un sistema en Streamlit, el framework más fácil de usar para quienes no saben nada de Javascript ni de Frontend.
 
 ```shell
 pip install streamlit
 ```
 
-Eso es todo. Recuerde solamente **cada vez que arranque una nueva terminal**, y quiera hacer andar el proyecto, invocar nuevamente
+Eso es todo. Recuerde **cada vez que arranque una nueva terminal**, y quiera hacer andar el proyecto, invocar nuevamente
 
     conda activate py3.12 
 
