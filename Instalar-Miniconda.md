@@ -1,8 +1,22 @@
-## Windows
+Miniconda es un manejador de versiones de Python. Mantiene separadas librerías y distintas versiones de Python, apuntadas por variables de entorno.
+
+Ejemplo, `conda activate py3.12` nos configurará la terminal para que vaya por ejemplo, siempre a `/home/$USER/miniconda3/envs/py3.12/bin/python`
+
+Miniconda **protege** además al Python del sistema operativo Linux, de instalación de librerías que podrían dañarlo. 
+
+Cuando hablamos del "*python del sistema operativo*" nos referimos a `/usr/bin/python` (versión "la que traiga por defecto el Linux que he instalado). Es tradicionalmente, el Python al cual se le agregan librerias mediante apt-get (Ubuntu, Debian), pacman, yay (Archlinux), o pipx.
+
+¿Y si necesito varias versiones de Python? Versiones viejas para proyectos viejos. Versiones nuevas para proyectos nuevos.
+
+Miniconda es una solución simple, rápida y aislada. 
+
+> Otra opción para son los containers Docker. Pero Docker es una solución mucho más compleja, que distrae al programador, quien debe ponerse a estudiar temas que competen más que todo a Devops y a SREs, enfocados en proyectos grandes, CI/CD, y desempeño en Producción.
+
+## Instalación en Windows
 
 Siga la guía oficial, en https://docs.conda.io/projects/conda/en/stable/user-guide/install/windows.html
 
-## Ubuntu y Archlinux
+## Instalación en Ubuntu y Archlinux
 
 Basado en https://docs.conda.io/projects/conda/en/stable/user-guide/install/linux.html
 
@@ -15,3 +29,50 @@ pip install virtualenvwrapper
 conda update conda
 conda update --all
 ```
+
+## Crear entornos virtuales con Miniconda
+
+Que nombre le pongo a mi entorno?
+
+El que quiera
+
+- Ejemplo 1: py3.12-proyecto-biblioteca
+- Ejemplo 2: py3.12
+
+Siendo el segundo, una agrupación de todo lo que yo quiera usar con Python 3.12 - si actualizo allí una librería, todos los proyectos que usen ese entorno acusarán el cambio.
+
+Y siendo la primera opción mas atómica, mas aislada: puedo dejar técnicamente, mi proyecto Biblioteca para siempre en Python 3.12 sin que ninguna otra instalación ni actualización lo afecte. Puedo cambiar de sistema operativo incluso, y el proyecto sigue sano.
+
+Entonces, si nos hemos decidido en efecto, por Python 3.12:
+
+```
+conda create -n py3.12 Python=3.12
+```
+
+Activamos el entorno virtual:
+
+```
+conda activate py3.12
+```
+
+A partir de ahora nuestra sesión de terminal usará `/home/$USER/miniconda3/envs/py3.12/bin/python` como el `python`por defecto.
+
+¡Adelante, compruebelo! Escriba 
+
+- `which python`
+
+> Si la respuesta es `/bin/python`, o `/usr/bin/python` o `/usr/bin/python3`, tiene un error en los pasos anteriores.
+
+So en cambio dice `/home/$USER/miniconda3/envs/py3.12/bin/python`, ya tenemos nuestro Python 3.12 totalmente aparte del sistema operativo.
+
+Supongamos ahora que quisiéramos programar un sistema en Streamlit
+
+```shell
+pip install streamlit
+```
+
+Eso es todo.
+
+Ah, y no olvide informar a VSCode o a sus IDEs, del nuevo entorno, abajo a la derecha. 
+
+<img width="932" height="756" alt="image" src="https://github.com/user-attachments/assets/d13b1dc3-4e0f-4bd3-a11c-a18f921658e3" />
