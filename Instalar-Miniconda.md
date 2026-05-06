@@ -1,6 +1,6 @@
 Miniconda es un manejador de versiones de Python. Mantiene separadas librerías y distintas versiones de Python, apuntadas por variables de entorno.
 
-Ejemplo, `conda activate py3.12` nos configurará la terminal para que vaya por ejemplo, siempre a `/home/$USER/miniconda3/envs/py3.12/bin/python`
+Ejemplo, `conda activate py3.12` nos configurará la terminal para que el comando `python` vaya por ejemplo, siempre a `/home/$USER/miniconda3/envs/py3.12/bin/python`
 
 Miniconda **protege** además al Python del sistema operativo Linux, de instalación de librerías que podrían dañarlo. 
 
@@ -32,7 +32,7 @@ conda update --all
 
 ## Crear entornos virtuales con Miniconda
 
-Que nombre le pongo a mi entorno?
+¿Qué nombre le pongo a mi entorno?
 
 El que quiera
 
@@ -41,9 +41,9 @@ El que quiera
 
 Siendo el segundo, una agrupación de todo lo que yo quiera usar con Python 3.12 - si actualizo allí una librería, todos los proyectos que usen ese entorno acusarán el cambio.
 
-Y siendo la primera opción mas atómica, mas aislada: puedo dejar técnicamente, mi proyecto Biblioteca para siempre en Python 3.12 sin que ninguna otra instalación ni actualización lo afecte. Puedo cambiar de sistema operativo incluso, y el proyecto sigue sano.
+Y siendo la primera opción mas atómica, más aislada: puedo dejar técnicamente, mi proyecto Biblioteca *para siempre* en Python 3.12 sin que ninguna otra instalación del sistema operativo lo afecte. 
 
-Entonces, si nos hemos decidido en efecto, por Python 3.12:
+Entonces, siguiendo el ejemplo, si nos hemos decidido en efecto, por Python 3.12:
 
 ```
 conda create -n py3.12 Python=3.12
@@ -71,8 +71,12 @@ Supongamos ahora que quisiéramos programar un sistema en Streamlit
 pip install streamlit
 ```
 
-Eso es todo.
+Eso es todo. Recuerde solamente **cada vez que arranque una nueva terminal**, y quiera hacer andar el proyecto, invocar nuevamente
 
-Ah, y no olvide informar a VSCode o a sus IDEs, del nuevo entorno, abajo a la derecha. 
+    conda activate py3.12 
+
+## IDEs
+
+No olvide informar a VSCode o a sus IDEs, del nuevo entorno, abajo a la derecha. 
 
 <img width="932" height="756" alt="image" src="https://github.com/user-attachments/assets/d13b1dc3-4e0f-4bd3-a11c-a18f921658e3" />
