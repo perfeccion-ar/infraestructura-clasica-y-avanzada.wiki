@@ -140,15 +140,10 @@ Finalmente, las librerías de Python conviene administrarlas mediante **pip** en
 
 Para instalar Miniconda:
 
-```shell
-wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-bash Miniconda3-latest-Linux-x86_64.sh
-~/miniconda3/bin/conda init
-source ~/.bashrc
-pip install virtualenvwrapper
-conda update conda
-conda update --all
-```
+Siga este enlace
+
+https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Instalar-Miniconda
+
 
 Ahora creamos un pequeño entorno con Python 3.12, o con la versión que sea que aconseje la página de Releases de Django. A la fecha: Python 3.12 para Django 5. Esto es muy importante si venimos con un Django viejo: consulte este sitio para estar seguro: https://docs.djangoproject.com/en/5.0/faq/install/#what-python-version-can-i-use-with-django
 
