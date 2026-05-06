@@ -56,13 +56,13 @@ Siendo el segundo, una agrupación de todo lo que yo quiera usar con Python 3.12
 
 Y siendo la primera opción mas atómica, más aislada: puedo dejar técnicamente, mi proyecto Biblioteca *para siempre* en Python 3.12 sin que ninguna otra instalación del sistema operativo lo afecte. 
 
-Entonces, siguiendo el ejemplo, si nos hemos decidido en efecto, por Python 3.12:
+Entonces, siguiendo el ejemplo, si nos hemos decidido en efecto, por Python 3.12, bajo el nombre cortito `py3.12`
 
 ```
 conda create -n py3.12 Python=3.12
 ```
 
-Activamos el entorno virtual:
+Cuando termine, activamos nuevo nuevo entorno virtual:
 
 ```
 conda activate py3.12
