@@ -228,7 +228,7 @@ Aproveche especialmente la última de las configuraciones aquí presentes: aquel
 ## ¿Y cuando estoy remoto?
 
 - VSCODE funciona muy bien desplegado remoto mediante el plugin SSH
-- Vim tiene muy buen soporte. Mejor aún lo tiene Neovim, y aún mucho más completo lo tiene LunarVim![tuxBOFH-grande-sin-logo]
+- Vim tiene muy buen soporte. Mejor aún lo tiene Neovim, y aún mucho más completo lo tiene LunarVim
 
 <hr>
 
