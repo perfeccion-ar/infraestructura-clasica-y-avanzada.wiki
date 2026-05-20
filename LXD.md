@@ -964,6 +964,25 @@ Y uselo así
 
 ![image](https://github.com/user-attachments/assets/8fbd4137-eebe-4f43-b5f6-44e4c719bd4e)
 
+## Tip: ¿Cual de todos los procesos de todos mis containers consume más?
+
+Captura de pantalla: bajo `htop` figura un proceso `mysqld` consumiendo demasiados recursos:
+
+<img width="979" height="572" alt="image" src="https://github.com/user-attachments/assets/6eb20c24-ac6a-4372-8ea0-982b9ecb1e9d" />
+
+Es una situación típica: una de las tantas bases de datos instaladas por los alumnos, que ejecuta una query interminable, poniendo uno de los núcleos del procesador real, al máximo. 
+
+¿En qué container está esa base?
+
+El truco es mirar su PID, y luego rastrear su cgroup
+
+    root@hetzner01 ~ # cat /proc/3384337/cgroup 
+
+Respuesta:
+
+    0::/lxc.payload.alb05/system.slice/mysql.service
+
+En este container está el proceso: alb05
 
 ## Y ahora?
 
