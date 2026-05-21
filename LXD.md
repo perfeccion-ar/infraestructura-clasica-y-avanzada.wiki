@@ -952,10 +952,14 @@ Excelente! ahora ya podemos acceder por la ip externa :8888 a un bonito generado
 Prepare este alias
 
 ```shell
-alias lxcstats="printf \"%-20s %-8s %-5s %-5s %-s\n\" name status mem disk cpu-time; lxc list status=running --format=json | \
-  jq  -r '.[] | \"\(.name) \(.status) \(.state.memory.usage) \(.state.disk.root.usage) \(.state.cpu.usage)\"' | \
-  numfmt --field=3,4 --to=iec|\
-  printf '%-20s %-8s %-5s %-5s %(%-dd %-Hh %-Mm )T\n' \$(</dev/stdin)"
+alias lxcstats="printf \"%-20s %-8s %-7s %-7s %-s\n\" NAME STATUS MEM DISK CPU-TIME; \
+lxc list status=running --format=json | jq -r '.[] | \
+\"\(.name) \(.status) \((.state.memory.usage // 0)) \((.state.disk.root.usage // 0)) \(.state.cpu.usage / 1000000000 | floor)\"' | \
+while read name status mem disk cpu; do \
+  printf \"%-20s %-8s %-7s %-7s %s\n\" \
+  \"\$name\" \"\$status\" \$(numfmt --to=iec \$mem) \$(numfmt --to=iec \$disk) \
+  \"\$(printf '%dd %dh %dm' \$((\$cpu/86400)) \$((\$cpu%86400/3600)) \$((\$cpu%3600/60)))\"; \
+done"
 ```
 
 Y uselo así
