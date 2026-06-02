@@ -949,7 +949,9 @@ Excelente! ahora ya podemos acceder por la ip externa :8888 a un bonito generado
 
 ## Consumo: cual de mis containers consume más?
 
-Prepare este alias
+Pruebe este comando: `systemd-cgtop`
+
+Alternativamente, prepare este alias
 
 ```shell
 alias lxcstats="printf \"%-20s %-8s %-7s %-7s %-s\n\" NAME STATUS MEM DISK CPU-TIME; \
