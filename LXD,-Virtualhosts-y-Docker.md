@@ -27,9 +27,11 @@ Puesto que uno de los propósitos del taller es estimular en los alumnos la crea
 
 Durante el desarrollo de las siguientes líneas, se crearán dos containers:
 
-El primero es un "balancer" simple con **Apache**. Tiene configurado cada dominio de cada alumno en un achivo separado .conf, y adentro definido cada dominio que traiga el alumno en un VirtualHost aparte. Cada Virtualhost apunta mediante Proxy Reverse al container LXD del alumno.
+El primero es un "balancer" simple con **Apache**. Tiene configurado cada dominio de cada alumno en un archivo separado .conf, y adentro definido cada dominio que traiga el alumno en un VirtualHost aparte. Cada Virtualhost apunta mediante Proxy Reverse al container LXD del alumno.
 
-El segundo es un container de ejemplo, que tendrá **Django**. Este container estará "escondido" en su propia red, y solo recibirá tráfico del "Balancer". Finalmente, el container con Django tiene un dominio registrado en nic.ar, llamado ecoplatonica.com.ar, con DNS gratuitos proporcionados por Cloudflare. Si no tiene un dominio, obtenga un subdominio gratuito en duckdns.org (ejemplo, catoto.duckdns.org) y apuntelo a este server, 37.27.49.225
+El segundo es un container de ejemplo, que tendrá **Django**. Este container estará "escondido" en su propia red, y solo recibirá tráfico del "Balancer". Finalmente, el container con Django tiene un dominio registrado en nic.ar, llamado ecoplatonica.com.ar, con DNS gratuitos proporcionados por Cloudflare. Si no tiene un dominio, obtenga un subdominio gratuito en duckdns.org (ejemplo, catoto.duckdns.org) y apuntelo a este server, 37.27.49.225.
+
+Si quiere tener un dominio .com.ar, siga esta guía de nuestro compañero Nahuel Palacio: https://www.youtube.com/watch?v=HAFcPILKiIQ 
 
 El primer container cumple funciones de Proxy Reverso.
 
