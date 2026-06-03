@@ -210,7 +210,7 @@ Si desea tener una amable interface gráfica para manejar sus bases de datos, [s
 
 Apuntar (registro A) a la ip del server, desde algún Nameserver público como Hurricane (dns.he.net). En ese DNS buscar sus NS1, NS2, etc, y ponerlos en el registrar. Osea, "delegar".
 
-- Si es Argentina, el registrar será nic.ar, unos 8 dolares al año.
+- Si es Argentina, el registrar será nic.ar, unos 8 dolares al año. Siga esta guía de nuestro compañero Nahuel Palacio: https://www.youtube.com/watch?v=HAFcPILKiIQ
 - Si es afuera: .com, .online, .mondongo, habrá que hacer lo mismo con alguna empresa tercerizada, ejemplo GoDaddy
 - Alternativa gratis: sacarse un subdominio gratis en duckdns.org, y pegarle desde ahi directamente a la ip del server
 
