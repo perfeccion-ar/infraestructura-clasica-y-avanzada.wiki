@@ -125,7 +125,7 @@ Si queremos agregar una capa SSL, necesitamos que nuestro router soporte IP púb
 <img src="https://github.com/user-attachments/assets/a0d1b962-2dc4-4209-b79c-5710ca220a58" width="70%">
 </div>
 
-Otra opción para tener SSL gratis, es dar de alta nuestro dominio en los DNS de Cloudflare, y proxear hacia la ip de nuestro server, dejando que Cloudflare se encargue del 443.
+Otra opción para tener SSL gratis, es dar de alta nuestro dominio en los DNS de Cloudflare, y proxear hacia la ip de nuestro server, dejando que Cloudflare se encargue del 443. Si no sabe cómo obtener un dominio propio, por ejemplo un dominio .com.ar, siga esta guía de nuestro compañero Nahuel Palacio: https://www.youtube.com/watch?v=HAFcPILKiIQ
 
 ## Casos especiales
 
