@@ -8,6 +8,8 @@ La sesión (cookies) y los datos compartidos se guardan en sistemas comunes: Fil
 
 Después aparecen otras piezas importantes: load balancers, cache, réplicas, queues y particiones.
 
+[Gráfico mermaid](https://mermaid.live/edit#pako:eNqNlE1rGzEQhv_KoIuT4mNPvrl2UhZSMF1MoOxlIs2u1epjkWZpTMh_r7Qf9tpxaW_S6J1H74w-3oT0isRKbD5vvGN65coBsGZDsAteUozaNbAzyLUPFuRZtKMQvbt7cI12RGEJlVi3rdESWXsXYVqoRL_kgMYA8AEZfqPjCOyhHbYBzCPVSa7EfeaXx8hk757pZV9kwhN2Th5aVAMwxUEnM6FGSZDMJSxNsOy5HT1f4jZPPWzjrUWnwCRHsC8uNefCp7pzyo12jE5yOQV0EY05QqA6l-gBIyyypfWuWFzwty95h58kOY7cfgyP2lAckOUBAym4WBqzP6B85CZQj_pKHso29R_NKXcB2y8DdFJeE0pG-SsOXQnU6BTOmxcWm4_iIZrFs_Ws-E5mdhdOp7aPJ0ZWjPF5_VeKW82f1_gcNP8FeePQruD96f-X8qaNK9efZvqpL-dmrgMBGt241Mt0Uf0_4OfEkxOxFJaCRa3SA33LyZVIN8pSJVZpqKjGzqTnUrn3JMWOfXl0Uqw4dLQUXauQaauxCWinYIvuh_dpWqOJaU5Ksw_fhj-g_wre_wClcWLX):
+
 ```mermaid
 flowchart TD
     A["Más usuarios<br/>100 → 1k → 10k"]
