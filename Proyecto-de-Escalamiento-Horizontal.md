@@ -13,7 +13,7 @@ flowchart TD
     A["Más usuarios<br/>100 → 1k → 10k"]
     B["Un servidor solo<br/>empieza a sufrir"]
 
-    C["Escalar vertical<br/>más CPU / RAM / I/O<br/><br/>simple, pero limitado"]
+    C["Escalar vertical<br/>más CPU / RAM / I/O<br/><br/>simple, pero limitado. Típico de frameworks monolíticos"]
     D["Escalar horizontal<br/>más servidores<br/><br/>escala mejor"]
 
     E["Necesitás repartir<br/>tráfico entre nodos"]
