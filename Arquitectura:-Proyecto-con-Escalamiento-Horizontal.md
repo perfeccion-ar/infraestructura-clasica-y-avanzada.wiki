@@ -1,8 +1,18 @@
 Propuesta de Proyecto de infraestructura 
 
-Solución a cuando una aplicación necesita escalar a muchos miles de usuarios 
+Arquitectura: Solución a cuando una aplicación necesita escalar a muchos miles de usuarios 
 
-La clave se encuentra en que los servidores sean stateless: cualquier servidor debe poder atender cualquier request.
+Caso de uso: cuando un Monolito no puede seguir escalando (ej: no conseguimos servidores más potentes), y hay que desarmar en Microservicios.
+
+> Monolito: una aplicación monolítica hace referencia a un software en el que la capa de interfaz de usuario, de lógica de negocios y de acceso a datos están combinadas en un mismo programa y sobre una misma plataforma. Se programan fácil (ejemplo Rails, Django, Spring Boot, Laravel, Genexus, ASP.NET Core. Pero si una sección se demora (ejemplo: los reportes, que leen **toda las tablas**), el sistema  entero, que está atendiendo también a otros usuarios, se demora también. Se solucionan agregando mas ram, disco y CPU. Pero en un punto, ya no habrá un servidor físico más grande donde meterlo.
+
+Los monolitos están bien si estamos absolutamente seguros que nuestra aplicación nunca tendrá que servir a más de 500 usuarios al mismo tiempo.
+
+Pero si sabemos que luego vendrán más usuarios, conviene desde el principio desagregar en microservicios.
+
+La clave se encuentra en poner varios servers. Cada servidor debería enlazarse a un cluster rápidamente, y destruirse si no hacen falta. Cada vez que arranquen, deben descargarse una copia de la aplicación (Frontend o alguna parte del Backend).
+
+Las copias de la misma aplicación deben ser stateless: cualquier servidor debe poder atender cualquier request.
 
 - La sesión (cookies) y los datos compartidos se guardan en sistemas comunes: Filesystem u Object Storage. Los servidores deben poder buscar rápidamente las sesiones en Redis, y el resto de los datos en una base de datos.
 
