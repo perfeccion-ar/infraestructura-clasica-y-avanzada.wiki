@@ -57,4 +57,4 @@ flowchart TD
     N --> O
 
     classDef box fill:#1e1e1e,stroke:#dddddd,color:#ffffff,stroke-width:1px;
-    class A,B,C,D,E,F,G,H,I,J,K,L,M,N,O box;
+    class A,B,C,D,E,F,Frontend,G,H,I,J,K,L,M,N,O box;
