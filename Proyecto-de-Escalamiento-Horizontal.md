@@ -8,6 +8,26 @@ La sesión (cookies) y los datos compartidos se guardan en sistemas comunes: Fil
 
 Después aparecen otras piezas importantes: load balancers, cache, réplicas, queues y particiones.
 
+C4Context
+  title Processing Platform context
+  Person(Engineer, "Applications Engineer", "An engineer that wants to process a product")
+  System(WebUI, "Launchpad", "Web interface for the processing platform")
+  System(CLI, "Command line UI")
+  System(ProcessingPlatform, "Processing Platform", "What I usally refer to as 'the API'")
+  SystemDb(Projects, "Projects Files", "Shared Projects File System")
+  SystemDb(Postgres, "Geo Spatial Projects' DB", "Postgres")
+  SystemDb(Stacks, "Coregistered Images")
+  SystemDb(Images, "Images")
+
+  Rel(Engineer, WebUI, "Uses")
+  Rel(WebUI, Projects, "Uses")
+  Rel(ProcessingPlatform, Postgres, "Writes")
+  Rel(WebUI, ProcessingPlatform, "Uses")
+  Rel(CLI, ProcessingPlatform, "Uses")
+  Rel(ProcessingPlatform, Projects, "Uses*")
+  Rel(Images, Stacks, "Are aligned into")
+  Rel(ProcessingPlatform, Stacks, "Uses")
+
 flowchart TD
     A["Más usuarios<br/>100 → 1k → 10k"]
     B["Un servidor solo<br/>empieza a sufrir"]
