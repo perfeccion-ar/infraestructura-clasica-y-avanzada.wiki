@@ -1,6 +1,6 @@
 Propuesta de Proyecto de infraestructura 
 
-Arquitectura: Solución a cuando una aplicación necesita escalar a muchos miles de usuarios 
+Problema de **Arquitectura**: Solución a sistemas que necesitan escalar a muchos miles de usuarios 
 
 Caso de uso: cuando un Monolito no puede seguir escalando (ej: no conseguimos servidores más potentes), y hay que desarmar en Microservicios.
 
