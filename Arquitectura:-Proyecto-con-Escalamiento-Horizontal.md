@@ -21,7 +21,17 @@ Después aparecen otras piezas importantes: load balancers, cache, mensajería, 
 
 - El servicio de mensajería permitirá desacoplar tareas pesadas o lentas del request principal. El backend responde rápido al usuario y delega el trabajo a una cola. Luego, workers independientes consumen esos mensajes y procesan las tareas en segundo plano. Los microservicios de backend retiran los mensajes a medida que van pudiendo procesarlos.
 
-Un fuerte de los Monoliticos es que sus ORM son súper fáciles de usar. En este caso no convienen. En su lugar se debe definir contratos claros entre servicios: APIs HTTP para consultas directas y eventos JSON para comunicación asíncrona. Cada microservicio mantiene su propio ORM y solo comparte DTOs (Data Transfer Object), pequeños Json con el dato que necesita. Ejemplo: {name: adrian, id: 3, email: tal@server.com }.
+Un fuerte de los Monoliticos es que sus ORM son súper fáciles de usar. En este caso no convienen. En su lugar se debe definir contratos claros entre servicios: APIs HTTP para consultas directas y eventos JSON para comunicación asíncrona. Cada microservicio mantiene su propio ORM y solo comparte DTOs (Data Transfer Object), pequeños Json con el dato que necesita.
+
+Ejemplo:
+
+```json
+{
+    name: adrian, 
+    id: 3, 
+    email: tal@server.com 
+}
+```
 
 De esta forma, el servicio Billing, con solo tener el id de un usuario, le consulta al servicio Users por los demás detalles.
 
