@@ -1,6 +1,6 @@
-Propuesta para aprender Arquitectura de Software:
+Propuesta para aprender Arquitectura de Software
 
-Caso de estudio: sistema que necesitan escalar a muchos miles de usuarios 
+Caso de estudio: sistema que necesita escalar a muchos miles de usuarios 
 
 Problema que resuelve: cuando un Monolito no puede seguir escalando (ej: no conseguimos servidores más potentes), y hay que desarmar en Microservicios.
 
