@@ -128,17 +128,6 @@ flowchart TD
     class Data groupData;
     class ScalingDB groupScaling;
 
-    subgraph Ceph["Ceph: Storage infinito: NFS, CephFS, Obj Storage"]
-        direction LR
-        OSD1["OSD 1"] ~~~ OSD2["OSD 2"] ~~~ OSDn["OSD n"]
-    end
-
-    ScalingDB --> Ceph
-
-    classDef groupStorage fill:#aaaaaa,stroke:#911ed6,color:#000000,stroke-width:1px;
-    class Ceph groupStorage;
-
-    Data --> Ceph
 
 De esta forma, el servicio Billing, con solo tener el id de un usuario, le consulta al servicio Users por los demás detalles.
 
