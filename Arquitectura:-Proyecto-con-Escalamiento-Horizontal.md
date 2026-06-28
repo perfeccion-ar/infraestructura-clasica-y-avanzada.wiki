@@ -139,7 +139,9 @@ flowchart TD
     classDef groupStorage fill:#aaaaaa,stroke:#911ed6,color:#000000,stroke-width:1px;
     class Ceph groupStorage;
 
-    Data --> Ceph```
+    Data --> Ceph
+```
+
 De esta forma, el servicio Billing, con solo tener el id de un usuario, le consulta al servicio Users por los demás detalles.
 
 O si queremos que Billing no esté preguntando todo el tiempo, se guarda temporalmente los datos del usuario, **en su propia base** - así resolvemos que no haya solo una base gigante con **todas las tablas**, y que esa capa también escale horizontalmente). Si el servicio Users actualiza los datos del usuario, manda un evento a la cola de mensajes tipo "UserFulanoUpdated", así los otros "micro servicios" se enteran y actualizan sus "micro bases".
