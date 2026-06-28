@@ -4,9 +4,9 @@ Caso de estudio: sistema que necesita escalar a muchos miles de usuarios
 
 Problema que resuelve: cuando un Monolito no puede seguir escalando (ej: no conseguimos servidores más potentes), y hay que desarmar en Microservicios.
 
-[Gráfico mermaid](https://mermaid.live/edit#pako:eNqdWN1O3DgUfhUrvdnVBpjfzE9XlWbIgJCgA0yrSrvshZPYMy5JHNkJ7VD1tg-wb9DLXuzVPgJvsk-yx3biJAOU0oBmYp98n8__CXxyQh4RZ-rQmH8IN1jk6I1_lSK4Zn9eOWd3XyUqZIEF4_L3QBy86nY66L8vf6PutfnqXF85fxnAHABvUySJuGERF0jymGsMSTJGbjHCSBZUMKERBnMImIUMcYwFuiEiZ3CrMYk6-fD8LTpAl7Mz-Dw5WGqB_pAsyWLioowIjmKWsBxH3CpyOJ-tFl1gnmNJUAS_OOeyLe7tikHvsEgjsBS76HLZ1BHt7b0qSe_t9JpHtraNwG8YuOGC3fI0b5pYeYvI2jqin0cJec-bvloA1WsSEslyhRQkg3AxoSG5uPtKWcgRSXNBUMqjhsGnKjKnHEdoDrxpSJqsM630vAyhsaC5KLPB14tFqYlenM4rDlkEa4GzDVpEa6IMBiVwpAIOZuAshqiG7O7f1GqkriMBriBpBM_PsswuTXxznJOYSNlCzM5Pjt-px89P0DE88AFvITHmR0caE3IuIpbCmTFO4PQaC6yVpqfGqOows1mttEgfcs-wlQoTuF7VBAsF12ELGW8r-Ba25eomVIWgbiuY1m95eYYywTPGW5iliCzI3P8Ias7imKVrAysXT-EabtBGanMrlXf3rVq7gvpkWx9chTvMlXPMvSonk4jWT1opYJHoN7S4AWG5RblI9PM4hPBBFUu0Rf6bpWykaOV8tLevsrM67l6QZnKbKn8cQh9TiSfv_kkhVpASRpnk8chdqMBCvuE1QRcFKYwTiVEUNMqxIBiUVCe0gO-4uAZHAby800DwPOirrKp0KM29n9iNqNR2gpkXZu9CLypJc688754XfJxjUMfXXg15oruE8Su0S8kkpHrIcMuKSxIxZYP-hpqCet0YF0hoNzwlatO0SWg0Gau6y07q-6rR-HOz0HCDiQqBA7D6gcSvIGb1FKZMvgpULh9D1bhVzgWE9mgFuPIekY85EamZUL8cMQBtwTWJi14frX7Vu1iEG3bDle0JOKbtspJmGbxXhRu8J2Fe7Wnwqg-w48MVfJ6x9GT5fcZGFlQVWZenX3ZnW5ONCq1kdVk2q9SfP5hbOswPcVo_fUcItt5vjzCwqriYaRdxNVmDBwewyTgcXRI9GnTi3X0z98if18MxBqdCQNvIFVQ39Pk1oM5Vaoc6P02ylqJH3erPS_vrw5uWPiq27nxE3twxvqo0KU9fzlc6TVT3wQGLGbQ6rXLM1zob7r7lQqMPEHS3W2wMwjG8E2FTfHITcCCVCCSvVjkOr9GxwBRDe9uic8ETkm9I0cx8NY1Nz4TjH2qldlt3zp091UcaW2YzjLGUPqGIQUfliIJfpi_oiIyDgSth55pMX4yxR3vYDeH1T0xfdKn6KYV7H1iUb6bd_WH28eUOI1HaGsIoIJgSS9gPhnT8fELT6S3nBGLUt5wDOqKD4bM5w3L4VJZ70QiPLOkEexhonkuqp0rJCEqGdGwZR8EQY-_ZjJGKXaniIISroeKA9p-vojQFXvuyR2tfDvsenYTP5uR1NeTbynx9WWZPXz_CvMO9FrzIFnVGEUI9SusUDYJR9H0v3NdXc9oCsrwjgmvv0pBOxj_DO2vkAPUIbSgbjCY4-ilSv5EGlHaJZzkjD3e84Kcc0MoEsL_XUHWCMYm8p2kNMfBcr_JtrEYExUWco4qnq68nI41m7tw9dM0fX-ar5_ruwoXXfN2gmhbY13zXvMyqftOSV4PXtWPPbUzVspu0EPZV1PaFlvjCLd_RTIW3ZHoEu-VQcqvx49pB49pR7NZzV9f1Dk09eNxq6FTV2noSmni74nZcqYvFlk0LanO-VQGtR0z61pncEuo0tAnZpq5eHFrJ9dJxnbVgkTPNRUFcJyHwR4JaOp8U-MqBSZeQK2cKt2XqXDlX6WeAZTj9g_OkQgLpeuNMKY4lrIoMHEh8huGtpX4EUoKIQ16kuTPtdntDTeJMPzkfnanX2e9N-oNO3xtP-v2B13WdrTPdm_T2x8PhZNztdfuD0WQ4-uw6t_rYzv6k58GDHa_vdfvjSXfkOrjI-QqcUp0IoYeQnpl_vOj_v3z-H1IYusQ):
+[Gráfico mermaid](https://mermaid.live/edit#pako:eNqdWE1u2zgUvgqhbmYwSuJf-aeDArblBAGSOolbFJjJLCiJstnIokBKaZ2i2x5gbtBlF7OaI-Qmc5J5JEVKspOmqRJYJB_fx_f_aH9yQhYRZ-zECfsQrjHP0Rv_OkXwTP68ds7vvwpUiAJzysTvAT961W610H9f_kbtG_1q3Vw7f2mGKTC8TZEg_JZGjCPBEqZ4yCaj5A4jjEQRc8oVh-aZAc9chDjBHN0SnlMYKp6NPHl28RYdoavJOXyeHi0UQX0IuskS4qKMcIYSuqE5jpgVZDadLOdtQJ5iQVAE_zhnoknu7JJB7rBII9AUu-hqUZcRHRy8KkH3Vjr1IxvLmuDXFFwzTu9YmtdVNNYiotKOqP1oQ96zuq3mAPWahETQXHJykoG7KFcsOb__GtOQIZLmnKCURTWFz6RnzhiO0BRw05DUUSdK6GnpQq1BfVJGg68m81ISNTmbGgxRBCuOszWaRysiFQYhcCQdDmrgLAGvhvT-39RKJJ9jDqYgaQT7J1lmp9q_Oc5JQoRocEwuTk_eye0Xp-gENnzAWwiM6fGx4gkZ4xFN4cwEb-D0ihdQjaRnWilzmF40M0VSh-wptpRuAtPLnKAhZ8ptIWVNAd_CsljehjIR5NCwKfkWV-co4yyjrMGz4JFl0uMf4ZrSJKHpSrOVk6f4amZQSip1jci761asXUJ1ss0PJt0d5tI4eizTSQeitZMSClAE-g3Nb4FYLsWMb9R-HIL7IIsF2iL_zULUQtQYHx0cyug0x-05aSK2qbTHDOqYDDxx_08KvoKQ0MJsHvfcpXQsxBteEXRZkEIbkWhBQaIcc4JBSHlCg_Ed4zdgKGAvR4oRLA_ySq2MDKW6-4Fd80qlJ6h5qdcu1cRQ6mvleXtW8HGOQRxfWTVkG1UltF2hXAoqINRDihtaXJGISh3UG3IK8nWtTSCg3LCUyEVdJqHQZNRUl53Q92Wh8ad6otg1T1RwHIDWDwS-YdGzp3jK4DNM5fQxropvmTMOrj1eAl85RuRjTniqO9QvxxSYtmCajYteHy9_VauYh2t6y6TuGzBM02QlzCJ4LxM3eE_C3Kwp5mUX2E5mS_g8p-np4vuItSgwGVmlp19WZ5uTtQw1tCot61nqTx-MLeXmhzCtnb5DBF33yyM0LOMX3e0iJjtrUO-wYIFXF0zkK06Wl2c78YejK6IahQrD-296jPxp1SoTMDG4txkRS8h1qPor4LqQgR6qaNWhW5IeNbI_La1RHV7X-1GyNe4j9PqKtpyRpDx9MV2qoJG1CAc0oVD4lMgJW6nYuP-Wc8V9hKDW3WGtEE7ghoR1Kop1wABUIGnVZY7DG3TCcYyh2G3RBWcbkq9JUc8D2Zt1BYXjHyqsdlnV0Z01WVVqS3oxTLAQPokRhfrKUAx2Gb-IB2QY9FwBKzdk_GKIvbiD3RAug3z8oh3Lv5J48IFG-XrcPuxnH1_uIBIprQaMAoJjYgG7QT8ePh9Q132LOQIfdS1mLx7Evf6zMcOyFRnNvWiABxZ0hD0MMM8FVT2mRAQhw3hoEQdBH2Pv2YiR9F0pYi-EpyZiL-4-X0Sh072yZSeubNnvevEofDYmq7Ih3xr11WORPfX8CPIO9oqzIptXEUVI7MVxFaJBMIi-b4V9eRWmTSCLOyC4sm4cxqPhz-BOajEQeySuCRsMRjj6KVC_FgZx3CaexYw83PKCnzJAIxJA_05N1BHGJPKehtXAgHOzzLeJbBgxLpIcGZy2ep70NJq4U3fm6q9i-tVxfXfuwqVfFai6BvbS7-qrraw3Dbppw65tgm6tx5bVpMFhL6a2LjTIl255Y9MZ3qCphuyWTck17ce1jca1jdmturDK6x2YqvG4pumYbG3shCLezLgdU6pksWnTYLUx38iAxhYdvlUkN4gqDG1ANqHNNaIRXC_3rhszkq3lPR9eY3MtARfHNKW5vtDBHc5V2-Rb2qrc1byBLn35KwG8UHuX0CkJnV1CWhLSB2_wVgH1PRrOf7gWGZl12mDcTJt2u5E2GD-RjeqgBrA1mW7bpSyO66w4jZxxzgviOhsCX73k1PkkN187cGPYgIXGMCxT8Nq5Tj8DW4bTPxjbGE44abV2xjFOBMyKDAKR-BSDc6otYBXCZ6xIc2fc83oKwxl_cj4643a7f9gatbpeZ9Rrd_vDgec6W2d80G4Nu4ft_nA06vYGnUG_0_nsOnfq3M5hq9XveP1Otz9qtYaDkevgImdLCC5zIqQQKH-uf85Sv2p9_h-20yTv):
 
-```mermaid
+```
 flowchart TD
     A["Más usuarios<br/>100 → 1k → 10k"]
     B["Un servidor solo<br/>empieza a sufrir"]
@@ -80,7 +80,7 @@ flowchart TD
     OrdersSvc --> StorageFS
     OrdersSvc --> StorageObj
 
-    subgraph ScalingDB["Escalado de base de datos"]
+    subgraph ScalingDB["Escalado de base de datos<br>PostgreSQL"]
         ReadReplicas["Réplicas DB<br/>más lecturas"]
         Sharding["Particiones<br/>sharding"]
     end
@@ -128,37 +128,21 @@ flowchart TD
     class Async groupAsync;
     class Data groupData;
     class ScalingDB groupScaling;
+
+    subgraph Ceph["Ceph: Storage infinito<br/>NFS, CephFS, Obj Storage"]
+        OSD1["OSD 1"]
+        OSD2["OSD 2"]
+        OSDn["OSD n"]
+    end
+
+    ScalingDB --> Ceph
+
+    classDef groupStorage fill:#aaf2ff,stroke:#911ed6,color:#1faa1f,stroke-width:1px;
+    class Ceph groupStorage;
+
+    Data --> Ceph
+
 ```
-
-> Monolito: una aplicación monolítica hace referencia a un software en el que la capa de interfaz de usuario, de lógica de negocios y de acceso a datos están combinadas en un mismo programa y sobre una misma plataforma. Se programan fácil (ejemplo Rails, Django, Spring Boot, Laravel, Genexus, ASP.NET Core, etc).
-> Pero si una sección se demora (ejemplo: el módulo Reportes, que lee **todas las tablas**), el sistema entero, que está atendiendo también a otros usuarios, **se demora también**. Se soluciona agregando mas RAM, disco y CPU. Pero en un punto, *ya no habrá un servidor físico más grande donde meterlo*.
-
-Los monolitos están bien si estamos absolutamente seguros que nuestra aplicación nunca tendrá que servir a más de 500 usuarios al mismo tiempo.
-
-Pero si sabemos que luego vendrán más usuarios, conviene desde el principio desagregar en microservicios.
-
-La clave se encuentra en poner varios servers. Cada servidor debería enlazarse a un cluster rápidamente, y destruirse si no hacen falta. Cada vez que arranquen, deben descargarse una copia de la aplicación (Frontend o alguna parte del Backend).
-
-Las copias de la misma aplicación deben ser stateless: cualquier servidor debe poder atender cualquier request.
-
-- La sesión (cookies) y los datos compartidos se guardan en sistemas comunes: Filesystem u Object Storage. Los servidores deben poder buscar rápidamente las sesiones en Redis, y el resto de los datos en una base de datos.
-
-Después aparecen otras piezas importantes: load balancers, cache, mensajería, réplicas, queues y particiones.
-
-- El servicio de mensajería permitirá desacoplar tareas pesadas o lentas del request principal. El backend responde rápido al usuario y delega el trabajo a una cola. Luego, workers independientes consumen esos mensajes y procesan las tareas en segundo plano. Los microservicios de backend retiran los mensajes a medida que van pudiendo procesarlos.
-
-Un fuerte de los Monoliticos es que sus ORM son súper fáciles de usar. En este caso no convienen. En su lugar se debe definir contratos claros entre servicios: APIs HTTP para consultas directas y eventos JSON para comunicación asíncrona. Cada microservicio mantiene su propio ORM y solo comparte DTOs (Data Transfer Object), pequeños Json con el dato que necesita.
-
-Ejemplo:
-
-```json
-{
-    name: adrian, 
-    id: 3, 
-    email: tal@server.com 
-}
-```
-
 De esta forma, el servicio Billing, con solo tener el id de un usuario, le consulta al servicio Users por los demás detalles.
 
 O si queremos que Billing no esté preguntando todo el tiempo, se guarda temporalmente los datos del usuario, **en su propia base** - así resolvemos que no haya solo una base gigante con **todas las tablas**, y que esa capa también escale horizontalmente). Si el servicio Users actualiza los datos del usuario, manda un evento a la cola de mensajes tipo "UserFulanoUpdated", así los otros "micro servicios" se enteran y actualizan sus "micro bases".
