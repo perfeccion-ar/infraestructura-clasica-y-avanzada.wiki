@@ -947,6 +947,15 @@ Excelente! ahora ya podemos acceder por la ip externa :8888 a un bonito generado
 <img src="https://github.com/user-attachments/assets/23d4fb04-33b5-491d-af64-2647de5ca0e3" width="50%">
 </div>
 
+## Exponer la GPU al container container
+
+Al menos en Nvidia, tras haber instalado CUDA, corra 
+
+    lxc config device add marcelin-container gpu gpu
+    lxc config set marcelin-container nvidia.runtime=true
+
+Luego corra `nvidia-smi` adentro del container para verificar que tiene acceso al driver.
+
 ## Consumo: cual de mis containers consume más?
 
 Pruebe este comando: `systemd-cgtop`
