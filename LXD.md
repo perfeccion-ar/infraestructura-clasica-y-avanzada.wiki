@@ -300,15 +300,26 @@ systemctl restart snap.lxd.daemon.service (raramente necesario, se demora varios
 lxc start adrian01-vm
 ```
 
-Lo mismo si mas tarde necesita aumentar la memoria
+Lo mismo si mas tarde necesita aumentar la memoria de la VM (funciona también para containers)
 
 ```shell
 lxc stop adrian01-vm
 lxc config set adrian01-vm limits.memory 4GiB
+```
+
+Chequear
+
+```shell
+lxc config show adrian01-vm | grep limits.memory
+```
+
+Iniciar nuevamente:
+
+```shell
 lxc start adrian01-vm
 ```
 
-Si necesita ajustar mas valores, como por ejemplo deshabilitar swap para un nodo Kubernetes, quitar todos los limites de memoria de la instancia VM como si fuera un container, etc, acuda a estos ejemplos
+Si necesita ajustar más valores, como por ejemplo deshabilitar swap para un nodo Kubernetes, quitar todos los límites de memoria de la instancia VM como si fuera un container, etc, acuda a estos ejemplos
 
 - https://ubuntu.com/blog/lxd-2-0-resource-control-412
 - Y a esta lista de parámetros https://documentation.ubuntu.com/lxd/en/latest/reference/instance_options/
