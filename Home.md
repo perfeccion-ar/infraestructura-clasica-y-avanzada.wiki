@@ -7,7 +7,7 @@ Grupo gratuito de estudio- solicitar ingreso a sergio@eim.esc.edu.ar o a j.tassi
 [Sergio Alonso](https://www.linkedin.com/in/alonsosergio/) y [Javier Tassi](https://www.linkedin.com/in/javier-alberto-tassi-5b953529/). Llevamos un buen tiempo trabajando en el mercado, y en ratos libres donamos horas de enseñanza. Aceptamos juniors hacia principio de cada año. 
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/d9b58e28-8dab-4153-a3c6-057a12fb6769" width="50%">
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/2a7a5cae-c1be-46ae-a705-f50932ba71d8" />
 </div>
 
 
