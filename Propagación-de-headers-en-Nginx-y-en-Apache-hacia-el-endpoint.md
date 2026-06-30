@@ -53,25 +53,25 @@ Ejemplo en el server Proxmox de mis alumnos:
 
 Qué hace: Le dice al servidor de destino cuál fue el dominio original que el usuario escribió en su navegador (ej. www.tusitio.com).
 
-Por qué es importante: Sin esto, el servidor interno podría ver su propia IP o nombre interno (como localhost:8080) en lugar del dominio real, lo que rompería los enlaces o redirecciones dentro de la aplicación. Es muy importante en Ingress y en ciertos CMS.
+Sin esto, el servidor interno podría ver su propia IP o nombre interno (como localhost:8080) en lugar del dominio real, lo que rompería los enlaces o redirecciones dentro de la aplicación. Es muy importante en Ingress y en ciertos CMS.
 
 2. `proxy_set_header X-Real-IP $remote_addr;`
 
 Qué hace: Envía la dirección IP real del usuario en una cabecera llamada X-Real-IP.
 
-Por qué es importante: Si no se usa esto, la aplicación en el server Endpoint pensará que todas las visitas vienen de la IP de Nginx. Esto es crítico para inspeccionar **registros de seguridad (logs)** o para **bloquear usuarios por IP** - en mi caso, cuando escribo reglas WAF para fail2ban.
+Si no se usa esto, la aplicación en el server Endpoint pensará que todas las visitas vienen de la IP de Nginx. Esto es crítico para inspeccionar **registros de seguridad (logs)** o para **bloquear usuarios por IP** - en mi caso, cuando escribo reglas WAF para fail2ban.
 
 3. `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`
 
 Qué hace: Esta es una lista de IPs. Si el usuario ya pasó por otros proxies antes de llegar al Nginx de borde, esta directiva añade la IP del usuario a esa lista existente.
 
-Por qué es importante: Es el estándar de la industria para rastrear el origen de una petición a través de múltiples saltos de red.
+De paso, es el estándar de la industria para rastrear el origen de una petición a través de múltiples saltos de red.
 
 4. `proxy_set_header X-forwarded-proto $scheme;`
 
 Qué hace: Indica si el usuario original entró por HTTP o HTTPS.
 
-Por qué es importante: el servidor de aplicaciones (Node, Django, etc.) necesita saber esto para generar URLs correctas o para obligar al usuario a usar una conexión segura.
+El servidor de aplicaciones (Node, Django, etc.) necesita saber esto para generar URLs correctas o para obligar al usuario a usar una conexión segura.
 
 Este fue concretamente el caso del Ingress que publicamos [en el Microk8s](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Microk8s) que tenemos en nuestro [server Proxmox casero](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik) - Ver repo del Microk8s en en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/tree/main
 
