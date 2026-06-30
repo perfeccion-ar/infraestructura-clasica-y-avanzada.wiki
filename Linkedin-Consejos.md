@@ -2,7 +2,7 @@ Ej de perfil: https://www.linkedin.com/in/alonsosergio/
 
 - En Experiencia, no incluir trabajos anteriores que no tengan que ver estrictamente con el objetivo que se busca (ej: no poner atención al público si buscan ser programadores)
   - La única excepción son **Trabajos Voluntarios**
-  - Si se encuentra en este grupo de aprendizaje de Perfeccion.Ar, y ha sido asignado a alguna tarea (ej: automatización de algo, creación de Wordpress en el server) puede señalarlo como una referencia de trabajo.
+  - Si se encuentra en este grupo de aprendizaje de Perfeccion.Ar, y ha sido asignado a alguna tarea (ej: automatización de algo, creación de Wordpress en el server) puede señalarlo como una referencia de trabajo. Ej: el [Proyecto de Escalamiento Horizontal](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Arquitectura:-Proyecto-con-Escalamiento-Horizontal)
   - Señale pequeños trabajos freelance que haya hecho, incluso gratis, realizados en Upwork, trabajofreelance.com.ar, etc.
   - Si ha dado clases en superprof.com.ar, linkee su perfil - https://www.superprof.com.ar
 - Amplíe red y pida **Referencias** en Linkedin a todos sus conocidos. El texto de las Referencias, en lo posible que se lo escriban en ingles. En tal sentido, ir a toda Meetup que se haga en el área. En Mendoza ver en Meetup.com, Underc0de, y /var/mdz)
