@@ -12,13 +12,14 @@ Ej de perfil: https://www.linkedin.com/in/alonsosergio/
 <img src="https://github.com/user-attachments/assets/a0f54f53-6bb1-4419-ac67-adbd7b91fe7b" width="70%">
 </div>
 
-- Publique cada tanto algún pequeño logro
+- Publique cada tanto algún pequeño logro. Que no sean posteos tan obvios *he asistido al congreso de Tupperware con mi mama y me he puesto al tanto de las nuevas tendencias* - sino piezas de información útil: *encontré como resolver este caso raro, vean si les sirve cómo lo resolví*.
 - Construya algún servicio (ej: no hay SaaS para abogados!). Pida un container en este grupo Perfeccion.ar / Fundación Islas Malvinas y deployelo. Luego linkeelo en su Linkedin.
 - Si ese proyecto además tiene código fuente en Github/Gitlab, también linkeelo en Linkedin. De hecho, su perfil en esos sitios debería estar siempre actualizado, y en sus proyectos deberían haber commits recientes. Si puede además forkear otros proyectos y hacer pull request al proyecto original con mejoras y traducciones a español, puede lograr de captar el interés de muchos líderes técnicos.
-- Ponga en Conocimientos y Aptitudes toda tecnología que haya manejado (PHP, Linux, Python, etc) - si no tiene conocimientos sobre ello, hágase un curso en Coursera o en Udemy, o baje uno gratis de aquí: https://docs.google.com/spreadsheets/d/1un-Jo4EVRuHfT5yEM3H2yHTCgZjVh2IR3s9C1E5iDT8/edit#gid=0
+- Ponga en Conocimientos y Aptitudes toda tecnología que haya manejado (PHP, Linux, Python, etc) - si no tiene conocimientos sobre ello, hágase un curso en Coursera o en Udemy, o baje uno gratis de aquí: https://docs.google.com/spreadsheets/d/1un-Jo4EVRuHfT5yEM3H2yHTCgZjVh2IR3s9C1E5iDT8/edit#gid=0 (busque uno actualizado)
 - En Destacado, o en Proyecto, ponga todo enlace hacia proyecto Github/Gitlab donde esté colaborando. Lo mismo notas en blogs, vídeos o galerías de vídeos que haya subido a Youtube. Aproveche para capitalizar allí toda documentación técnica en la que se haya esmerado en escribir.
 - Los exámenes de certificación son caros (ej: Linux, Gcloud, Azure, AWS, etc), pero son un pasaporte seguro a un buen empleo.
 - No publique estupideces en otras redes sociales. En RRHH, aunque no lo admitan, siempre miran ahí para tener una idea de la salud mental y de las habilidades sociales del candidato.
+- No use direcciones @hotmail.com, bajo pena de delatar su edad y falta de conocimiento en el uso de offices online (Google Drive, Microsoft 365)
 - Si no tiene CV con empleos anteriores, siempre habrá gente que quiera contratarlo. La palabra Voluntariado en Google, por ejemplo, puede lograr milagros al cabo de unos meses: https://www.volunteerworld.com/es/volunteer-abroad/argentina
   - Ejemplo: https://www.volunteerworld.com/en/volunteer-program/marketing-and-media-assistant-in-spain-bilbao
 
