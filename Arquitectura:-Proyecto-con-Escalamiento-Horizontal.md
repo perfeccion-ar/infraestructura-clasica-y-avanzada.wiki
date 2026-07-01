@@ -10,7 +10,9 @@ El típico caso cuando un Monolito no puede seguir escalando
 
 > ¿Son los frameworks malos? No. Pero los programadores tienden a arrancar sin Arquitecto. Ni siquiera dividen en servicios, donde cada servicio podría tener su base de datos, manteniendo la integridad mediante contratos, mensajes, domain-driven, etc.
 
-Hasta que se llega al límite:
+Los monolitos están bien si estamos absolutamente seguros que nuestra aplicación nunca tendrá que servir a más de 500 usuarios al mismo tiempo. Además, tienen muy buenas capas de seguridad, protecciones, buenas prácticas, ORM propio...
+
+... hasta que se llega al límite:
 
 - No conseguimos servidores más potentes
 - Incluso teniendo servidores super poderosos e incluso poniéndolos en cluster, cada copia del programa en cada servidor, como hace "todo", cuando un usuario pide "una" tarea, y esa se demora, se demora el sistema completo, y el nodo, el servidor, se queda sin responder a los demás usuarios que van entrando a solicitar más cosas, hasta no terminar con el primer usuario. Lo mismo la base de datos: un solo deadlock, y todos los nodos se quedan esperando, hasta que por exceso de cola el sistema completo colapsa.
@@ -154,13 +156,6 @@ flowchart TD
 
     Data --> Ceph
 ```
-
-> Monolito: una aplicación monolítica hace referencia a un software en el que la capa de interfaz de usuario, de lógica de negocios y de acceso a datos están combinadas en un mismo programa y sobre una misma plataforma. Se programan fácil (ejemplo Rails, Django, Spring Boot, Laravel, Genexus, ASP.NET Core, etc).
-> Pero si una sección se demora (ejemplo: el módulo Reportes, que lee **todas las tablas**), el sistema entero, que está atendiendo también a otros usuarios, **se demora también**. Se soluciona agregando mas RAM, disco y CPU. Pero en un punto, *ya no habrá un servidor físico más grande donde meterlo*.
-
-Los monolitos están bien si estamos absolutamente seguros que nuestra aplicación nunca tendrá que servir a más de 500 usuarios al mismo tiempo.
-
-Pero si sabemos que luego vendrán más usuarios, conviene desde el principio desagregar en microservicios.
 
 La clave se encuentra en poner varios servers. Cada servidor debería enlazarse a un cluster rápidamente, y destruirse si no hacen falta. Cada vez que arranquen, deben descargarse una copia de la aplicación (Frontend o alguna parte del Backend).
 
