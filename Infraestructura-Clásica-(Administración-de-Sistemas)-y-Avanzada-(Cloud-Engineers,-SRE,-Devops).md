@@ -191,6 +191,151 @@ Cada receta de cocina ("docker-compose.yml") irá a este repositorio. Lo mismo l
   - [Material de apoyo extra](https://onedrive.live.com/?id=A72E8B952EF4E78A%2125888&cid=A72E8B952EF4E78A) - by @j.tassi
   - Para docker-compose, SSL, y hosteo de servicios simples, un buen resúmen del Peladonerd: https://www.youtube.com/watch?v=FPzKyWNRWiU&t=425s
 
+### Arquitectura
+
+Ya podemos pensar en escalar.
+
+Tras unas nociones de Arquitectura (ver https://roadmap.sh/software-design-architecture) podemos pensar en lanzarnos a un proyecto a gran escala, tal que nos granjee el respeto de los recruiters (ver https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Arquitectura:-Proyecto-con-Escalamiento-Horizontal)
+
+```mermaid
+flowchart TD
+    A["Más usuarios<br/>100 → 1k → 10k"]
+    B["Un servidor solo<br/>empieza a sufrir"]
+
+    C["Escalar vertical<br/>más CPU / RAM / I/O<br/><br/>simple, pero limitado"]
+    CBASE1["Base de datos"]
+    CBASE2["Base de datos secundaria, RO"]
+
+    C --> CBASE1
+    C --> CBASE2
+    CBASE1 --> CBASE2
+
+    D["Escalar horizontal<br/>más servidores<br/><br/>escala mejor"]
+
+    E["Necesitás repartir<br/>tráfico entre nodos"]
+    LB["Load Balancer"]
+
+    A --> B
+    B --> C
+    B --> D
+    D --> E
+    E --> LB
+
+    subgraph Edge["Entrada a la aplicación"]
+        Frontend["App Frontend<br/>stateless"]
+        APIGW["API Gateway / BFF<br/>coordina llamadas"]
+    end
+
+    LB --> Frontend
+    Frontend --> APIGW
+
+    subgraph Services["Microservicios"]
+        UsersSvc["Users Service<br/>ORM propio"]
+        OrdersSvc["Orders Service<br/>ORM propio"]
+        BillingSvc["Billing Service<br/>ORM propio"]
+    end
+
+    APIGW --> UsersSvc
+    APIGW --> OrdersSvc
+    APIGW --> BillingSvc
+
+    Contracts["Contratos entre servicios<br/>APIs + Eventos<br/>formatos acordados y DTOs"]
+
+    Services -.-> Contracts
+
+    subgraph Async["Charla asíncrona entre microservicios"]
+        Q["Message Queue<br/>eventos y tareas async"]
+        Workers["Workers<br/>procesos asíncronos<br/>stateless"]
+    end
+
+    Services --> Q
+    Q --> Services
+    Q --> Workers
+
+    subgraph Data["Datos compartidos y persistencia"]
+        Redis["Redis / cache<br/>sesiones / datos rápidos"]
+
+        UsersDB["DB Users<br/>datos durables"]
+        OrdersDB["DB Orders<br/>datos durables"]
+        BillingDB["DB Billing<br/>datos durables"]
+
+        StorageFS["Storage externo<br/>(Filesystem, NFS)<br/>archivos / media"]
+        StorageObj["Object Storage<br/>S3 / GCS / MinIO<br/>archivos / media"]
+    end
+
+    UsersSvc --> UsersDB
+    OrdersSvc --> OrdersDB
+    BillingSvc --> BillingDB
+
+    Services --> Redis
+    OrdersSvc --> StorageFS
+    OrdersSvc --> StorageObj
+
+    subgraph ScalingDB["Escalado de base de datos<br>PostgreSQL"]
+        ReadReplicas["Réplicas DB<br/>más lecturas"]
+        Sharding["Particiones<br/>sharding"]
+    end
+
+    UsersDB --> ReadReplicas
+    OrdersDB --> ReadReplicas
+    BillingDB --> ReadReplicas
+    ReadReplicas --> Sharding
+
+    OBS["Observabilidad<br/>logs / métricas / trazas<br/>alertas / dashboards <br>Stack Grafana y Prometheus"]
+
+    Edge -.-> OBS
+    Services -.-> OBS
+    Async -.-> OBS
+    Data -.-> OBS
+
+    classDef intro fill:#f7e8b4,stroke:#8a6f2a,color:#1f1f1f,stroke-width:1.5px;
+    classDef edge fill:#dbeafe,stroke:#3b5f8a,color:#1f1f1f,stroke-width:1.5px;
+    classDef service fill:#d9ead3,stroke:#4f7f45,color:#1f1f1f,stroke-width:1.5px;
+    classDef contract fill:#f6d7a7,stroke:#9a6a1f,color:#1f1f1f,stroke-width:1.5px;
+    classDef async fill:#eadcf8,stroke:#7b5aa6,color:#1f1f1f,stroke-width:1.5px;
+    classDef data fill:#f4cccc,stroke:#9a4f3f,color:#1f1f1f,stroke-width:1.5px;
+    classDef scaling fill:#d9e2f3,stroke:#536f9c,color:#1f1f1f,stroke-width:1.5px;
+    classDef observability fill:#eeeeee,stroke:#666666,color:#1f1f1f,stroke-width:1.5px;
+
+    classDef groupEdge fill:#eef6ff,stroke:#8bb7df,color:#1f1f1f,stroke-width:1px;
+    classDef groupServices fill:#eef7ea,stroke:#9fcf98,color:#1f1f1f,stroke-width:1px;
+    classDef groupAsync fill:#f6efff,stroke:#b79ad8,color:#1f1f1f,stroke-width:1px;
+    classDef groupData fill:#fff1e6,stroke:#d6a06b,color:#1f1f1f,stroke-width:1px;
+    classDef groupScaling fill:#eef2ff,stroke:#9aaed6,color:#1f1f1f,stroke-width:1px;
+
+    linkStyle default stroke:#111111,stroke-width:1.5px;
+
+    class A,B,C,CBASE1,CBASE2,D,E,LB intro;
+    class Frontend,APIGW edge;
+    class UsersSvc,OrdersSvc,BillingSvc service;
+    class Contracts contract;
+    class Q,Workers async;
+    class Redis,UsersDB,OrdersDB,BillingDB,StorageFS,StorageObj data;
+    class ReadReplicas,Sharding scaling;
+    class OBS observability;
+
+    class Edge groupEdge;
+    class Services groupServices;
+    class Async groupAsync;
+    class Data groupData;
+    class ScalingDB groupScaling;
+
+    subgraph Ceph["Ceph: Storage infinito: NFS, CephFS, Obj Storage"]
+        direction LR
+        OSD1["OSD 1"] ~~~ OSD2["OSD 2"] ~~~ OSDn["OSD n"]
+    end
+
+    ScalingDB --> Ceph
+
+    classDef groupStorage fill:#aaaaaa,stroke:#911ed6,color:#000000,stroke-width:1px;
+    class Ceph groupStorage;
+
+    Data --> Ceph
+```
+
+Para ello necesitaremos de varias herramientas más:
+
+
 ### Docker Swarm Prod, cluster chicos
 
 - Clonar la VM, armar un clustercito Swarm en Debian
