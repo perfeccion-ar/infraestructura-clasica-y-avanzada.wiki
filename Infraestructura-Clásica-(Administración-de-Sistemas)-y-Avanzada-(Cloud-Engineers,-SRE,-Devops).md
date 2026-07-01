@@ -333,8 +333,6 @@ flowchart TD
     Data --> Ceph
 ```
 
-<img width="498" height="206" alt="matrix-guns" src="https://tenor.com/view/matrix-guns-gif-13573434" />
-
 Para ello necesitaremos de varias herramientas más:
 
 
