@@ -1,8 +1,20 @@
-Propuesta para aprender Arquitectura de Software
+Propuesta para aprender [Arquitectura de Software](https://roadmap.sh/software-design-architecture)
 
 Caso de estudio: sistema que necesita escalar a muchos miles de usuarios 
 
-Problema que resuelve: cuando un Monolito no puede seguir escalando (ej: no conseguimos servidores más potentes), y hay que desarmar en Microservicios.
+Problema que resuelve: 
+
+El típico caso cuando un Monolito no puede seguir escalando
+
+> Antes, ¿qué es un monolito? normalmente, es un programa que hace todo: control de usuarios, facturación, inventario, reportes, etc. Están construidos con algún framework como Rails, Django, Laravel, Spring, Genexus, que si bien son magníficos para desarrollar rápido, la gente que desarrolla en ellos tienden a poner todas las funciones en un misma instancia. Todo el MVC en un solo lugar.
+> ¿Son los frameworks malos? No. Pero los programadores tienden a arrancar sin Arquitecto. Ni siquiera dividen en servicios, donde cada servicio podría tener su base de datos, manteniendo la integridad mediante contratos, mensajes, domain-driven, etc.
+
+Hasta que se llega al límite:
+
+- No conseguimos servidores más potentes
+- Incluso teniendo servidores super poderosos e incluso poniéndolos en cluster, cada copia del programa en cada servidor, como hace "todo", cuando un un usuario pide "una" tarea, y esa se demora, se demora el sistema completo, y el nodo, el servidor, se queda sin responder a los demás usuarios que van entrando a solicitar más cosas, hasta no terminar con el primer usuario. Lo mismo la base de datos: un solo deadlock, y todos los nodos se quedan esperando, hasta que por exceso de cola el sistema completo colapsa.
+
+Allí es cuando un Arquitecto señalará: "hay que desarmar en Microservicios".
 
 [Gráfico mermaid](https://mermaid.live/edit#pako:eNqdWE1u2zgUvgqhbmYwSmI5tvzTQQHbcoIASZ3ELQrMZBaURNlsZFEg5bRO0S57gLlBl13Mao6Qm8xJ5pEUKcnOT1MlsMhHvo_v_9H-5EQsJs7QSVL2IVpiXqA3wVWG4Bn9eeWc3X0TaC3WmFMmfg_5wSuv1UL_ff0bedf61bq-cv7SDGNgeJshQfgNjRlHgqVM8ZBVTsktRhiJdcIpVxyaZwI8UxHhFHN0Q3hBYah4VvLkyflbdIAuR2fweXIwUwvqQ9BVnhIX5YQzlNIVLXDMrCCT8Wg-9QB5jAVBMfzjgonmcnt7GeSO1lkMmmIXXc7qMqK9vVcl6A6lXT-yQdYLQU3BJeP0lmVFXUVjLSIq7Yjaj1bkPavbagpQr0lEBC0kJyc5uItyxVLwu28JjRgiWcEJylhcU_hUeuaU4RiNATeLSB11pIQely7UGtQnZTQEajItJVGT07HBEOtwwXG-RNN4QaTCIASOpcNBDZyn4NWI3v2bWYnkc8TBFCSLYf8oz-1U-7fABUmJEA2O0fnJ8Tu5_fwEHcOGD3gDgTE-OlI8EWM8phmcmeIVnF7xAqqR9FQrZQ7TRDNTS-qQHcXm0k1gepkTNOJMuS2irCngWyCL-U0kE0EODZuSb3Z5hnLOcsoaPDMeWyY9_hGuMU1Tmi00Wzl5iq9mBqWkUteIvE23Ym0vVCfb_GDS3VEhjaPHMp10IFo7KaEARaDf0PQGFktSwvhK7ccRuA-yWKANCt7MRC1EjfHR3r6MTnPcjpNGYpNJe0ygjsnAE3f_ZOArCAktzOphz11Ix0K84QVBF2uy1kYkWlCQqMCcYBBSntBgfMf4NRgK2MuRYgTLg7xSKyNDqe5uYNe8UukJal5o2oWamJU6rTxvxwoBLjCIEyirRmylqoS2K5RLQQWEekRxQ4tLElOpg3pDTkG-LrUJBJQblhFJ1GUSCk1OTXXZCv1AFppgrCeKXfPEa45D0PqewDcsevYUTxl8hqmcPsRV8c0LxsG1R3PgK8eIfCwIz3SH-uWIAtMGTLNy0euj-a-Kinm0pDdM6r4CwzRNVsLMwvcyccP3JCoMTTHPD4HteDKHzzOancweR6xFgcnIKj2DsjrbnKxlqFmr0rKepcH43thSbr4P09rpkUXQdbc8QsMyftHdLmays4b1DgsWeHXORLHgZH5xuhV_OL4kqlGoMLz7rscoGFetMgUTg3ubETGHXIeqvwCucxnokYpWHbrl0oNGDsalNarD63o_uGyN-8B6naItZyQpT5-N5ypoZC3CIU0pFD4lcsoWKjbuvhdccR8gqHW3WCuEU7ghYZ2KYhkyABVIWnVe4OgaHXOcYCh2G3TO2YoUS7Ku54HszbqCwvH3FVZLVnV0iyarSo2kiVGKhQhIgijUV4YSsMvwRdIj_bDjCqBck-GLPvaTNnYjuAzy4QsvkX_l4t4HGhfLobffzT--3EIkUloNGIcEJ8QCHobdpP98QF33LeYAfHRoMTtJL-l0n40Zla3IaO7HPdyzoAPsY4B5LqjqMSUiCBklfYvYC7sY-89GjKXvShE7ETw1ETvJ4fNFFDrdK1u2k8qW3UM_GUTPxmRVNhQbo756LLKvnh9B3sJecLbOp1VEEZL4SVKFaBj24setsCuvwrQJZHF7BFfWTaJk0P8Z3FEtBhKfJDVhw94Axz8FGtTCIEk84lvM2MctP_wpAzQiAfRv10QdYExi_2lYDQw41_Nik8qGkeB1WiCD46nnSU-jkTt2J67-KqZfbTdwpy5c-lWBqmtgL_2uvtrKetNYN23YtU3QrfXYspo0OOzF1NaFxvKFW97YdIY31lRDdsum5Jr249pG49rG7FZdWOX1FkzVeFzTdEy2NnZCEW9m3JYpVbLYtGmw2phvZEBjiw7fKpIbiyoMbUA2oc01ohFcL3euGxOSL-U9H15Dcy0BFyc0owUbygucq_bItzRUuaVxcYgph_sE3BbQ6WXtUjoP5A8H8EIebEdfvnyRtHZJa9doWUnL7r3KW03UF2qQ5f6iZITX-YPVU-WP59Xyp6WeR9NSHdQAtrbT_buUxXGdBaexMyz4mrjOisB3MDl1PsnNVw5cHVZgrSEMy1y8cq6yz8CW4-wPxlaGE05aLJ1hglMBs3UOEUkCisFL1RawCuETts4KZ9gZKAhn-Mn56Az73n6_0-90O57vd712x3U2znDvsLvf9Qd9r9MbeN3WoNP77Dq36szWfr_f7_n9zqDjtQdevwVoeF2wOYSYOQ4SCTQ_0z9qqd-2Pv8P18co1Q):
 
