@@ -1,3 +1,5 @@
+> Relacionado: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Como-conseguir-trabajo-en-escuelas-de-Mendoza
+
 Ej de perfil: https://www.linkedin.com/in/alonsosergio/
 
 - En Experiencia, no incluir trabajos anteriores que no tengan que ver estrictamente con el objetivo que se busca (ej: no poner atención al público si buscan ser programadores)
