@@ -1,3 +1,5 @@
+> Relacionado: [Consejos para Linkedin](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Linkedin-Consejos)
+
 # 📝 Guía Tutorial para Docentes Técnicos en Escuelas de Mendoza
 
 Nahuel Palacio
