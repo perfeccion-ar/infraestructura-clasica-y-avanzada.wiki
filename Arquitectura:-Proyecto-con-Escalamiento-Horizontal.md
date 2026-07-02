@@ -228,4 +228,5 @@ https://grafana.com/grafana/dashboards/315-kubernetes-cluster-monitoring-via-pro
 
 <img  alt="image" src="https://github.com/user-attachments/assets/f4534ba9-40e0-4190-88a8-90687c2199d6" />
 
+<img  alt="image" src="https://github.com/user-attachments/assets/68726dc7-f32e-425e-8245-3271703370e1" />
 
