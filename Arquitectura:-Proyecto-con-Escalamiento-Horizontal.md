@@ -19,7 +19,7 @@ Los monolitos están bien si estamos absolutamente seguros que nuestra aplicaci�
 
 Allí es cuando un Arquitecto señalará: "hay que desarmar en Microservicios".
 
-[Gráfico mermaid propuesto](https://mermaid.live/edit#pako:eNqdGMtu3DbwVwjl0qKy49WutY8UAfZhp0bt-LEJCrTugZKoXcaSKJCSk02QHPsB_YMee-ipn-A_6Zd0SEoUuV4ncWRjJc5whvOekT54MUuIN_HSjL2N15hX6NXiukBwTX-79s7u_hKoFjXmlIkfI_70ee_gAP33x5-od6NvBzfX3u-aYAYErwskCL-lCeNIsIwpGpKXlLzHCCNRp5xyRaFp5kBzJGKcYY5uCa8oPCqaXJ48v3iNnqKr6Rn8njw9Vwj1I2heZsRHJeEMZTSnFU6YEWQ-my6PesB5hgVBCfzjigkXHWyjQe64LhLQFPvo6tyWEe3tPW-Y3oME9pEOWCMWloJrxul7VlS2iq21iOi0I2o_yskbZtvqCFi9JDERtJKUnJTgLsoVScXv_kppzBApKk5QwRJL4VPpmVOGEzQDvkVMbK5TJfSscaHWwF400bBQi6NGErU4nbU8RB2tOC7X6ChZEakwCIET6XBQA5cZeDWmd_8WRiJ5HXMwBSkS2D8tS7PU_q1wRTIipA7o06dPaHpx8uIXufPiBL0A3Fu8gZiYHR-r7TFjPKEFHJfhHA7uVAeGrZCnWp_2HA28p8FS-gNsLIOfxpwp_8TUsqa8XgNYLG9jGfHysSVT0pxfnaGSs5Iyh-acJ4ZIP38N1UlxCy5lfKMJzfJLtJbiRref64jwglRKu27hnCc92K1aa3SQKV-xuQxq_bDrPI1Be_v7MmIMPwfcMdbIOMNCWAJaj3OJemZtW5B0G41SmmWTJ1hdvqg4uyGTJ4N0mA4O_RjqEJ88SdXVIPfe0qRaT3r7h-W7Z1KIRkYZZipMWg9vw40XtxG2o0zlYDIR4kraWz_LQqNT1ASW8iDwEegHdKR4aFDKeK724xiiG-qbQBu0eHUurORtzQhWlXnbHnfP81OxKWT4zKHCy5QUd_8UENyQMVqY_OFQv5SZAJmIVwRd1qTWEUe0oCBRhTnBIKQ8wSH8hfEbMBWQN0-KEMIU5JVatTI06topfy-kOj1BzUsNu1QLN0I1rDnvnhUWuMIgzkJZNWa5qp_artBIBBVQF2KKHS2uSEKlDuoOJQcq2VqbQEAhZgWRQN1AoASXtK27W7ViIUvwYqYXilzTJDXHUbaVgzrGWhK9-hKNCb-WzAAeorSyHLaBe4-XQNk8I_KuggTT_fu7YwpEGzBP7qOXx8vvFRTzeE1vmdQ_B-O4ZmvYnEdvZLWL3pC4amGKeNkHshfzJfye0eLk_PMcrUho87JL0kXTu0xmWnna4uzkdLN1MdsZY8rdu_gaW30GCfre7yvQ0mmxUt7R80DC5OwR2TMIWOH5BRPVipPl5elWHOLkiqhWqsLx7m_9jBazbpjIwMzgYjcylpDz0BxXQHUhAz5WUatDuEE9aOjFrLFGd7it94Noy7wP7LAh2natLM3557OlCh1ZlXBEMwolUAmdsZWKkLu_K66onyKoeu-xVglnMEVinZRiHTFgKpC067LC8Q16wXGKoext0AVnOanWpLazQXYrXUvh-F0l1oBVRd2CyfpigbZaFoVKy5pGlQ7JKBqYRjXCYRrgtlH1Uvm3u1E5HImUVjNMIoJTYhj2o8N09HiGugMYnmPwUf-BbvrVPOOmKbWah8kQDw3TMQ4xsHksU9VtGo4gZJyODMdhdIhx-GiOifRdI-IghssScZD2Hy-i0Anf2TJIO1se9sN0HD-aJ-uyodq06qvLcA7V9TWct3ivOKvLoy6iCElDMy5BiEbRMPm8Fe7Lq3iaBDJ8h6Sb0cZpnI5H38J3asVAGpLUEjYajnHyTUwXVhikaY-EhmcS4oMw-iYDOJEA-geWqGOMSRJ-ma1mDHxultUmky0jxXVWoZZPT11f9DSa-jN_7uvXVX0L_IV_5MPbkSpQtgbmXcnXY66sNw6-bca-aYO-02mbeuLQmCHVVAYHfek305vOcQenmrLfNCa_bUG-1Wx80579rher3N5i1DUfv208bcY6O6GQu1m3ZU6VMCZ1HFIT904WOFt0CHfR7CBVKJqgdFm3w4QTYM_uDR1zUq7l1A-3STucgJtTWtCKTeQo56s98u4Oaeg78maCBEWvSF4yJLCcK-B9HoY1yr535ouEciCEoQKdXlkz7HIhv8DADfXal3hYBA0ssGBFAyt2Tv5GVfVlAoTdXblauXe-CI57PSvJDtT12dxVBzmMjXGbbyNYSJX1R6TK-bbRoPQg4L6eOCjp1V0UrcJuoLV7mvvOl2Ib1xjC0fVxb8RqyklycLiQX3PkJyr52u9CjNZbcPAWuvaquiAZWi5_uvb0VyYtoOd7K04Tb1LxmvheTuBFVy69D5IXkK1JTq69CTw2Ze7auy4-AlmJi18Zy1tK8M9q7U1SnAlY1SUkOllQDMHfbYFYInzO6qLyJuG4r3h4kw_eO28yGO-PDsN-cBiEvWFv0AtC39t4k71gFOz3h73-KBiNgn4vHHz0vffq2N5-fxwORgfBQRAOB6PwcOh7uK7YEpK3PRGKFITMmf6sqr6ufvwfmwwALQ):
+[Gráfico mermaid propuesto](https://mermaid.live/edit#pako:eNqdWM1y27YWfhUMs2mntC3REmUpmcxIop16atc_SqYzrbuASFBCTBIcgHSiZJLlfYD7Bl12cVf3EfwmfZIeACQIyHISh8lYxAHOh_N_QHz0YpYQb-KlGXsXrzGv0OvopkDwTP-48c7v_xKoFjXmlIkXS37wst_roX_-81_Uv9U_vdsb70_NMAOGNwUShN_RhHEkWMYUD8lLSj5ghJGoU0654tA8c-A5FjHOMEd3hFcUXhVPLneeX75BB-h6eg5_Tw8u1IT6I2heZsRHJeEMZTSnFU6YEWQ-my6O-4A8w4KgBP7jigl3OtieBrnjukhAU-yj6wtbRrS397IBfUAJ7C0dsp6IYJ8XMSkqwl-2iq4Zpx9YUdmqtlYjotOSqPUoJ2-ZbbNjC_JXEhNBK4nASQnuo1yxVvz-r5TGDMEyTlDBEssAZ9JTZwwnaAb4RUxs9KlSYta4VGtkD5roiNTguJFIDc5mLYaolyuOyzU6TlZEehiEwIkMAFAHlxl4Oab3_y-MRPI54WASUiSwflqWZqj9XeGKZERIHdDnz5_R9PL01W9y5eUpegVz7_AGYmR2cqKWx4zxhBawXYZz2LhTHQBbIc-0Pu0-mvhAg4X0C9hYJgONOVN-iqllTfm8AbJY3MUyA-Rry6akubg-RyVnJWUOzwVPDJN-_xau0-IOXMr4RjOa4dd4LcWNbr_US8ILUint2ojqiAD1MiICEm0F2YViVqDXhHOcMp6jn9C0EHSZkRcHDaMjpnR8N2qN2FGmfMXmMjf0yy4x9Qza29-XgWbwHHIHrCfjDAth6WW9zuXUc2tZRNLtaZTSLJs8w-rxRcXZLZk8G6SjdDD0YyhnfPIsVU8zufeOJtV60t8flu-fSyEaGWV0quhqA2Obbpy_PWH71xQgJvMnrqSb9LusVzqzTTwqxwOOANccKwxNkt5S63EMSQGOFGiDotcXwsr51oxgVZnu7XYPAmYqNoWMujk0CpnJ4v5_BeQEJJoWJn88Q66sEDuHRMYrgq5qUuuAJVpgkKzCnGAQVu7kAPzG-C2YzIJpKAoAoh3kl1q2MjXq25XjQYh1eoPaV5p2pQZuxGpas98Dq0S4wiBWpKwcs1yVYW1n6E-CCigvMcWONtckobYuagwVDArjWptEQF1nBZFE3Z-gope0LeNbpSeaWVjRTBMVjOZNao4hV8WOArTNqqlf4zVhus1uJh5DsKoCLIMwOFlYCA0NkfcwKvTx4YcTCswbMGPuo19PFj8qKubxmt4xaZ8cjOeat4G5WL61sGFE4qqdUyCLQ2B_NV_A33NanF58GdmKnDavuySPmpZpMtvK83bOTm4326PZzphUYbEL19juC5Og78N2BicKWqwcr-ljCVR4OAot7SORbACXTFQrThZXZ1vxi5Nrojq5DOPr-7_1O4pm3ZkmA3OD693IWUDtgN68Aq5LmSixinId8s3UowaPZo1Vus1t_R-dtsz8yAqbom3YytLsfzFbOKEkqxxe0oxCSVXCZ2ylIub-74orlAMEVfQD1qrhDA63WCezWC8ZgAsk7buocHyLXkFXxVBGN-iSs5xUa1Lb2SK7n67NIMaukm3IqkJv0WR9skhbLZBC5WZN40tH5Gg5MI3vCIdpgNvG10_lv92Nz0EkUloNmCwJTokBPFwO06OnA-qOYjDH4KvDR7rzN2PGTZNrNQ-TER4Z0DEOMcA8FVR1rQYRhIzTI4M4Wg4xDp-MmEjfNSIOYngsEQfp4dNFFLoAdLYM0s6Ww8MwHcdPxmRdNlSbVn31GORQPd-CvIW94qwuj7uIIiQNzfELQnS5HCVftsJDeRWmSSCDOyLdmW-cxun46Htwp1YMpCFJLWGXozFOvgs0ssIgTfskNJhJiHvh8rsM4EQC6B9Yoo4xJkn4dVgNDDi3i2qTydaR4jqrUIvTV89XPY2m_syf-_orWv8EfuQf-_CRpgqUrYH5ZPP1sVnWG2e-bc6-aYu-03mbeuLwmEOvqQzO9JXfnP50jjtzqkn7TYPy21bkW03HN-3a73qzyu0toK4J-W0DajPWWQmF3M26LXOqhDGp47CauHeywFmiQ7iLZmdShaIJShe6PVw4Afb8wSFkTsq1_IqAn0l7WAE3p7SgFZvII56v1shf99CGfiBvJ0hQ-BDNS4YElucLhOXhjbIfnXNGQjkwwuECnV1bZ95FJC-G4Af127sEGAQNLbBoRUMrdn45GFXVBQkIu7tytXLv_LAc9_tWkvXU88XcVRs5wMa4zRUNFlJlfbdVOVcszZQ-CLifN86U9OoujlZhN9DaNc3vzo9se64xhKPr076w1SknycHhQl4qyRszeY3gUozWW3TwFrrxqrogGVosfr7x9GWXFtDzvRWniTepeE18Lyfw4SyH3keJBWxrkpMbbwKvTZm78W6KT8BW4uJ3xvKWE_yzWnuTFGcCRnUJiU4iiiH4uyUQS4TPWV1U3qQ_OOwpEG_y0XvvTcLx_mA4HIfB0XjQ6436A9_beJO9YBzuh_1eOOgFwWE_CIfDT773Qe0L5gnCUT8MDoNgPD7qDUa-h-uKLSB72y2hSkHMnOvrXnXr--lfbIU32A):
 
 ```mermaid
 flowchart TD
@@ -34,9 +34,9 @@ flowchart TD
     C --> CBASE2
     CBASE1 --> CBASE2
 
-    D["Escalar horizontal<br/>más servidores<br/><br/>escala mejor"]
+    D["<center>Escalar horizontal<br/>más servidores<br/><br/>escala mejor"]
 
-    E["Necesitás repartir<br/>tráfico entre nodos"]
+    E["<center>Necesitás repartir<br/>tráfico entre nodos"]
     LB["Load Balancer"]
 
     A --> B
@@ -58,7 +58,7 @@ flowchart TD
         InventorySvc["Inventory Service<br/>ORM propio"]
     end
 
-    subgraph Kubernetes["Kubernetes"]
+    subgraph Kubernetes["<center>Kubernetes<br>Desplegado con Terraform + Ansible</center>"]
         Edge
         Services
         ArgoCD["ArgoCD"]
@@ -80,8 +80,8 @@ flowchart TD
     Services -.-> Contracts
 
     subgraph Async["Charla asíncrona entre microservicios"]
-        Q["Message Queue<br/>eventos y tareas async"]
-        Workers["Workers<br/>procesos asíncronos<br/>stateless"]
+        Q["<center>Message Queue<br/>eventos y tareas async"]
+        Workers["<center>Workers<br/>procesos asíncronos<br/>stateless"]
     end
 
     Services --> Q
@@ -89,14 +89,14 @@ flowchart TD
     Q --> Workers
 
     subgraph Data["Datos compartidos y persistencia"]
-        Redis["Redis / cache<br/>sesiones / datos rápidos"]
+        Redis["<center>Redis / cache<br/>sesiones / datos rápidos"]
 
-        UsersDB["DB Users<br/>datos durables"]
-        OrdersDB["DB Orders<br/>datos durables"]
-        InventoryDB["DB Inventory<br/>datos durables"]
+        UsersDB["<center>DB Users<br/>datos durables"]
+        OrdersDB["<center>DB Orders<br/>datos durables"]
+        InventoryDB["<center>DB Inventory<br/>datos durables"]
 
-        StorageFS["Storage externo<br/>(Filesystem, NFS)<br/>archivos / media"]
-        StorageObj["Object Storage<br/>S3 / GCS / MinIO<br/>archivos / media"]
+        StorageFS["<center>Storage externo<br/>(Filesystem, NFS)<br/>archivos / media"]
+        StorageObj["<center>Object Storage<br/>S3 / GCS / MinIO<br/>archivos / media"]
     end
 
     UsersSvc --> UsersDB
@@ -107,7 +107,7 @@ flowchart TD
     OrdersSvc --> StorageFS
     OrdersSvc --> StorageObj
 
-    subgraph ScalingDB["Escalado de base de datos<br>PostgreSQL"]
+    subgraph ScalingDB["<center>Escalado de base de datos<br>PostgreSQL"]
         ReadReplicas["Réplicas DB<br/>más lecturas"]
         Sharding["Particiones<br/>sharding"]
     end
@@ -117,7 +117,7 @@ flowchart TD
     InventoryDB --> ReadReplicas
     ReadReplicas --> Sharding
 
-    OBS["Observabilidad<br/>logs / métricas / trazas<br/>alertas / dashboards <br>Stack Grafana y Prometheus"]
+    OBS["<center>Observabilidad<br/>logs / métricas / trazas<br/>alertas / dashboards <br>Stack Grafana y Prometheus"]
 
     Edge -.-> OBS
     Services -.-> OBS
