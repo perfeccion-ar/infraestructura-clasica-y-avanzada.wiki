@@ -46,22 +46,34 @@ flowchart TD
     E --> LB
 
     subgraph Edge["Entrada a la aplicación"]
-        Frontend["App Frontend<br/>stateless"]
-        APIGW["API Gateway / BFF<br/>coordina llamadas"]
+        Frontend["App Frontend<br/>stateless"] ~~~ APIGW["API Gateway / BFF<br/>coordina llamadas"]
     end
 
     LB --> Frontend
-    Frontend --> APIGW
+    
 
     subgraph Services["Microservicios"]
         UsersSvc["Users Service<br/>ORM propio"]
         OrdersSvc["Orders Service<br/>ORM propio"]
-        BillingSvc["Billing Service<br/>ORM propio"]
+        InventorySvc["Inventory Service<br/>ORM propio"]
     end
+
+    subgraph Kubernetes["Kubernetes"]
+        Edge
+        Services
+        ArgoCD["ArgoCD"]
+    end
+
+    ArgoCD -..-> Edge
+    ArgoCD -..-> Services
+
+    class Kubernetes KubernetesClass;
+    classDef KubernetesClass fill:#aaaaaa,stroke:#4f7f45,color:#ffffff,stroke-width:1.5px;
+
 
     APIGW --> UsersSvc
     APIGW --> OrdersSvc
-    APIGW --> BillingSvc
+    APIGW --> InventorySvc
 
     Contracts["Contratos entre servicios<br/>APIs + Eventos<br/>formatos acordados y DTOs"]
 
@@ -81,7 +93,7 @@ flowchart TD
 
         UsersDB["DB Users<br/>datos durables"]
         OrdersDB["DB Orders<br/>datos durables"]
-        BillingDB["DB Billing<br/>datos durables"]
+        InventoryDB["DB Inventory<br/>datos durables"]
 
         StorageFS["Storage externo<br/>(Filesystem, NFS)<br/>archivos / media"]
         StorageObj["Object Storage<br/>S3 / GCS / MinIO<br/>archivos / media"]
@@ -89,7 +101,7 @@ flowchart TD
 
     UsersSvc --> UsersDB
     OrdersSvc --> OrdersDB
-    BillingSvc --> BillingDB
+    InventorySvc --> InventoryDB
 
     Services --> Redis
     OrdersSvc --> StorageFS
@@ -102,7 +114,7 @@ flowchart TD
 
     UsersDB --> ReadReplicas
     OrdersDB --> ReadReplicas
-    BillingDB --> ReadReplicas
+    InventoryDB --> ReadReplicas
     ReadReplicas --> Sharding
 
     OBS["Observabilidad<br/>logs / métricas / trazas<br/>alertas / dashboards <br>Stack Grafana y Prometheus"]
@@ -131,10 +143,10 @@ flowchart TD
 
     class A,B,C,CBASE1,CBASE2,D,E,LB intro;
     class Frontend,APIGW edge;
-    class UsersSvc,OrdersSvc,BillingSvc service;
+    class UsersSvc,OrdersSvc,InventorySvc service;
     class Contracts contract;
     class Q,Workers async;
-    class Redis,UsersDB,OrdersDB,BillingDB,StorageFS,StorageObj data;
+    class Redis,UsersDB,OrdersDB,InventoryDB,StorageFS,StorageObj data;
     class ReadReplicas,Sharding scaling;
     class OBS observability;
 
@@ -144,7 +156,7 @@ flowchart TD
     class Data groupData;
     class ScalingDB groupScaling;
 
-    subgraph Ceph["Ceph: Storage infinito: NFS, CephFS, Obj Storage"]
+    subgraph Ceph["Ceph: Storage infinito: NFS, CephFS, Obj Storage (opción a Minio)"]
         direction LR
         OSD1["OSD 1"] ~~~ OSD2["OSD 2"] ~~~ OSDn["OSD n"]
     end
@@ -154,7 +166,17 @@ flowchart TD
     classDef groupStorage fill:#aaaaaa,stroke:#911ed6,color:#000000,stroke-width:1px;
     class Ceph groupStorage;
 
-    Data --> Ceph
+    
+    Bastion["Bastión"]
+    Bastion -.-> Services
+    Bastion -.-> Data
+    Bastion -.-> ScalingDB
+
+    class Bastion BastionClass;
+    classDef BastionClass fill:#000000,stroke:#4f7f45,color:#ffffff,stroke-width:1.5px;
+
+    Administradores["Administradores"]
+    Administradores -- "tunel SSH" --> Bastion
 ```
 
 La clave se encuentra en poner varios servers. Cada servidor debería enlazarse a un cluster rápidamente, y destruirse si no hacen falta. Cada vez que arranquen, deben descargarse una copia de la aplicación (Frontend o alguna parte del Backend).
