@@ -2,6 +2,8 @@ Propuesta para aprender [Arquitectura de Software](https://roadmap.sh/software-d
 
 Caso de estudio: sistema que necesita escalar a muchos miles de usuarios 
 
+Video: Sesión 1, [puesta en común](https://youtu.be/bPlYQMGd5Ok)
+
 Problema que resuelve: 
 
 El típico caso cuando un Monolito no puede seguir escalando
