@@ -26,8 +26,8 @@ root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/communit
 - Se pone un nombre, ejemplo: MasterSwarm (sino queda "docker")
 - Se escoge Container 0 (privilegiado),
 - 2048 MB de RAM, 2 cores.
-
-Las opciones de red parecen confundirlo, dejarlas para cuando termine.
+- Las opciones de red parecen confundirlo, dejarlas para cuando termine.
+- FUSE: Si, activarlo, pero en el backup activar que el container se apague, de otra forma podría colgarse el dump
 
 Arrancará encendida: se apaga
 
