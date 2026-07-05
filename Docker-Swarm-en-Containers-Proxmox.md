@@ -28,10 +28,13 @@ root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/communit
 - 2048 MB de RAM, 2 cores.
 - Las opciones de red parecen confundirlo, dejarlas para cuando termine.
 - FUSE: Si, activarlo, pero en el backup activar que el container se apague, de otra forma podría colgarse el dump
+- Nesting, si
+- GPU Passthrough: solo si hace falta
+- Keyctl: si
 
 Arrancará encendida: se apaga
 
-3. Se ajusta la red: DNS Servers 8.8.8.8, y VLAN.
+3. Se ajusta la red: DNS Servers 8.8.8.8, y VLAN. En el Mikrotik se fija la ip dinámica  y se backupea la conf (opción Files)
 
 4. Se toma nota del ID y se edita `/etc/pve/lxc/110.conf` - que estas líneas estén así:
 
@@ -122,6 +125,8 @@ pvro1w4rpzjzcvaw6g38m5csd     SwarmNode02    Ready     Active                   
 <hr>
 
 ## Portainer
+
+> Actualización: el script de deploy nos ofrece dejar instalado Portainer de entrada, tanto como master como worker: chequear que otro admin no lo haya dejado instalado.
 
 Instalado mediante  https://docs.portainer.io/start/install-ce/server/swarm/linux
 
