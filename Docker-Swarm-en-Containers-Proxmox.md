@@ -32,7 +32,7 @@ root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/communit
 - GPU Passthrough: solo si hace falta
 - Keyctl: si
 
-Arrancará encendida: se apaga
+Arrancará encendida: por mas que le ande todo, se apaga (pct stop) porque algunas cosas de entrada, no andan tras el reboot si no se ajustan
 
 3. Se ajusta la red: DNS Servers 8.8.8.8, y VLAN. En el Mikrotik se fija la ip dinámica  y se backupea la conf (opción Files)
 
@@ -53,6 +53,18 @@ pct enter 110
 Tiramos un `ping google.com` - si no anda, puede ser porque ha ignorado 8.8.8.8 en los DNS Servers, e insiste en tomar el DNS de la VLAN (TODO: arreglar eso). Corregir en /etc/resolv.conf
 
 Si tras reiniciar, esa configuración no queda, persistirla. Utilizar resolvconf como se detalla en https://serverfault.com/a/1162618
+
+Se prueba la red de docker: 
+
+```shell
+docker run --name my-nginx -p 8080:80 -d nginx
+
+curl localhost:8080
+
+curl (desde otros containers, como el npm y el bastión)
+```
+
+Se reinicia y se vuelve a probar.
 
 6. Iniciamos un Swarm. Importante porque hasta entonces no estará disponible ingress_sbox
 
