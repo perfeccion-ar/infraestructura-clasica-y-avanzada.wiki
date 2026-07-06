@@ -2,19 +2,11 @@
 <img src="https://github.com/user-attachments/assets/bb7f5660-1cfb-4d3f-8b4c-e8ac0aa63b42" width="70%">
 </div>
 
-Experiencia 2025.05.04
+Actualizado julio 2026: **Instalación genérica de container para Docker**, que sirve para Swarm Master:
 
-- Creados 3 CT: 1 Master y dos worker Swarm
+Haremos todo con containers, para ahorrarnos el consumo que tienen las VMs. Las VMs están reservadas en nuestro Proxmox para casos muy especiales: como Windows Server, o Kubernetes.
 
-## Problema encontrado
-
-Si bien con el nesting es suficiente para tener Docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red. Especialmente con Ubuntu.
-
-## Comandos empleados: cuidar el orden
-
-Swarm Master:
-
-1. Se baja una imagen especial de Debian, desde https://community-scripts.github.io/ProxmoxVE/scripts?id=docker mediante este comando en la terminal del Proxmox
+1. Se baja una template especial de Debian, desde https://community-scripts.github.io/ProxmoxVE/scripts?id=docker mediante este comando en la terminal del Proxmox
 
 ```shell
 root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/docker.sh)"
@@ -26,35 +18,67 @@ root@bunker4:~# bash -c "$(curl -fsSL https://raw.githubusercontent.com/communit
 - Se pone un nombre, ejemplo: MasterSwarm (sino queda "docker")
 - Se escoge Container 0 (privilegiado),
 - 2048 MB de RAM, 2 cores.
-- Las opciones de red parecen confundirlo, dejarlas para cuando termine.
+- Network bridge vmbr0
+- IPv4 con dhcp, y luego auto
+- MTU Default
+- DNS Search Domain: nada (por ahora. TODO: instalar un DNS propio)
+- DNS Server IP: 8.8.8.8
+- MacAddress: nada. En realidad sirve un montón, pero no por ahora.
+- VLAN Tag
+  - 150 si es para borde (ej: Nginx Proxy Manager, Bastión, alguna VPN no implementada todavía)
+  - 151 si para tools, VM o containers de servicio
+  - 152 para master o workers del kubernetes
+  - 153 si es para containers de padawans
+- Container tags: dejar los que están por defecto: community-script;docker, y agregar de los que están definidos en Datacenter → Options → Tag Style Override: padawans, borde, tools
+  - Entonces, para un container de un alumno, será community-script;docker;padawans
+- Provision SSH keys for root: meterle la llave pública del usuario, o hacerlo después.
+- Enable SSH Access? Si, si el usuario se va a conectar por el túnel vía bastión.
+- TUN/TAP device? No, a menos que se instale un Wireguard, un OpenVPN, etc.
+- Nesting? Si, para Docker
 - FUSE: Si, activarlo, pero en el backup activar que el container se apague, de otra forma podría colgarse el dump
 - Nesting, si
 - GPU Passthrough: solo si hace falta
 - Keyctl: si
+- APT-Cacher-NG proxy? solo si preparamos un taller masivo, y lo queremos usar de proxy cache de paquetes deb para otros containers
+- HTTP/HTTPS proxy (cliente)? Tentador, por si un día instalamos un Squid Proxy. Por ahora no.
+- Enable Container protection? No
+- Allow device node creation: No, creo que no nos sirve para nada.
+- Allow specific filesystem mounts: no, siguiente
+- Post install hook, absolute path to a .sh file ON THE PROXMOX HOST: nada. El configuration management debemos hacerlo con Ansible. Este despliegue de infraestructura de hecho, deberíamos hacerlo con Terraform, no  así.
+- Enable Verbose Mode? Si
+- Storage Pools: Tanque03, o el disco extra que haya. Dejar liberado local-lvm para los dumps de los backups.
+- Portainer: no, tiene límite de 3 nodos workers. Usar otra solución, o nada.
+- Expose Docker TCP socket (insecure): Solo enter (osea, No)- quizás haga falta para Swarm... investigar. Para que la prueba de Nginx funcionara desde otro container (ver abajo), no hizo falta activar esto.
 
-Arrancará encendida: por mas que le ande todo, se apaga (pct stop) porque algunas cosas de entrada, no andan tras el reboot si no se ajustan
+Arrancará encendida: por más que le ande todo, si la reiniciamos no tendrá los DNS, de modo que hacer
 
-3. Se ajusta la red: DNS Servers 8.8.8.8, y VLAN. En el Mikrotik se fija la ip dinámica  y se backupea la conf (opción Files)
+    apt install resolvconf
 
-4. Se toma nota del ID y se edita `/etc/pve/lxc/110.conf` - que estas líneas estén así:
+3. En el Mikrotik, fijar la ip dinámica. Y backupear la conf (opción Files) a alguna máquina local.
+
+
+Viejo, probablemente no necesario:
+
+Editar `/etc/pve/lxc/110.conf` - controlar que estas líneas estén así:
 
 ```shell
 features: keyctl=1,nesting=1
 unprivileged: 0
 ```
 
-5. Se enciende el container, se entra a él
+4. Probar el container: reiniciarlo. si le anda la red, actualizarlo con 
 
-```shell
-pct start 110
-pct enter 110
+```
+sudo apt-get update && sudo apt-get dist-upgrade -y && sudo apt-get clean && sudo apt-get autoclean && sudo apt-get autoremove -y
+
+sudo reboot
 ```
 
-Tiramos un `ping google.com` - si no anda, puede ser porque ha ignorado 8.8.8.8 en los DNS Servers, e insiste en tomar el DNS de la VLAN (TODO: arreglar eso). Corregir en /etc/resolv.conf
+Si ese comando no funciona, tiramos un `ping google.com` - si no anda, puede ser porque ha ignorado 8.8.8.8 en los DNS Servers, e insiste en tomar el DNS de la VLAN (TODO: arreglar eso). Corregir en /etc/resolv.conf y atender a los consejos de 
 
-Si tras reiniciar, esa configuración no queda, persistirla. Utilizar resolvconf como se detalla en https://serverfault.com/a/1162618
+https://serverfault.com/a/1162618
 
-Se prueba la red de docker: 
+5. Probar la red de docker: 
 
 ```shell
 docker run --name my-nginx -p 8080:80 -d nginx
@@ -64,7 +88,9 @@ curl localhost:8080
 curl (desde otros containers, como el npm y el bastión)
 ```
 
-Se reinicia y se vuelve a probar.
+## Swarm
+
+Si bien con el nesting es suficiente para tener Docker andando, Swarm tiene algún tipo de problema que hace que los services se queden sin red. Especialmente con Ubuntu. Solución encontrada.
 
 6. Iniciamos un Swarm. Importante porque hasta entonces no estará disponible ingress_sbox
 
