@@ -2,7 +2,10 @@ Propuesta para aprender [Arquitectura de Software](https://roadmap.sh/software-d
 
 Caso de estudio: sistema que necesita escalar a muchos miles de usuarios 
 
-Video: Sesión 1, [puesta en común](https://youtu.be/bPlYQMGd5Ok)
+Video:
+
+- [Sesión 1](https://youtu.be/bPlYQMGd5Ok): Puesta en común - arquitectura
+- [Sesión 2](https://youtu.be/XNG23fJsqvk): Onboarding nuevos padawans, creación del repo "Tanque" y del dashboard del Trello. Explicación breve de Kanba. Gráficos Mermaid. Llaves ssh para Github y SSH. Clonación. Proxmox. Creación de container LXC con capacidad de anidamiento de Containers Docker.
 
 Problema que resuelve: 
 
