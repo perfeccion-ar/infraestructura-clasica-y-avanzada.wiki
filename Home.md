@@ -23,7 +23,7 @@ A manera de examen "pre universitario", para comenzar a cursar, el aspirante deb
   * Cualquier Linux sirve. Para las clases, por practicidad, nos manejamos con Debian y Ubuntu.
   * Para instalar y usar Linux, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la [Comunidad Underc0de](https://underc0de.org/comunidad)  o la [Andes Tech](https://andestech.xyz) - estamos en ambas comunidades, preguntando y contestando todo el tiempo.
 * Mirarse los videos de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva.
-* Acceder a nuestro Discord, y superar las preguntas de admisión. https://discord.gg/qzZhhpgesM - las respuestas las conoce cualquier usuario con un nivel mínimo en Windows y en Linux. O que haya mirado los videos. Puede usar ChatGPT para pasarlas, por supuesto. Pero lo descubriremos.
+* Acceder a nuestro Discord, y superar las preguntas de admisión. https://discord.gg/qzZhhpgesM (solicitar invitación a sergio@eim.esc.edu.ar) - si se encuentra con una trivia para ingresar, las respuestas las conocerá cualquier usuario con un nivel mínimo en Windows y en Linux. [O que haya mirado los videos](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ). Puede usar ChatGPT para pasarlas, por supuesto. Pero lo descubriremos.
 
 ## Cursado
 
@@ -52,8 +52,9 @@ Estas son [las certificaciones que entregamos, y las condiciones para obtenerlas
 ## Temario y apuntes
 
 - [**Programa de estudios, material de estudio, seguimiento clase por clase**](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Infraestructura-Clásica-(Administración-de-Sistemas)-y-Avanzada-(Cloud-Engineers,-SRE,-Devops))
-- Apuntes: del lado derecho hay un montón de artículos. El hilo conductor es el enlace anterior. 
-  Pero si se pierde o se bloquea en alguna configuración, y no estamos atentos en el canal de Whatsapp, chatee con ellos utilizando NotebookLM, [en este enlace](https://notebooklm.google.com/notebook/c085cbe0-3e0c-4237-ba5a-8817ae6635af).
+- Apuntes: del lado derecho hay un montón de artículos, vídeos y apuntes. El hilo conductor es el enlace anterior.
+- [Estrategia didáctica](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Estrategia-Did%C3%A1ctica)
+
 
 ## [Containers LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD) de los alumnos
 
