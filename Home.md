@@ -60,13 +60,13 @@ Estas son [las certificaciones que entregamos, y las condiciones para obtenerlas
 
 Cada alumno gratuitamente recibe su propia VPS / LXD Container / VM, alojado en nuestros servers "sociales": un poderoso metal contratado en Hetzner para Producción. También tenemos un Proxmox alojado en la escuela para ambientes Dev. De hecho, si su equipo personal se encuentra *muy limitado*, [puede programar directamente adentro de su espacio de trabajo, sin sacrificar potencia local](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escritorios-livianos).
 
-El alumno es responsable de lo que allí instala y aloja. También puede usarlo para hacer dinero con lo que aquí aprenda: páginas web, aulas virtuales,  hostear _sus primeros trabajos_, etc.
+El alumno es responsable de lo que allí instala y aloja. También puede usarlo como hosting y VPS, para hacer dinero con lo que aquí aprenda: páginas web, aulas virtuales,  hostear _sus primeros trabajos_, etc. Debe cuidar su container, y pedirnos mas accesos, un virtualhost en el ProxyForward, o mas recursos si puede justificarlos. 
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/4103cd50-b501-41e5-ad84-9f6e82366d08" width="50%">
 </div>
 
-En pocas palabras, pedimos bastante esfuerzo personal para ingresar. Pero también damos mucho a cambio. De paso: no debe haber gratis, en ningún cursado, la posibilidad de _tener gratis título y VPS de por vida_.
+En pocas palabras, pedimos bastante esfuerzo personal para ingresar. Pero también damos mucho a cambio. No debe haber gratis, en ningún cursado, la posibilidad de _tener VPS de por vida_.
 
 ## Alumnos cursando
 
