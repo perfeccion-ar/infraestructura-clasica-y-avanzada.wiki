@@ -24,7 +24,7 @@ Los monolitos están bien si estamos absolutamente seguros que nuestra aplicaci�
 
 Allí es cuando un Arquitecto señalará: "hay que desarmar en Microservicios".
 
-[Gráfico mermaid propuesto](https://mermaid.live/edit#pako:eNqdWM1y27YWfhUMs2nn0rYo68dSMpmRRDv11K5_lExn7vVdQCQoISYJDkA5UTLJsg_QN-iyi676CH6TPkkPAAIEZDmJw2Qs8gDnw_k_h_wYJCwlwTjIcvYuWWFeo9fxTYngmvzvJji__0OgtVhjTpl4seAHL6NOB_3z2-8outU_ndub4P-aYQoMb0okCL-jKeNIsJwpHlJUlHzACCOxzjjlikPzzIDnWCQ4xxzdEV5TuFU8hTx5dvkGHaDryTn8PT24UAvqj6BFlZMQVYQzlNOC1jhlVpDZdDI_jgB5igVBKfzHNRP-cnd7GeRO1mUKmuIQXV-4MqK9vZcN6ANK1z3SI-uFGM55kZCyJvylUXTFOP3AytpV1ViNiFZLovajgrxlrs2OHchfSEIErSUCJxW4j3LFWvP7PzKaMATbOEElSx0DnElPnTGcoinglwlx0SdKiWnjUq2R-9BER6wejhuJ1MPZ1GCI9WLJcbVCx-mSSA-DEDiVAQDq4CoHLyf0_u_SSiSvEw4mIWUK-ydVZR-1v2tck5wIqQP6_PkzmlyevvpV7rw8Ra9g7R3eQIxMT07U9oQxntISjstxAQe3qgOgEfJM62PO0cQHGsylX8DGMhlowpnyU0Ida8rrDZDF_C6RGSBvDZuS5uL6HFWcVZR5PBc8tUz6_lu4Tss7cCnjG81oH7_G6yhudft5vSC8JLXSzkRUSwSolzERkGhLyC6UsBK9JpzjjPEC_QdNSkEXOXlx0DB6YkrHt0_GiC1lwpdsJnND3-wSU6-gvf19GWgWzyO3wHoxybEQjl7O7UwuPXe2xSTbXkYZzfPxM6yuUNSc3ZLxs142zHr9MIFyxsfPMnU1i3vvaFqvxtF-v3r_XArRyCijU0WXCYxtunX-9oLrX1uAmMyfpJZu0veyXunMtvGoHA84AlxzrDA0SXpL7ccJJAU4UqANil9fCCfnjRnBqjLdzXEPF9E1WVJQfWOyxYunidiUMihn0Edkoov7v0pIGchDLWvxeAJdORF4DnmOlwRdrclaxzPR-oDgNeYEgy7yJA_gV8ZvwaIOTENRAJAMoIE0gpGpsY5bWB5EYKs5WOVK067Ugx_Qmtac9yDLYlxjECtWTkhYoaq0dgO0LwHmJGVCsafNNUmpq4t6hgIHdXOlTSKg7LOSSKJuX1DwK2qq_FZliqcOVjzVRAWjedM1x5DKYkd92mbV1K_x2ijeZrcLjyE4RQO2QRiczB2EhobIe3gq9XTxwwkF5g2YsQjRLyfzHxUV82RF75i0TwHG883bwFws3jrY8ESS2qwpkPkhsL-azeHvOS1PLx5Hdl2nM8RBPi2kzNekYtCqje5mnw7w92P0E-aLps9vxaEpIm1FiZv-bMuIU1TMmltJ_NIST3dGuAqyXbjWE19YBOs97J0wvtBy6cWAnoGgncDctXDnL9ltLpmol5zMr862sgGnYD05NsikuL7_U9-jeNoOUDk4DwLJj8M5VCIYBJbAdSnTLlE5oxOoWXrU4PG0sUp7uKv_o8uOmR_Z4VK0DY0szfkX07kXmLJm4gXNKdRvJXzOlir-7v-suUI5QFCyP2CtGs5hksa6NIjVggG4QNK-8xont-gVtHAMRXmDLjkrSL0iazf3ZKvVjQDE2NUfLFnV-y2arHYOaavfUugDrOmy2ZAcLXq2yx7hQdbFpstGmfy3u8t6iERKqwHTBcEZsYCHi3529HRA3Z8s5gh8dfjIKPDNmEnTUY3mg3SIhxZ0hAcYYJ4KqnpggwhCJtmRRRwu-hgPnoyYSt81IvYSuBwRe9nh00UUugC0tuxmrS37h4NslDwZk7XZUG-M-uqyyAN1fQvyFvaSs3V13EYUIdnAznoQoovFMP2yFR7KqzBtAlncIWkHzFGWZKOj78GdODGQDUjmCLsYjnD6XaCxEwZZFpGBxUwHuDNYfJcBvEgA_buOqCOMSTr4OqwGBpzbeb3JZevI8DqvkcGJ1PVVT6NJOA1noX5l1z_dMA6PQ3gjVAXK1cC-H4Z6Rpf1xls3zTm0bTH0Om9TTzweO2HbyuAtX4XNLKlz3FtTTTpsGlRoWlHoNJ3Qtuuw7c0qt7eA2iYUmgZkMtbbCYXcz7otc6qEsanjsdq497LA26JDuI1mb1GFog1KH9oMF16APX8whMxItZLvJPAzNsMKuDmjJcxiYzkwhmqP_PVHQPQDeTtGgsJbb1ExJLCcLxCWoyBlP3pzRko5MMJwgc6unQl6HsuvUPCDIvPhAh66Da3r0MqGVu58D7Gqqq8xIOzuymXk3vkWO4oiJ8k66vpi7qqDPGBr3OZ7EBZSZf0hrfa-5zRLehDwX5a8JenVXRxGYT_QzJ7md-cbvbvWGMLT9Wmv82rKSQtwuJBfsOTnOfnNwqdYrbfo4C10E9TrkuRoPv_pJtBf1rSAQRgsOU2Dcc3XJAwKAm_p8jH4KLGAbUUKchOM4bYpczfBTfkJ2Cpc_pexwnCCf5arYJzhXMDTuoJEJzHFEPztFoglwmdsXdbBOOpFCiMYfwzeB-O9Xn-03zuMBv2o1-8NOsOjfhhsgN7tdff7_aNo0DnsRoNBf9j_FAYf1MHRfq_TH0a9zmG_c9iLhqNhGOB1zeaQvuZMKFMQNOf647L6xvzpX6wWW_I):
+[Gráfico mermaid propuesto](https://mermaid.live/edit#pako:eNqdWV1y2zgSvgqKqalKamlb1L-UrKv0Z1s18p9kZ6pmvQ8gCUqISUILkk6UVPK4B9g9wTzOwz7tEXyTPck2ABIEJTmxQ7sssYH-0N3oP8BfLI_5xOpbQcg-eivMU3QzvosRPIO_3Vnnj38kKEsyzClL3rn86Nip1dD__vkv5Nyrj9r9nfV3xTAEhtsYJYQ_UJ9xlLCQSR4SrSn5jBFGSRZwyiWH4hkBzyTxcIg5eiA8pfBV8kRi5dHVLTpC88E5_J0eXcoB-Seh0TokNloTzlBII5pin2lBRsPBYuIA8hAnBPnwi1OWVIfr28Mgt5fFPmiKbTS_NGVEBwfHOegOpW4uWSGrgTGs884jcUr4caHoinH6mcWpqWphNZKUWhI5H0XkAzNtNjEgL4hHEpoKBE7WsH2US9aUP_4RUI8hmMYJiplvGGAmdmrGsI-GgB97xEQfSCWG-ZYqjcyX3DvG8mWSSyRfZsMCI8ncJcfrFZr4SyJ2GITAvnAAUAevQ9hljz7-N9YSieeEg0lI7MP8wXqtX9V-pzglIUmEDujbt29ocDU9_U3MvJqiUxj7iDfgI8OTEzndY4z7NIblQhzBwqXqAFgIOVP6FOso4o4GC7EvYGMRDNTjTO6TRw1riucWyMniwRMRIL4WbFKay_k5WnO2pqzCc8l9zaS-P4drGj_AljK-UYz69Ue8huJat18zl_CYpFK7wqNKIkAdj0kCgbaE6EIei9EN4RwHjEfoL2gQJ9QNybujnLEiptj48q0wYkkZ8CUbmbGhCGJJYQvYOl-sTMkyI-j1PcjkpSFyQwy_bxBDKyxVPZ6zMHSxd78rhaGwwkYHh4fCZbVkFXIpohr85Rf012c_mmUwurkdzKa_D0bTx39f9NHidng6H1ydoV9vh5P5xeRmskDvB9OL6Ww2-Ol1vBAnibF5xteRGHprTBuTYHsYBTQM-68CP2iRtp2knN2T_qsubgd1bHuQs3n_lROIn3zw4CP101XfOWytP70V9snNJ0JQhlDh_dt07eHbA6YT6yzLRJLwUuGL6rtIyip96aCT3g04CfjfRGIoknBJOR97EPngrQnaoPHNZWIktmKHYcNFTiuW2x1Ec7KkoPpmJ2AGySYWUTeCQikyWfL4nxhyAnirkjN6OkNcG75-DokMLwm6zkimApYoXUDoFHOCQQ-xUgXgN8bvwZoGTE6RABDtIL0wQCFTbhkzc-4ERqk1WORa0a7lSzViFS1fb8cqY5xiEGssN8BjkSxDagugPidgShJ7FFe0mROfmrrId8jgUBhWyiQJ1DUWE0FU9Rkq2poWZWwr9Y6HBtZ4qIgSRvH6GYfMQZI9CXibVVF_xKs9eJtdDzyFYGRFmAZucLIwEK4Kg6XvWZhFkPuu3r-RUK9PKEBsYCyy0cXJQlHB1uCH3FvRByZMFYEdq5bOV7l0PxjLwBsk1GJMIi0awH46WsDfcxpPL5-GRyLxon9AYo5V90FidH47OhsI-gMJmUchBEVjxaGlAhcwir3pASrIDKmmkYiKOVkzAC1MWMxTcfKpj84wd_N-aMudizxUJqVx3sfoTGTkpWLMTEbV7DQe7g0U6av7cPWGfmcQLL_bY0CbR-NlxZVUrwhlF8zomn2qMPIVS9IlJ4vr2VZQYR-sJ9orEVvzxz_VdzQelo1mCBsP_lh15wUkNGiYlsB1JaLXk6Gn4jAfetLg42FulXJxU_8nhw0zPzHDpCgbFrLk618OFxWnFqkXuzQU_ieFD9lSuu3jnymXKEcIsv5nrFTDIZw4sMowycplAJ5I516k0FKgU2h1MOT2DbriLCLpimRmCItGQtUSEGNfidFkWTa2aCJpGqStkk2hnLCiUHdI123-RKGuIBIhrQL0XYIDogEbbivovhxQlTmN2YO9amjMZtAJmq0XY3p5US40b_sd3NGgPdzGAPNSUFlKc0QQ0gu6GrHjtjBuvxjRF3uXi9j04DFEbAaNl4uYqARQ2rIelLZsNdpBz3sxJiujId0U6stHI7fl87yer4K95CxbT0qPIiRoB0Hpoq7b8b9vhV15JaYOII3bIbi0buAFve7P4A4MHwjaJDCEdTs97P8U6NhwgyBwjGbab-Na2_0pA1Q8AfSvG6L2MCZ--8ew5jFhYA_tka2uJ9RH3R7bExtOvzLJmFLos7CtWnWRMyrjRYG1dWmzK9UzzwkVHt1o6-iuDF_beVup4rQyJgutnRcZuygntlE4bF1y7bK-yvjcAioLiV0UkSLqKjMhGVcjZ8uc0um1-1dYte9WPLkyRblh6ZGVQelO2rGq0EWDUHGStzuNxIisV-J4Ah_9ouGAbQ5oDP1UX3SNtpwjPqstIHpNPvRRQuGEH60ZSrDoERAWrSBlbyq9gk-hrUuhQUCzudFML8bixg0-kFNc0sBLPafVDVqc0-K9RxKtqrx5AmH3Z59CbhUoWD5loDiOESg1-Xw3_uRCFWBt3PzuCydCZXVpmFburvIhVcyr56bKkNjVfRyFwlVHK-bkn3sP9uZYboiKrtt1OJDP9zL8wI9gwxNxWyeuIsUFW5Witd6iw26hOyvNYhKixeLszlK3iErAAh3aKPDTSGPrQ49J373JyRsm8sDWJpciiHZtAL3wEsdozDzIJGCIrUspBXBK01XmGgCKsG9qRSDQ5FAoo6abwgild9dGT08-w7AWcjMa-uoQ9RpyItgw2wCZitPPG0mGg3OWrAjA4lAflPImubiaKFUSyOssDOUEdamlb5-lVEpt_d1QVNMkBmcPBPIFHBOWRJy85blD3vlKDYyrsZFwKJgBh5IZje8X6Qb0jrAoHvLkL8-NpcOHeo7TQ4Vv1mput9esemPd6GRKpnpNMwVBp91pPYvJMVbyiNd7FlPdWKlW6wTPYmpoJrfR6DWet1JTM_XcVs9tP4fJaRni-Y06fg5To2Sq-41mY3ulPSzN0uC1XrdJGvvWsWxryalv9cF_iW1FhEdYvFpfBBwkgxWJyJ3Vh68-CXAWpnfWXfwV2NY4_p2xqOCErLtcWf0Ahwm8ZWso32RMsYhAPQUqBOEjlsWp1XeabUeCWP0v1ierf9BqNQ-ddr3pdJ1GCzrahm1trH6ne1jvdp0mbEjXaXWc-lfb-iyXdQ4brWar2el1Os1mpwUq2hbOUraAklysCK0HFIJz9c8x-T-yr_8HlrHmMQ):
 
 ```mermaid
 flowchart TD
@@ -66,14 +66,17 @@ flowchart TD
     subgraph Kubernetes["<center>Kubernetes<br>Desplegado con Terraform + Ansible</center>"]
         Edge
         Services
-        ArgoCD["ArgoCD"]
+        ArgoCD["<center>ArgoCD<br>Ordena despliegue (kubectl blabla) o hace<br>Rollback</center>"]
     end
 
     ArgoCD -..-> Edge
     ArgoCD -..-> Services
 
+    %% ==========================================
+    %% ACTUALIZACIÓN: SUBGRAPH KUBERNETES VAINILLA
+    %% ==========================================
     class Kubernetes KubernetesClass;
-    classDef KubernetesClass fill:#aaaaaa,stroke:#4f7f45,color:#ffffff,stroke-width:1.5px;
+    classDef KubernetesClass fill:#fdf5e6,stroke:#8a6f2a,color:#1f1f1f,stroke-width:1.5px;
 
 
     APIGW --> UsersSvc
@@ -84,7 +87,7 @@ flowchart TD
 
     Services -.-> Contracts
     Services -.- Registry
-    
+
     subgraph Async["Charla asíncrona entre microservicios"]
         Q["<center>Message Queue<br/>eventos y tareas async"]
         Workers["<center>Workers<br/>procesos asíncronos<br/>stateless"]
@@ -101,8 +104,8 @@ flowchart TD
         OrdersDB["<center>DB Orders<br/>datos durables"]
         InventoryDB["<center>DB Inventory<br/>datos durables"]
 
-        StorageFS["<center>Storage externo<br/>(Filesystem, NFS)<br/>archivos / media"]
-        StorageObj["<center>Object Storage<br/>S3 / GCS / MinIO<br/>archivos / media"]
+        StorageFS["<center>PersistentVolume (PV)<br/>(Filesystem, NFS)<br/>para archivos / media"]
+        StorageObj["<center>Object Storage<br/>S3 / GCS / MinIO<br/>para archivos / media <br> que necesiten MUCHA<br>velocidad de recuperación"]
 
         Registry["<center>Image Repository<br/>Registry<br/>ex: Harbor"]
     end
@@ -147,8 +150,6 @@ flowchart TD
     classDef groupData fill:#fff1e6,stroke:#d6a06b,color:#1f1f1f,stroke-width:1px;
     classDef groupScaling fill:#eef2ff,stroke:#9aaed6,color:#1f1f1f,stroke-width:1px;
 
-    linkStyle default stroke:#111111,stroke-width:1.5px;
-
     class A,B,C,CBASE1,CBASE2,D,E,LB intro;
     class Frontend,APIGW edge;
     class UsersSvc,OrdersSvc,InventorySvc service;
@@ -185,6 +186,32 @@ flowchart TD
 
     Administradores["Administradores"]
     Administradores -- "tunel SSH" --> Bastion
+
+    Programadores["<center>Programadores</center>"]
+    
+    Devops["<center>Devops<br>Agregan Dockerfile</center>"]
+
+    Github["<center>Github</center>"]
+
+    Programadores --.--> Github
+    Devops -- Agregan Dockerfile --> Github
+    Devops -- Hacen build <br> (construyen image)<br> y pushean al Registry --> Registry
+    Github -- pull --> ArgoCD
+
+    Dockerhub["Dockerhub"]
+
+    Dockerhub -- provee imágenes base --> Devops
+
+    %% Colores de LinkStyle mantenidos para Data
+    linkStyle 19 stroke:#00b894,stroke-width:2.5px;
+    linkStyle 20 stroke:#ff7675,stroke-width:2.5px;
+    linkStyle 21 stroke:#00cec9,stroke-width:2.5px;
+    linkStyle 22 stroke:#ff007f,stroke-width:2.5px;
+    linkStyle 23 stroke:#b33939,stroke-width:2.5px;
+    linkStyle 24 stroke:#9b59b6,stroke-width:2.5px;
+    linkStyle 15 stroke:#ffd32a,stroke-width:2.5px;
+    linkStyle 35 stroke:#2d3436,stroke-width:2px;
+    linkStyle 40 stroke:#0984e3,stroke-width:2.5px;
 ```
 
 La clave se encuentra en poner varios servers. Cada servidor debería enlazarse a un cluster rápidamente, y destruirse si no hacen falta. Cada vez que arranquen, deben descargarse una copia de la aplicación (Frontend o alguna parte del Backend).
