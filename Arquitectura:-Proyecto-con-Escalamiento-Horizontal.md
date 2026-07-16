@@ -26,116 +26,105 @@ Allí es cuando un Arquitecto señalará: "hay que desarmar en Microservicios".
 
 ## Arquitectura
 
-[Gráfico mermaid propuesto, click aquí para agrandar/navegar/modificar](https://mermaid.live/edit#pako:eNqdWV1y2zgSvgqKqalKamlb1L-UrKv0Z1s18p9kZ6pmvQ8gCUqISUILkk6UVPK4B9g9wTzOwz7tEXyTPck2ABIEJTmxQ7sssYH-0N3oP8BfLI_5xOpbQcg-eivMU3QzvosRPIO_3Vnnj38kKEsyzClL3rn86Nip1dD__vkv5Nyrj9r9nfV3xTAEhtsYJYQ_UJ9xlLCQSR4SrSn5jBFGSRZwyiWH4hkBzyTxcIg5eiA8pfBV8kRi5dHVLTpC88E5_J0eXcoB-Seh0TokNloTzlBII5pin2lBRsPBYuIA8hAnBPnwi1OWVIfr28Mgt5fFPmiKbTS_NGVEBwfHOegOpW4uWSGrgTGs884jcUr4caHoinH6mcWpqWphNZKUWhI5H0XkAzNtNjEgL4hHEpoKBE7WsH2US9aUP_4RUI8hmMYJiplvGGAmdmrGsI-GgB97xEQfSCWG-ZYqjcyX3DvG8mWSSyRfZsMCI8ncJcfrFZr4SyJ2GITAvnAAUAevQ9hljz7-N9YSieeEg0lI7MP8wXqtX9V-pzglIUmEDujbt29ocDU9_U3MvJqiUxj7iDfgI8OTEzndY4z7NIblQhzBwqXqAFgIOVP6FOso4o4GC7EvYGMRDNTjTO6TRw1riucWyMniwRMRIL4WbFKay_k5WnO2pqzCc8l9zaS-P4drGj_AljK-UYz69Ue8huJat18zl_CYpFK7wqNKIkAdj0kCgbaE6EIei9EN4RwHjEfoL2gQJ9QNybujnLEiptj48q0wYkkZ8CUbmbGhCGJJYQvYOl-sTMkyI-j1PcjkpSFyQwy_bxBDKyxVPZ6zMHSxd78rhaGwwkYHh4fCZbVkFXIpohr85Rf012c_mmUwurkdzKa_D0bTx39f9NHidng6H1ydoV9vh5P5xeRmskDvB9OL6Ww2-Ol1vBAnibF5xteRGHprTBuTYHsYBTQM-68CP2iRtp2knN2T_qsubgd1bHuQs3n_lROIn3zw4CP101XfOWytP70V9snNJ0JQhlDh_dt07eHbA6YT6yzLRJLwUuGL6rtIyip96aCT3g04CfjfRGIoknBJOR97EPngrQnaoPHNZWIktmKHYcNFTiuW2x1Ec7KkoPpmJ2AGySYWUTeCQikyWfL4nxhyAnirkjN6OkNcG75-DokMLwm6zkimApYoXUDoFHOCQQ-xUgXgN8bvwZoGTE6RABDtIL0wQCFTbhkzc-4ERqk1WORa0a7lSzViFS1fb8cqY5xiEGssN8BjkSxDagugPidgShJ7FFe0mROfmrrId8jgUBhWyiQJ1DUWE0FU9Rkq2poWZWwr9Y6HBtZ4qIgSRvH6GYfMQZI9CXibVVF_xKs9eJtdDzyFYGRFmAZucLIwEK4Kg6XvWZhFkPuu3r-RUK9PKEBsYCyy0cXJQlHB1uCH3FvRByZMFYEdq5bOV7l0PxjLwBsk1GJMIi0awH46WsDfcxpPL5-GRyLxon9AYo5V90FidH47OhsI-gMJmUchBEVjxaGlAhcwir3pASrIDKmmkYiKOVkzAC1MWMxTcfKpj84wd_N-aMudizxUJqVx3sfoTGTkpWLMTEbV7DQe7g0U6av7cPWGfmcQLL_bY0CbR-NlxZVUrwhlF8zomn2qMPIVS9IlJ4vr2VZQYR-sJ9orEVvzxz_VdzQelo1mCBsP_lh15wUkNGiYlsB1JaLXk6Gn4jAfetLg42FulXJxU_8nhw0zPzHDpCgbFrLk618OFxWnFqkXuzQU_ieFD9lSuu3jnymXKEcIsv5nrFTDIZw4sMowycplAJ5I516k0FKgU2h1MOT2DbriLCLpimRmCItGQtUSEGNfidFkWTa2aCJpGqStkk2hnLCiUHdI123-RKGuIBIhrQL0XYIDogEbbivovhxQlTmN2YO9amjMZtAJmq0XY3p5US40b_sd3NGgPdzGAPNSUFlKc0QQ0gu6GrHjtjBuvxjRF3uXi9j04DFEbAaNl4uYqARQ2rIelLZsNdpBz3sxJiujId0U6stHI7fl87yer4K95CxbT0qPIiRoB0Hpoq7b8b9vhV15JaYOII3bIbi0buAFve7P4A4MHwjaJDCEdTs97P8U6NhwgyBwjGbab-Na2_0pA1Q8AfSvG6L2MCZ--8ew5jFhYA_tka2uJ9RH3R7bExtOvzLJmFLos7CtWnWRMyrjRYG1dWmzK9UzzwkVHt1o6-iuDF_beVup4rQyJgutnRcZuygntlE4bF1y7bK-yvjcAioLiV0UkSLqKjMhGVcjZ8uc0um1-1dYte9WPLkyRblh6ZGVQelO2rGq0EWDUHGStzuNxIisV-J4Ah_9ouGAbQ5oDP1UX3SNtpwjPqstIHpNPvRRQuGEH60ZSrDoERAWrSBlbyq9gk-hrUuhQUCzudFML8bixg0-kFNc0sBLPafVDVqc0-K9RxKtqrx5AmH3Z59CbhUoWD5loDiOESg1-Xw3_uRCFWBt3PzuCydCZXVpmFburvIhVcyr56bKkNjVfRyFwlVHK-bkn3sP9uZYboiKrtt1OJDP9zL8wI9gwxNxWyeuIsUFW5Witd6iw26hOyvNYhKixeLszlK3iErAAh3aKPDTSGPrQ49J373JyRsm8sDWJpciiHZtAL3wEsdozDzIJGCIrUspBXBK01XmGgCKsG9qRSDQ5FAoo6abwgild9dGT08-w7AWcjMa-uoQ9RpyItgw2wCZitPPG0mGg3OWrAjA4lAflPImubiaKFUSyOssDOUEdamlb5-lVEpt_d1QVNMkBmcPBPIFHBOWRJy85blD3vlKDYyrsZFwKJgBh5IZje8X6Qb0jrAoHvLkL8-NpcOHeo7TQ4Vv1mput9esemPd6GRKpnpNMwVBp91pPYvJMVbyiNd7FlPdWKlW6wTPYmpoJrfR6DWet1JTM_XcVs9tP4fJaRni-Y06fg5To2Sq-41mY3ulPSzN0uC1XrdJGvvWsWxryalv9cF_iW1FhEdYvFpfBBwkgxWJyJ3Vh68-CXAWpnfWXfwV2NY4_p2xqOCErLtcWf0Ahwm8ZWso32RMsYhAPQUqBOEjlsWp1XeabUeCWP0v1ierf9BqNQ-ddr3pdJ1GCzrahm1trH6ne1jvdp0mbEjXaXWc-lfb-iyXdQ4brWar2el1Os1mpwUq2hbOUraAklysCK0HFIJz9c8x-T-yr_8HlrHmMQ):
+[Gráfico mermaid propuesto, click aquí para agrandar/navegar/modificar](https://mermaid.live/edit#pako:eNqtWs1y27oVfhUMM3fGTmlbpP6V1DP6s-OpfeVIydyZ1l2AJCgxpggVIJ0omXTZXTd9g7u8i67urlu_SZ-kBwAJgZLsWJzSHksEcA7O-fCdgwOMv1k-DYjVs8KYfvYXmKXow-guQfD0_3Jn3Tz-ylHGM8wiyt967OzcqdXQf__xL-Tcq4_a_Z31VyUwAIGPCeKEPUQBZYjTmEoZslxF5CtGGPEsZBGTEkpmKCahCY2jlPaQHD2LlquY2KAHrRidM7zEiD3-ugKdNloRRqViRLiPY4weCEsj-LYkSUp6oOBc2jy8_YjO0LR_A3-vziZSsTZ0OOjPxg7MPMAwSQC_OKW83O1ud4M9fpYEgAS20XRi-oBOTtCd1Y9TwhKcRg_4zoKmczQyR5zn0-60uKZRpWbVMQJL3vrCPXY-lk4ztKAs-kqTFMfSs6VwucCdcBvheP74nwS9698y-mUtx6iVUKAtySfKcjATikAkI_EDQT4V0KdYgolILBbAiwksQAAvy3ydDNfHhm2vX48Ix2wJ5sFgvaivX8uZ32egHgcYZTAhYMozjpaPvwdZLKEV7WgZ-YxKN_yI6uUo5uoDNgKdQc62_HVYfs3JO5JAjnMr877rQaGLZx4Qa7VA42BOwIdxkjJhHEaADl7FwCg_evw90UaI54IB4iQJYHx_tdKv0j2e4pTEhAsWob-LB_Vvry5_EWNvr9Al9H7GayDj4OJCCgwpZUGUwIQxEDzAIrrO-xkoTIvJBUxG7Ilesex555xlADc6Ip966AwHyyg582kSRvNjbTQYVzh8XeBTWF3GVuMxk-gTLsLSXA1eQuIjNPPZgy8CXnwtxKRnk-mN4M1KLqHAAk1YoMer7z8QuEoeAAfK1kpGvz4ttuOw9uhPmQdhSVLpU8HVTaMAFngLtJ_jgEIEJOgDYQyHlC3RH1A_4RFEwNuzXLAEw7XIeNcUB2gAUZX4hJW6BbfKbzkzCpA3nX02p0Mz0FWDME4AlogABBsjMocwOroH6_00Rl6M4fcYUbTAEpTzKY1jD_v3u_Ya0Cjd6OT09FTEiLay3L4xUvX6MebcQNP4OhRdb4xhIxJud6MwiuPeqzAIm6Rl85TRe9J71cGt0MW2Dwmd9V45ofjJO08-R0G66DmnzdWXN8KI3EgRVTmXCxru9mjG7XaZ3NL5mYr491NBEfVdJHwYxgjSESBJB5o40GIsdagmwRQ5HvsQ0kAijtZo9GHCjTxZgCnBPVUA60nVkCmZR-D5uhiyZwk0p_t8nYjAmGLPi9IeGmRf83wBmZvjT6Qcru8NYt1AjsLARMjHmYojonwBo1PMCAY_hHYRim9PTiBgVyrfYIFijkkpUfMeGkLhIBInf_x3Aj1AV0HGfWPvLLEGv1B2D-tjmJW3SIMgqMFpAWihL0faTLI7rNYQv5XL_P6JBDfCKYZ5R3LFxH4HJU-k1gy2Qw5LQBI_wiX8piSITGPlO-RyyNMLhSEnPKIJEY2qWMgLlvI6aCOmo8HNLC8wuFg2Zc6UxJDcAb54awF1zh0NDDNGA9UoLVDTBhmDlEB4OfNuS6nWZ8R0jGxL6o79wgXaxTODoUC2i5mhJW9D5Isol1SBeHQRgYI1YL-00c8Xs2PZipm_iB6oAHUJiOMdSHJVE--ToR_eIDkWfaqirIOKy-EM_t5EydXkx9oNXpmxaUxztRROTMmK8kgDUoxTcfWlh95h5lH2LF1VVpKMMAm73S8o99SeDTVdlMxLa6UKxUCWWp5ZxorAvKU8nTMye3-9RXMcgEOi-BFsnz7-pr6j0WBTZcYALiy4UefMIPihkpmDyK0IJl9GggqLvGsfADmftX-buVV_Qd0nBxgkfXKM2ZIPKswt7JgMZiX2iFSFvSiOIJVLJ2I6lyR5_C1lUs8Zgrz9FSsXIVZZilXg84VHQTmX2W-Wwj6MLqGSwJAP1wgq8SVJFyQzA8XYTvNtF8wpL7PeUCNIp7TYRtuk4zUqbKMljUSUJEph4BEcEq2w7jXDzuEKVZrXOruAfl3rbITtsNE8WKefb5OF562gjdtaaRe3MKg5VKnc4nKNYKQfdrTGttfEuHWwRgguXJjY8OExTGyE9cNN5CqqN1i64QbLZr0Vdv2DddINu9N14b58tOaWfF5WkZV0zxnNVuMNowgJW2G4oajntYPnUdi1V-rUmVDrbRO8QTf0w26nit6-wYGwRULDWK_dxUElpSODBmHoGKVu0MK1llcJgBITwH_XMLWLMQlaP1ZrFvF9e2APbXXhoD5ce2SPbTgkyiRjWqEPjLYqokXOKPUXRbita27bLLGLnFCS0aWvju5S93s7LwdVnJb65EZo55uHXWwStrEZ2LrqsDcFgozPLUWbrcEuNoUi6kojISWXI2cLTkl6Tf-SqOZuicmlIYqGG0aWOiWdNLHKqotdv0SSNzvVwZCsFuJYAx-9oiqCZQ6jRF65QbVlyzHis1w7qbsFHsGBeLmiiGOx8cM5AGqoiB6XSocgYiAIGz-6nm5aJ7ORuGWDD-ToinQ2cvM212hL8rZkb62kXc2vfMDc_fmnsFyFCpbPJlQcxwiVmnyejUA5UUmxhje_dMJcOK0q-bR0YZR3wbZeOsjtdIl13SdRuFymWjEm_9x78Db7ciBKvm7vxKF8nsvxfXG7JApbLK8XxZ1WuUV7vdWuLkbTLCExms3eyboIwYkLi3Nk5mGG8qsMG6343-Av5wsbLdJ0ZSOS-vIaVV75KZcKe27za-HCmqJ4K7XvXoHkN4Pkga5MKdUgL9igKJ7jBI2oD9kHoNu691EKLqN0kXmGAtWwb2jJIPDlVLmjBExzBFC7s6Pnhr_DMB_ysigOFK5HkEsB-WwNzZE4nRzLZjjXZnxBQDGOjUuGvGBWr6ZjQvcqi-N8iLoU0nfR0jblvv5uOKzbpBZGHwjkGjg3zIk4HMuDSH5NK_0oxH76Cf2x8qNVjGcfrq4nMzQao-vHf_487qOj6yi5n6XrmBz_3yaKC5WohnTNGHb8TvB0AbaRcSrIuBVk6hVkGhVkmhVkWhVk2hVkOhVkus_L7FvR2uEiVVjgVKGBU4UHzoYIYRjUXVwWcvcLVWGCU4UKThUuOC8jg84SKoHIXNIfDsezCeqjUf8DZJejodg2IZs9iNuj452JNgyq1bxOt_ES8NyagXit1g73C-2IVcomVXjkVuGRWyWhuM2Dw8ltHS7SPlykc7hI98UA7OTvDSPcoN6ot7YYsS_lOwcbWK-0tdQPn6fxQpEdwQ0bat1Og9RfEk31w_lQf0lOsWxrzqLA6kGRRWxrSdgSi1frm1AHde6CLMmd1YOvAQlxFqd31l3yHcRWOPkzpctCEg4U84XVC3HM4S1bwdmUjCIsSkU9BI4_hA1plqRWz224DanE6n2zvlg9p-2eOs260-x03FqrI-5rrDU017qnjZoLH62O49bcuvvdtr7KeZ3TTr3eaTScTqPTbjY6nbpt4SylMzhwFlPCwRoOOTfq30Hkf4V8_x_rdDbQ):
 
 ```mermaid
 flowchart TD
     A["Más usuarios<br/>100 → 1k → 10k"]
     B["Un servidor solo<br/>empieza a sufrir"]
 
-    C["Escalar vertical<br/>más CPU / RAM / I/O<br/><br/>simple, pero limitado"]
+    C["Monolito: <br/>Simple, se programa rápido, pero solo escala verticalmente:<br>Más CPU / RAM / I/O<br/>"]
     CBASE1["Base de datos"]
     CBASE2["Base de datos secundaria, RO"]
+
+    C -- "Alternativa" --> D
 
     C --> CBASE1
     C --> CBASE2
     CBASE1 --> CBASE2
 
-    D["<center>Escalar horizontal<br/>más servidores<br/><br/>escala mejor"]
+    D["<center>Escalar horizontal<br/>más servidores, algún HAProxy<br/><br/>escala mejor, pero no resuelve completamente el problema del monolito"]
 
-    E["<center>Necesitás repartir<br/>tráfico entre nodos"]
-    LB["Load Balancer"]
+    E["<center>**Desarmar el Monolito:**<br/>Que cada uno de sus módulos sea un microservicio"]
+    
 
-    A --> B
-    B --> C
-    B --> D
+    A ----> B
+    B ----> C
+    B ----> D
     D --> E
-    E --> LB
+    E ----> LB
 
     subgraph Edge["Entrada a la aplicación"]
-        Frontend["App Frontend<br/>stateless"] ~~~ APIGW["API Gateway / BFF<br/>coordina llamadas"]
+        Frontend["App Frontend<br/>stateless"] ~~~~~ APIGW["API Gateway / BFF<br/>Coordina llamadas<br>Autenticación de usuarios<br>Autorización gruesa (ej: /admin/config)"]
     end
 
-    LB --> Frontend
+    LB ----> Frontend
     
 
     subgraph Services["Microservicios"]
-        UsersSvc["Users Service<br/>ORM propio"]
-        OrdersSvc["Orders Service<br/>ORM propio"]
-        InventorySvc["Inventory Service<br/>ORM propio"]
+        UsersSvc["Users Service<br/>ORM propio"] ~~~ OrdersSvc["Orders Service<br/>ORM propio"] ~~~ InventorySvc["Inventory Service<br/>ORM propio"]
     end
 
     subgraph Kubernetes["<center>Kubernetes<br>Desplegado con Terraform + Ansible</center>"]
+        LB["Load Balancer"]
         Edge
-        Services
+        Edge ~~~~~ Services
         ArgoCD["<center>ArgoCD<br>Ordena despliegue (kubectl blabla) o hace<br>Rollback</center>"]
     end
 
-    ArgoCD -..-> Edge
-    ArgoCD -..-> Services
+    ArgoCD -...-> Edge
+    ArgoCD -...-> Services
 
-    %% ==========================================
-    %% ACTUALIZACIÓN: SUBGRAPH KUBERNETES VAINILLA
-    %% ==========================================
     class Kubernetes KubernetesClass;
     classDef KubernetesClass fill:#fdf5e6,stroke:#8a6f2a,color:#1f1f1f,stroke-width:1.5px;
 
 
-    APIGW --> UsersSvc
-    APIGW --> OrdersSvc
-    APIGW --> InventorySvc
+    APIGW ----> UsersSvc
+    APIGW ----> OrdersSvc
+    APIGW ----> InventorySvc
 
     Contracts["Contratos entre servicios<br/>APIs + Eventos<br/>formatos acordados y DTOs"]
 
-    Services -.-> Contracts
-    Services -.- Registry
+    Services -.......-> Contracts
+    Registry -......-> Services
 
-    subgraph Async["Charla asíncrona entre microservicios"]
-        Q["<center>Message Queue<br/>eventos y tareas async"]
-        Workers["<center>Workers<br/>procesos asíncronos<br/>stateless"]
+    subgraph Async["Rabbit: Buzón de mensajes"]
+        Q["<center>Message Queue<br/>eventos y tareas async"] <--"Opción a API entre microservicios: Charla asíncrona <br>entre microservicios"--> Workers["<center>Workers<br/>procesos asíncronos<br/>stateless"]
     end
 
-    Services --> Q
-    Q --> Services
-    Q --> Workers
+    Services <---> Q
+    
 
     subgraph Data["Datos compartidos y persistencia"]
         Redis["<center>Redis / cache<br/>sesiones / datos rápidos"]
+        subgraph RDBMS["Bases de Datos Relacionales"]
+            UsersDB["<center>DB Users<br/>datos durables"] ~~~ OrdersDB["<center>DB Orders<br/>datos durables"] ~~~ InventoryDB["<center>DB Inventory<br/>datos durables"]
 
-        UsersDB["<center>DB Users<br/>datos durables"]
-        OrdersDB["<center>DB Orders<br/>datos durables"]
-        InventoryDB["<center>DB Inventory<br/>datos durables"]
-
-        StorageFS["<center>PersistentVolume (PV)<br/>(Filesystem, NFS)<br/>para archivos / media"]
-        StorageObj["<center>Object Storage<br/>S3 / GCS / MinIO<br/>para archivos / media <br> que necesiten MUCHA<br>velocidad de recuperación"]
+            StorageFS["<center>Storage externo<br/>(Filesystem, NFS)<br/>archivos / media"]
+            StorageObj["<center>Object Storage<br/>S3 / GCS / MinIO<br/>archivos / media"]
+        end
 
         Registry["<center>Image Repository<br/>Registry<br/>ex: Harbor"]
     end
 
-    UsersSvc --> UsersDB
-    OrdersSvc --> OrdersDB
-    InventorySvc --> InventoryDB
+    Services ----> RDBMS    
 
-    Services --> Redis
-    OrdersSvc --> StorageFS
-    OrdersSvc --> StorageObj
+    Services ----> Redis
+    
 
     subgraph ScalingDB["<center>Escalado de base de datos<br>PostgreSQL"]
-        ReadReplicas["Réplicas DB<br/>más lecturas"]
-        Sharding["Particiones<br/>sharding"]
+        ReadReplicas["Réplicas DB<br/>más lecturas"] ~~~~~ Sharding["Particiones<br/>sharding"]
     end
 
-    UsersDB --> ReadReplicas
-    OrdersDB --> ReadReplicas
-    InventoryDB --> ReadReplicas
-    ReadReplicas --> Sharding
+    UsersDB ----> ReadReplicas
+    OrdersDB ----> ReadReplicas
+    InventoryDB ----> ReadReplicas
+    ReadReplicas ----> Sharding
 
     OBS["<center>Observabilidad<br/>logs / métricas / trazas<br/>alertas / dashboards <br>Stack Grafana y Prometheus"]
 
-    Edge -.-> OBS
-    Services -.-> OBS
-    Async -.-> OBS
-    Data -.-> OBS
+    Kubernetes -...-> OBS
+    
 
     classDef intro fill:#f7e8b4,stroke:#8a6f2a,color:#1f1f1f,stroke-width:1.5px;
     classDef edge fill:#dbeafe,stroke:#3b5f8a,color:#1f1f1f,stroke-width:1.5px;
@@ -172,7 +161,7 @@ flowchart TD
         OSD1["OSD 1"] ~~~ OSD2["OSD 2"] ~~~ OSDn["OSD n"]
     end
 
-    ScalingDB --> Ceph
+    ScalingDB ----> Ceph
 
     classDef groupStorage fill:#aaaaaa,stroke:#911ed6,color:#000000,stroke-width:1px;
     class Ceph groupStorage;
@@ -187,7 +176,7 @@ flowchart TD
     classDef BastionClass fill:#000000,stroke:#4f7f45,color:#ffffff,stroke-width:1.5px;
 
     Administradores["Administradores"]
-    Administradores -- "tunel SSH" --> Bastion
+    Administradores -- "tunel SSH <br> para entubar kubectl, psql, ssh, http, etc" ----> Bastion
 
     Programadores["<center>Programadores</center>"]
     
@@ -195,25 +184,61 @@ flowchart TD
 
     Github["<center>Github</center>"]
 
-    Programadores --.--> Github
-    Devops -- Agregan Dockerfile --> Github
-    Devops -- Hacen build <br> (construyen image)<br> y pushean al Registry --> Registry
-    Github -- pull --> ArgoCD
+    Programadores --.----> Github
+    Devops -- Agregan Dockerfile ----> Github
+    Devops -- Hacen build <br> (construyen image)<br> y pushean al Registry ----> Registry
+    Github -- pull ----> ArgoCD
 
     Dockerhub["Dockerhub"]
 
-    Dockerhub -- provee imágenes base --> Devops
+    Dockerhub -- provee imágenes base ----> Devops
 
-    %% Colores de LinkStyle mantenidos para Data
+    %% ==========================================================
+    %% ESTILOS DE LÍNEA (LinkStyle)
+    %% ==========================================================
+    linkStyle 0 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 1 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 2 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 3 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 4 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 5 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 6 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 7 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 8 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 9 stroke:#7f8c8d,stroke-width:1px;
+    linkStyle 10 stroke:#7f8c8d,stroke-width:1px;
+    linkStyle 11 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 12 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 13 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 14 stroke:#ffd32a,stroke-width:2.5px;
+    linkStyle 15 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 16 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 17 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 18 stroke:#7f8c8d,stroke-width:1.5px;
+
+    %% LÍNEAS DE ACCESO A DATOS (Colores vivos)
     linkStyle 19 stroke:#00b894,stroke-width:2.5px;
-    linkStyle 20 stroke:#ff7675,stroke-width:2.5px;
-    linkStyle 21 stroke:#00cec9,stroke-width:2.5px;
-    linkStyle 22 stroke:#ff007f,stroke-width:2.5px;
-    linkStyle 23 stroke:#b33939,stroke-width:2.5px;
-    linkStyle 24 stroke:#9b59b6,stroke-width:2.5px;
-    linkStyle 15 stroke:#ffd32a,stroke-width:2.5px;
-    linkStyle 35 stroke:#2d3436,stroke-width:2px;
-    linkStyle 40 stroke:#0984e3,stroke-width:2.5px;
+    linkStyle 20 stroke:#ff007f,stroke-width:2.5px;
+
+    linkStyle 21 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 22 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 23 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 24 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 25 stroke:#7f8c8d,stroke-width:1px;
+    linkStyle 26 stroke:#7f8c8d,stroke-width:1px;
+    linkStyle 27 stroke:#7f8c8d,stroke-width:1px;
+    linkStyle 28 stroke:#7f8c8d,stroke-width:1px;
+    linkStyle 29 stroke:#7f8c8d,stroke-width:1.5px;
+    
+    linkStyle 30 stroke:#2d3436,stroke-width:2px;
+    linkStyle 31 stroke:#7f8c8d,stroke-width:1px;
+    linkStyle 32 stroke:#7f8c8d,stroke-width:1.5px;
+    linkStyle 33 stroke:#7f8c8d,stroke-width:1px;
+    linkStyle 34 stroke:#7f8c8d,stroke-width:1px;
+    
+    linkStyle 35 stroke:#0984e3,stroke-width:2.5px;
+    linkStyle 36 stroke:#7f8c8d,stroke-width:1px;
+    linkStyle 37 stroke:#7f8c8d,stroke-width:1.5px;
 ```
 
 La clave se encuentra en poner varios servers. Cada servidor debería enlazarse a un cluster rápidamente, y destruirse si no hacen falta. Cada vez que arranquen, deben descargarse una copia de la aplicación (Frontend o alguna parte del Backend).
