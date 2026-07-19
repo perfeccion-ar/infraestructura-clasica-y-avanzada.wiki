@@ -6,6 +6,7 @@ Video:
 
 - [Sesión 1](https://youtu.be/bPlYQMGd5Ok): Puesta en común - arquitectura
 - [Sesión 2](https://youtu.be/XNG23fJsqvk): Onboarding nuevos padawans, creación del repo "Tanque" y del dashboard del Trello. Explicación breve de Kanba. Gráficos Mermaid. Llaves ssh para Github y SSH. Clonación. Proxmox. Creación de container LXC con capacidad de anidamiento de Containers Docker.
+- [Sesión 3](https://youtu.be/GB27yOk1zIE): Cuentas con TOTP, diferencia entre cuentas PAM y cuentas PVE. Cómo se asignan containers y permisos a cada alumno, como se llega al container mediante dos pasos (salto al bastioón, salto al container), como hacerlo por el túnel, como exponer un servicio (python -m http.server) y hacer un segundo túnel para llegar a él. Y mucho de llaves ssh.
 
 Problema que resuelve: 
 
