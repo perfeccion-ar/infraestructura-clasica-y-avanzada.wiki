@@ -4,7 +4,15 @@ Después de muchos años, en los backup.sh del Proxmox y del server productivo e
 
     tar cvzf /root/backup/backup-$(date '+%Y-%m-%d').tar.gz /etc /var/spool/cron
 
-Y también otros parámetros al final, por supuesto, como `/home, /var/lib/mysql, /var/lib/postgresql, /var/www`, etc
+Y también otros parámetros al final, por supuesto, como 
+
+- `/home`
+- `/var/lib/mysql`
+- `/var/lib/postgresql`
+- `/var/www`, `/var/www/moodledata`, etc
+- Carpetas con dumps de bases de datos
+- Carpetas con dumps de los containers
+- etc
 
 > MySQL: requiere parar mysql ojo: usar mysqldump en su lugar
 
