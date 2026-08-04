@@ -4,7 +4,7 @@ Después de muchos años, en los backup.sh del Proxmox y del server productivo e
 
     tar cvzf /root/backup/backup-$(date '+%Y-%m-%d').tar.gz /etc /var/spool/cron
 
-Y agregar por supuesto, /home, /var/lib/mysql, etc
+Y agregar por supuesto, `/home, /var/lib/mysql, /var/lib/postresql, /var/www`, etc
 
 > MySQL: requiere parar mysql ojo: usar mysqldump en su lugar
 
@@ -13,8 +13,8 @@ Y agregar por supuesto, /home, /var/lib/mysql, etc
 Explicación: 
 
 - $(date '+%Y-%m-%d') es para que esté versionado
-- En /etc se va a backupear los scripts que estén en /etc/cron.daily y en /etc/cron.weekly
-- En /var/spool/cron todos los cron que hayan hecho los usuarios con su comando crontab -e
+- En `/etc` se va a backupear los scripts que estén en `/etc/cron.daily/` y en `/etc/cron.weekly/`
+- En `/var/spool/cron/` todos los cron que hayan hecho los usuarios con su comando `crontab -e`
 
 > Aporte de [Fernando Leiva](https://www.youtube.com/@fer_leiva/): una razón importante para backupear /var/spool/cron/, es porque el parámetro -r en `crontab -r` *podría restartearte* los cron: razón de más para cuidar esas configuraciones, sobre todo al escribir apuradamente `crontab -e`
 
