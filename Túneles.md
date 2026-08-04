@@ -40,7 +40,10 @@ Para los ejemplos vamos a suponer que:
 - **Servidor SSH**: la VPS de práctica provista para el curso.
 - **Nombre de la conexión en LazySSH**: `bunker4-bastion`.
 
-Antes de comenzar, cada alumno debe tener el siguiente bloque en el archivo `~/.ssh/config` de su computadora:
+Antes de comenzar, cada alumno debe
+
+- generar una llave pública con `ssh-keygen -t ed25519` y dármela para que se la publique en el container bastión del Proxmox.
+- tener el siguiente bloque en el archivo `~/.ssh/config` de su computadora:
 
 ```sshconfig
 Host bunker4-bastion
@@ -49,7 +52,7 @@ Host bunker4-bastion
     Port 10224
 ```
 
-En esta configuración:
+En este configuración:
 
 - `Host bunker4-bastion` define el alias que vamos a utilizar en LazySSH y en los comandos `ssh`.
 - `HostName bunker4.perfeccion.ar` indica el nombre real del servidor.
