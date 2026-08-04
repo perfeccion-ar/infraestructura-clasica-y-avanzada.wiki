@@ -1,4 +1,4 @@
-# Notas sobre cómo hacer un  buen backup de server a server
+# Notas sobre cómo hacer un buen backup de server a server
 
 Después de muchos años, en los backup.sh del Proxmox y del server productivo en Hetzner, que corren todas las noches, tengo estas líneas
 
@@ -10,11 +10,11 @@ Y agregar por supuesto, /home, /var/lib/mysql, etc
 
 > PostgreSQL lo mismo: usar pg_dump en su lugar
 
-Explicación: en /etc se va a backupear los scripts que estén en /etc/cron.daily y en /etc/cron.weekly
+Explicación: 
 
-Y en /var/spool/cron todos los cron que hayan hecho los usuarios con su comando crontab -e
-
-$(date '+%Y-%m-%d') es para que esté versionado
+- $(date '+%Y-%m-%d') es para que esté versionado
+- en /etc se va a backupear los scripts que estén en /etc/cron.daily y en /etc/cron.weekly
+- en /var/spool/cron todos los cron que hayan hecho los usuarios con su comando crontab -e - Aporte de [Fernando Leiva](https://www.youtube.com/@fer_leiva/): ojo que el parámetro -r en `crontab -r` podría restartearte los cron: razón de más para cuidar esas configuraciones, sobre todo al escribir apuradamente `crontab -e`
 
 ## Transferencia a otro lado
 
