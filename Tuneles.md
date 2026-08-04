@@ -10,6 +10,11 @@ Lado izquierdo
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e84a537a-16f2-44bd-a75b-15ad629efdef" />
 
+Entendiendo ese concepto (consumir solo nosotros cosas que estén adentro o detras de la VPS), **podemos hacer cosas más avanzadas**, como
+
+- No depender en lo absoluto de una sospechosa VPN comercial para salir de nuestra máquina HACIA máquinas remotas
+- Publicar cosas al exterior que estén en nuestra máquina local, sin depender de una ip real ni de servicios pagos como Ngrok, ni Cloudflare tunnels: solo nuestra VPS proxeandonos.
+
 # Guía práctica de port forwarding con LazySSH
 
 ## Objetivo
