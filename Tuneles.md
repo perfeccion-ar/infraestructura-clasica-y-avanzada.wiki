@@ -10,3 +10,463 @@ Lado izquierdo
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e84a537a-16f2-44bd-a75b-15ad629efdef" />
 
+# Guía práctica de port forwarding con LazySSH
+
+## Objetivo
+
+En esta guía vamos a aprender a crear túneles SSH con LazySSH usando las tres modalidades disponibles:
+
+- **Local**: permite acceder desde nuestra computadora a un servicio disponible desde la VPS.
+- **Remote**: permite acceder desde la VPS a un servicio que corre en nuestra computadora.
+- **Dynamic**: convierte la VPS en la salida de un proxy SOCKS.
+
+También vamos a distinguir los dos modos de ejecución:
+
+- **Only forward**: crea solamente el túnel, sin abrir una terminal remota.
+- **Forward + SSH**: crea el túnel y, al mismo tiempo, abre una terminal en la VPS.
+
+LazySSH funciona como una interfaz para el cliente OpenSSH instalado en el sistema. Por eso, cada ejercicio incluye también el comando `ssh` equivalente.
+
+## Escenario utilizado
+
+Para los ejemplos vamos a suponer que:
+
+- **Equipo local**: nuestra computadora personal.
+- **Servidor SSH**: la VPS de práctica provista para el curso.
+- **Nombre de la conexión en LazySSH**: `bunker4-bastion`.
+
+Antes de comenzar, cada alumno debe tener el siguiente bloque en el archivo `~/.ssh/config` de su computadora:
+
+```sshconfig
+Host bunker4-bastion
+    HostName bunker4.perfeccion.ar
+    User alumno
+    Port 10224
+```
+
+En esta configuración:
+
+- `Host bunker4-bastion` define el alias que vamos a utilizar en LazySSH y en los comandos `ssh`.
+- `HostName bunker4.perfeccion.ar` indica el nombre real del servidor.
+- `User alumno` establece el usuario remoto.
+- `Port 10224` indica que el servidor SSH escucha en el puerto `10224`, en lugar del puerto predeterminado `22`.
+
+Es recomendable comprobar los permisos del archivo:
+
+```bash
+chmod 600 ~/.ssh/config
+```
+
+Luego prueben la conexión antes de comenzar con los túneles:
+
+```bash
+ssh bunker4-bastion
+```
+
+Si este comando funciona, LazySSH podrá usar la misma entrada y no será necesario repetir el nombre del servidor, el usuario ni el puerto en cada forwarding.
+
+## Cómo interpretar los campos
+
+| Campo | Significado |
+|---|---|
+| **Type** | Tipo de forwarding: Local, Remote o Dynamic. |
+| **Port** | Puerto que quedará escuchando al comienzo del túnel. Su ubicación depende del tipo elegido. |
+| **Host** | Equipo de destino al que se conectará el final del túnel. |
+| **Host Port** | Puerto del servicio de destino. |
+| **Bind Address** | Interfaz o dirección en la que escuchará el puerto inicial. |
+| **Mode** | Indica si se crea solamente el túnel o si además se abre una sesión SSH. |
+
+Una dirección de enlace segura para las prácticas es:
+
+```text
+127.0.0.1
+```
+
+De esta manera, el puerto solamente será accesible desde el mismo equipo en el que está escuchando.
+
+---
+
+## 1. Local forwarding
+
+El forwarding local se utiliza para acceder **desde nuestra computadora** a un servicio que se encuentra en la VPS o en otra máquina accesible desde ella.
+
+En OpenSSH corresponde a la opción:
+
+```text
+-L
+```
+
+### Ejemplo: acceder a una aplicación web de la VPS
+
+Supongamos que en la VPS tenemos una aplicación web escuchando solamente en:
+
+```text
+127.0.0.1:8080
+```
+
+Como el servicio escucha únicamente en la interfaz local de la VPS, no se puede acceder directamente desde Internet. Vamos a publicarlo temporalmente en el puerto `9000` de nuestra computadora.
+
+Completen el formulario de LazySSH así:
+
+| Campo | Valor |
+|---|---|
+| **Type** | `Local` |
+| **Port** | `9000` |
+| **Host** | `localhost` |
+| **Host Port** | `8080` |
+| **Bind Address** | `127.0.0.1` |
+| **Mode** | `Only forward` |
+
+Esto equivale aproximadamente a:
+
+```bash
+ssh -N -L 127.0.0.1:9000:localhost:8080 bunker4-bastion
+```
+
+Una vez iniciado el túnel, en nuestra computadora podemos abrir:
+
+```text
+http://127.0.0.1:9000
+```
+
+El recorrido de la conexión es:
+
+```text
+Nuestra PC:9000 → túnel SSH → VPS → localhost:8080
+```
+
+### Atención con `localhost`
+
+En un forwarding **Local**, el campo **Host** representa el destino visto desde la VPS. Por lo tanto, `localhost` significa **la propia VPS**, no nuestra computadora.
+
+### Práctica
+
+Primero, en la VPS, levanten un servidor web sencillo:
+
+```bash
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Luego inicien el forwarding desde LazySSH y, en otra terminal de su computadora, prueben:
+
+```bash
+curl http://127.0.0.1:9000
+```
+
+Deberían recibir el listado de archivos del directorio desde el cual ejecutaron el servidor web en la VPS.
+
+Para detener el servidor de prueba, vuelvan a la terminal de la VPS y presionen `Ctrl+C`.
+
+### Variante: acceder a una base de datos de una red remota
+
+Supongamos que desde la VPS se puede acceder a un servidor PostgreSQL ubicado en:
+
+```text
+10.20.0.15:5432
+```
+
+El formulario sería:
+
+| Campo | Valor |
+|---|---|
+| **Type** | `Local` |
+| **Port** | `15432` |
+| **Host** | `10.20.0.15` |
+| **Host Port** | `5432` |
+| **Bind Address** | `127.0.0.1` |
+| **Mode** | `Only forward` |
+
+El comando equivalente sería:
+
+```bash
+ssh -N -L 127.0.0.1:15432:10.20.0.15:5432 bunker4-bastion
+```
+
+Desde nuestra computadora podríamos conectarnos así:
+
+```bash
+psql -h 127.0.0.1 -p 15432 -U usuario -d basedatos
+```
+
+Aunque el cliente se conecta a `127.0.0.1:15432`, el destino real es `10.20.0.15:5432`, alcanzado a través de la VPS.
+
+---
+
+## 2. Remote forwarding
+
+El forwarding remoto funciona en el sentido contrario: crea un puerto en la VPS que conduce hacia un servicio disponible desde nuestra computadora.
+
+En OpenSSH corresponde a la opción:
+
+```text
+-R
+```
+
+### Ejemplo: permitir que la VPS acceda a un servidor web de nuestra PC
+
+Primero, en nuestra computadora, levantamos un servidor web:
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Luego completamos LazySSH de esta manera:
+
+| Campo | Valor |
+|---|---|
+| **Type** | `Remote` |
+| **Port** | `9000` |
+| **Host** | `localhost` |
+| **Host Port** | `8000` |
+| **Bind Address** | `127.0.0.1` |
+| **Mode** | `Only forward` |
+
+Esto equivale aproximadamente a:
+
+```bash
+ssh -N -R 127.0.0.1:9000:localhost:8000 bunker4-bastion
+```
+
+Ahora, desde una terminal dentro de la VPS, podemos ejecutar:
+
+```bash
+curl http://127.0.0.1:9000
+```
+
+El recorrido es:
+
+```text
+VPS:9000 → túnel SSH → nuestra PC → localhost:8000
+```
+
+### Atención con `localhost`
+
+En un forwarding **Remote**, el campo **Host** representa el destino visto desde el cliente SSH, es decir, desde nuestra computadora. En este ejemplo, `localhost:8000` es el servidor web que levantamos localmente.
+
+### Publicar el puerto en todas las interfaces de la VPS
+
+Si utilizáramos:
+
+| Campo | Valor |
+|---|---|
+| **Type** | `Remote` |
+| **Port** | `9000` |
+| **Host** | `localhost` |
+| **Host Port** | `8000` |
+| **Bind Address** | `0.0.0.0` |
+| **Mode** | `Only forward` |
+
+El comando equivalente sería:
+
+```bash
+ssh -N -R 0.0.0.0:9000:localhost:8000 bunker4-bastion
+```
+
+En teoría, esto solicita que el puerto `9000` escuche en todas las interfaces de la VPS. Sin embargo, OpenSSH normalmente restringe los forwardings remotos a la interfaz local.
+
+Para aceptar la publicación externa, el servidor puede necesitar estas opciones en `/etc/ssh/sshd_config`:
+
+```text
+AllowTcpForwarding yes
+GatewayPorts clientspecified
+```
+
+Después de modificar la configuración, hay que validarla:
+
+```bash
+sudo sshd -t
+```
+
+Solo si el comando anterior no devuelve errores, se puede reiniciar el servicio. Según la distribución, será uno de estos:
+
+```bash
+sudo systemctl restart ssh
+```
+
+```bash
+sudo systemctl restart sshd
+```
+
+También habría que habilitar el puerto correspondiente en el firewall de la VPS.
+
+> **Advertencia:** usar `0.0.0.0` puede exponer hacia Internet un servicio que corre en nuestra computadora. Para las primeras prácticas vamos a utilizar `127.0.0.1`.
+
+---
+
+## 3. Dynamic forwarding
+
+El forwarding dinámico crea un proxy SOCKS en nuestra computadora. A diferencia de los tipos Local y Remote, no establece un único destino fijo: cada aplicación que use el proxy puede solicitar una conexión diferente.
+
+En OpenSSH corresponde a la opción:
+
+```text
+-D
+```
+
+Completen el formulario así:
+
+| Campo | Valor |
+|---|---|
+| **Type** | `Dynamic` |
+| **Port** | `1080` |
+| **Host** | No se utiliza |
+| **Host Port** | No se utiliza |
+| **Bind Address** | `127.0.0.1` |
+| **Mode** | `Only forward` |
+
+El comando equivalente es:
+
+```bash
+ssh -N -D 127.0.0.1:1080 bunker4-bastion
+```
+
+El proxy SOCKS queda escuchando en nuestra computadora, en:
+
+```text
+127.0.0.1:1080
+```
+
+### Prueba desde la terminal
+
+Podemos enviar una petición a través del proxy con:
+
+```bash
+curl --proxy socks5h://127.0.0.1:1080 https://ifconfig.me
+```
+
+El servicio debería detectar la dirección IP pública de la VPS, en lugar de la IP pública de nuestra conexión local.
+
+La letra `h` de `socks5h` hace que la resolución DNS también se realice a través del proxy. Esto evita que la consulta DNS se resuelva directamente desde nuestra red local.
+
+### Configuración en Firefox
+
+En la configuración manual del proxy indiquen:
+
+```text
+SOCKS Host: 127.0.0.1
+Port:       1080
+SOCKS v5
+```
+
+También es conveniente activar la opción equivalente a:
+
+```text
+Proxy DNS when using SOCKS v5
+```
+
+> **Advertencia:** no usen `0.0.0.0` como Bind Address para un proxy SOCKS salvo que sepan exactamente por qué lo necesitan. De lo contrario, podrían dejar el proxy disponible para otros equipos de la red.
+
+---
+
+## 4. Diferencia entre los modos
+
+Los tres tipos de forwarding pueden utilizarse con cualquiera de los dos modos.
+
+| Modo | Qué hace |
+|---|---|
+| **Only forward** | Mantiene el túnel sin abrir un shell remoto. Se aproxima al uso de `ssh -N`. |
+| **Forward + SSH** | Mantiene el mismo túnel y además abre una terminal interactiva en la VPS. |
+
+Por ejemplo, un forwarding local con **Only forward** equivale aproximadamente a:
+
+```bash
+ssh -N -L 127.0.0.1:9000:localhost:8080 bunker4-bastion
+```
+
+El mismo forwarding con **Forward + SSH** equivale a:
+
+```bash
+ssh -L 127.0.0.1:9000:localhost:8080 bunker4-bastion
+```
+
+La redirección de puertos es la misma. La diferencia es que el segundo comando también abre una terminal dentro de la VPS.
+
+---
+
+## 5. Cuadro comparativo
+
+| Tipo | Puerto que escucha | Destino | Uso habitual |
+|---|---|---|---|
+| **Local** | En nuestra computadora | Un servicio visto desde la VPS | Acceder a bases de datos, paneles web o servicios internos. |
+| **Remote** | En la VPS | Un servicio visto desde nuestra computadora | Mostrar temporalmente a la VPS una aplicación local. |
+| **Dynamic** | En nuestra computadora | Destinos variables solicitados mediante SOCKS | Navegar o hacer peticiones usando la VPS como punto de salida. |
+
+Una forma sencilla de recordarlos es:
+
+- Con **Local**, abrimos acá un puerto que lleva hacia allá.
+- Con **Remote**, abrimos allá un puerto que trae hacia acá.
+- Con **Dynamic**, abrimos acá un proxy que puede ir a distintos destinos a través de la VPS.
+
+---
+
+## 6. Comprobaciones útiles
+
+### Ver qué proceso escucha un puerto en nuestra computadora
+
+```bash
+ss -lntp
+```
+
+Para buscar un puerto particular:
+
+```bash
+ss -lntp | grep ':9000'
+```
+
+### Comprobar los puertos de la VPS
+
+Dentro de la VPS:
+
+```bash
+ss -lntp
+```
+
+### Obtener más información del cliente SSH
+
+Para diagnosticar un túnel desde la terminal, se puede agregar `-v`:
+
+```bash
+ssh -v -N -L 127.0.0.1:9000:localhost:8080 bunker4-bastion
+```
+
+Si hace falta todavía más detalle, se pueden usar `-vv` o `-vvv`.
+
+### Evitar un túnel aparentemente activo que en realidad falló
+
+En una prueba manual puede agregarse:
+
+```text
+-o ExitOnForwardFailure=yes
+```
+
+Por ejemplo:
+
+```bash
+ssh -N \
+  -o ExitOnForwardFailure=yes \
+  -L 127.0.0.1:9000:localhost:8080 \
+  bunker4-bastion
+```
+
+De esta manera, SSH termina inmediatamente si no puede crear el puerto solicitado.
+
+---
+
+## 7. Actividad propuesta
+
+Realicen las siguientes prácticas en orden:
+
+1. Levanten un servidor web en el puerto `8080` de la VPS y accedan desde su computadora mediante un forwarding **Local**.
+2. Levanten un servidor web en el puerto `8000` de su computadora y accedan desde la VPS mediante un forwarding **Remote**.
+3. Creen un forwarding **Dynamic** en el puerto `1080` y comprueben con `curl` cuál es la IP pública utilizada.
+4. Repitan el primer ejercicio usando primero **Only forward** y después **Forward + SSH**. Expliquen qué cambia y qué permanece igual.
+5. En cada ejercicio identifiquen explícitamente:
+   - dónde escucha el puerto inicial;
+   - desde qué equipo se interpreta el campo **Host**;
+   - dónde corre realmente el servicio de destino.
+
+## Conclusión
+
+Los túneles SSH permiten acceder a servicios sin publicarlos directamente en Internet. El punto central para entenderlos es identificar **dónde escucha el puerto inicial** y **desde qué lado se alcanza el destino**.
+
+El forwarding **Local** es el más habitual para tareas de administración: permite acceder de forma segura a bases de datos, paneles y servicios internos utilizando la VPS como punto intermedio. El forwarding **Remote** invierte el recorrido, mientras que el forwarding **Dynamic** ofrece un proxy SOCKS con destinos variables.
