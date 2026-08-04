@@ -485,7 +485,7 @@ Realicen las siguientes prácticas en orden:
    - desde qué equipo se interpreta el campo **Host**;
    - dónde corre realmente el servicio de destino.
 
-## Conclusión
+## Conclusión, para charlar en clase:
 
 Los túneles SSH permiten acceder a servicios sin publicarlos directamente en Internet. El punto central para entenderlos es identificar **dónde escucha el puerto inicial** y **desde qué lado se alcanza el destino**.
 
