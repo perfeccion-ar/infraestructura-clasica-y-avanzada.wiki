@@ -1,5 +1,9 @@
 # Notas sobre cómo hacer un buen backup de server a server
 
+<img width="100%" alt="Pinguino cuidándose los huevos" src="https://github.com/user-attachments/assets/3b1dcf3c-e3ce-44b8-9bf7-2c6d82f8beef" />
+
+<h5>Pinguino cuidándose los huevos</h5>
+
 Después de muchos años, en los backup.sh del Proxmox y del server productivo en Hetzner, que corren croneados todas las noches, tengo estas líneas
 
     tar cvzf /root/backup/backup-$(date '+%Y-%m-%d').tar.gz /etc /var/spool/cron
