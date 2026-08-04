@@ -33,7 +33,7 @@ Durante los encuentros aprendemos a crear nuestros propios ambientes, a instalar
 
 También instalamos servicios, por ejemplo, cualquiera de estos: https://selfh.st/apps/ - aprendemos a automatizar sus funciones con Python y Bash, y los administramos:
 
-- Playslist con los encuentros anteriores que fueron online: https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc
+- Playlist con los encuentros anteriores que fueron online: https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc
 - Entrevista contando lo que hacemos: https://www.youtube.com/watch?v=DBK5ASmBQvw
 - Presentación en [CafeDev 16-05-2024](https://www.eventbrite.com.ar/e/devcafe-mendoza-tickets-861261685887)  - [Click aquí para acceder a las diapositivas](https://docs.google.com/presentation/d/1ZV_O8MCMwJ0S8QLnJKu9B0a1M6-1VF-P0iYpzX--Lr4/edit?usp=sharing)
 - Presentación en [Andes Tech Festival 10-10-2024](https://www.eventbrite.com.ar/e/andes-tech-festival-tickets-1022681597187?aff=ebdssbdestsearch) - [Click aquí para acceder a las diapositivas](https://docs.google.com/presentation/d/1B9JpC7eAKHpGicATZOaPUS5fOfBhiTnC/edit?usp=sharing&ouid=109031625076744985252&rtpof=true&sd=true)
