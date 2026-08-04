@@ -7,16 +7,10 @@ Después de muchos años, en los backup.sh del Proxmox y del server productivo e
 Y también otros parámetros al final, por supuesto, como 
 
 - `/home`
-- `/var/lib/mysql`
-- `/var/lib/postgresql`
 - `/var/www`, `/var/www/moodledata`, etc
-- Carpetas con dumps de bases de datos
-- Carpetas con dumps de los containers
+- Carpetas con dumps de bases de datos (creados con pg_dump, mysqldump)
+- Carpetas con [dumps de los containers](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Backup,-clonado-y-acarreo-de-containers-LXC)
 - etc
-
-> MySQL: requiere parar mysql ojo: usar mysqldump en su lugar
-
-> PostgreSQL lo mismo: usar pg_dump en su lugar
 
 Explicación: 
 
