@@ -15,7 +15,8 @@ Explicación:
 - $(date '+%Y-%m-%d') es para que esté versionado
 - En /etc se va a backupear los scripts que estén en /etc/cron.daily y en /etc/cron.weekly
 - En /var/spool/cron todos los cron que hayan hecho los usuarios con su comando crontab -e
-  - Aporte de [Fernando Leiva](https://www.youtube.com/@fer_leiva/): una razón importante para backupear esta ruta, es por que el parámetro -r en `crontab -r` *podría restartearte* los cron: razón de más para cuidar esas configuraciones, sobre todo al escribir apuradamente `crontab -e`
+
+> Aporte de [Fernando Leiva](https://www.youtube.com/@fer_leiva/): una razón importante para backupear esta ruta, es por que el parámetro -r en `crontab -r` *podría restartearte* los cron: razón de más para cuidar esas configuraciones, sobre todo al escribir apuradamente `crontab -e`
 
 ## Transferencia a otro lado
 
