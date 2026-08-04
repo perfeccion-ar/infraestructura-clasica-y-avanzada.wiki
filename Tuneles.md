@@ -65,6 +65,17 @@ ssh bunker4-bastion
 
 Si este comando funciona, LazySSH podrá usar la misma entrada y no será necesario repetir el nombre del servidor, el usuario ni el puerto en cada forwarding.
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f34b5bc5-fdc6-4d91-a964-ce60a1a42ca2" />
+
+Si pulsan f (Forwarding), tenemos:
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1f7316f1-7dfa-4af4-9f95-6796516b0c8c" />
+
+y ademas
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1395f93f-c489-42a9-b3f5-6749a6201e03" />
+
+
 ## Cómo interpretar los campos
 
 | Campo | Significado |
@@ -87,6 +98,7 @@ De esta manera, el puerto solamente será accesible desde el mismo equipo en el 
 ---
 
 ## 1. Local forwarding
+
 
 El forwarding local se utiliza para acceder **desde nuestra computadora** a un servicio que se encuentra en la VPS o en otra máquina accesible desde ella.
 
