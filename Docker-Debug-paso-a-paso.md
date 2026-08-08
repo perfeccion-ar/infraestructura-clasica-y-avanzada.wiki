@@ -135,7 +135,9 @@ Y la probamos. Nos va a decir básicamente, que no tenemos pip en ubuntu 24
 
 También debemos tener Docker Desktop instalado, no cualquier Docker.
 
-Opción 1: seguir las instrucciones de [Docker DX](https://www.docker.com/blog/debug-docker-builds-with-visual-studio-code). Pero es un tanto problemático: hay que abrir y cerrar el vscode tras instalarlo, a veces el exec para meterse al container se bloquea y hay que, si, reiniciar el vscode otra vez).
+Opción 1: seguir las instrucciones de [Docker DX](https://www.docker.com/blog/debug-docker-builds-with-visual-studio-code). 
+
+> Disclaimer: es un tanto problemático e inestable: hay que abrir y cerrar el vscode tras instalarlo, a veces el exec para meterse al container se bloquea y hay que, si, reiniciar el vscode otra vez).
 
 Éste es el `.vscode/launch.json` que hay que poner en la carpeta del proyecto:
 
