@@ -1,6 +1,8 @@
 
 > (2024) Pancutan - https://about.me/elbunker
 
+Relacionado: otro skill que deberían saber manejar todo Sysadmin: https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Docker-Debug-paso-a-paso
+
 Expuesto en conferencia **Suckless scripting** - *Con Bash trabajamos y nos divertimos* - [Sábado 12 de octubre de 2024 para /var/mdz, Campus Barcala](https://docs.google.com/presentation/d/1B9JpC7eAKHpGicATZOaPUS5fOfBhiTnC/edit?usp=sharing&ouid=109031625076744985252&rtpof=true&sd=true)
 
 > Recomendado: vea primero este video de Fernando Leiva: [Desde cero #13 - ¡Aprendemos a hacer scripts!](https://www.youtube.com/watch?v=ba4G8FGvK2o)
