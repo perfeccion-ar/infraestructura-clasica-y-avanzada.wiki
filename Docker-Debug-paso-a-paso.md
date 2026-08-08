@@ -63,9 +63,17 @@ Se murió, no arrancó?, no importa → figura en `docker ps -a`, entonces
 
     docker debug container-roto
 
-Y le entramos y lo miramos. Como sale arriba en el video de pabpereza, podemos tirar apt, usar el comando install de NixOS, ver el entrypoint con el comando `entrypoint`, que le pasa que descarrila cuando arranca la instancia, etc.
+Y le entramos y lo miramos. Como sale arriba en el video de pabpereza, podemos hacer varias cosas como
 
-## Imagen que falla en el build. Detenerse justo donde falla y mirar:
+- Correr apt-get
+- Usar el comando `install` de NixOS, que dejar varias herramientas montadas en un volumen
+- Examinar el entrypoint con el comando `entrypoint`
+
+En definitiva, ver que se está descarrilando cuando arranca la instancia, etc.
+
+## Imagen **que falla en el build**
+
+Esto es para detenerse justo donde falla:
 
 ```shell
 docker buildx debug build .
