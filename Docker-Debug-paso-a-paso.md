@@ -2,7 +2,8 @@
 Hay dos cosas que todo Sysadmin y Devop debería saber debuggear:
 
 - Bash scripts, desarrollado en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Uso-e-instalaci%C3%B3n-del-Bash-Debugger
-- Dockerfile
+- Builds de Dockerfile
+- Instancias de docker que no arrancan
 
 Hay muchos trucos para debuggear builds de Docker, pero ninguno es claro respecto de hacerlo PASO a PASO.
 
