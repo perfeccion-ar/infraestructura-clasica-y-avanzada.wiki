@@ -162,13 +162,16 @@ Opción 1: seguir las instrucciones de [Docker DX](https://www.docker.com/blog/d
 
 Opción 2 (descartado por ahora):
 
-Usar este plugin no oficial desactualizado, del `buildg` que usamos recien en la terminal (ahi anda bien, en vscode esta viejo) - Ver en <https://github.com/ktock/vscode-buildg>.REquiere de instalarlo con `code --install-extension buildg-v0.2.0.vsix`, y revisar su launch.json en <https://github.com/ktock/vscode-buildg/blob/main/sampleWorkspace/.vscode/launch.json> porque está depreacted.
+Usar este plugin **no oficial** y **desactualizado**, del `buildg` que usamos recién en la terminal. Hay una versión en la lista de plugins de VSCode, pero está viejo - Ver en <https://github.com/ktock/vscode-buildg>.
+
+Requiere de instalarlo con `code --install-extension buildg-v0.2.0.vsix`, y de revisar su launch.json en <https://github.com/ktock/vscode-buildg/blob/main/sampleWorkspace/.vscode/launch.json> porque está depreacted.
 
 ---
 
-Mas opciones que se encuentran típicamente en Internet o que arrojan las poco imaginativas IA
+## Más opciones
 
-Yes, you can **debug a Dockerfile step by step** using a few different techniques. While Docker doesn't have a built-in "step-through debugger," here are some effective ways to simulate that experience:
+Opciones que se encuentran típicamente en Internet para lograr un debug casi "paso a paso":
+
 ---
 
 ### 1. **Use `--target` with multi-stage builds**
