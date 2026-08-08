@@ -55,7 +55,7 @@ Luego, siguiendo la guía de https://docs.docker.com/reference/cli/docker/debug/
 
 Se puede usar de varias formas. Es su forma más simple:
 
-## Revisar una imagen
+## Revisar una imagen, que aunque haya pasado el build, se cae durante durante el run o el docker compose up
 
 Ejemplo
 
