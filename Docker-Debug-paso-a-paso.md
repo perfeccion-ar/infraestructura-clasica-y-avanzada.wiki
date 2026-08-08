@@ -4,14 +4,35 @@ Hay dos cosas que todo Sysadmin y Devop debería saber debuggear:
 - Bash scripts, desarrollado en https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Uso-e-instalaci%C3%B3n-del-Bash-Debugger
 - Dockerfile
 
-Hay muchos trucos para debuggear builds de Docker, pero ninguno es claro respecto de hacerlo
+Hay muchos trucos para debuggear builds de Docker, pero ninguno es claro respecto de hacerlo PASO a PASO.
 
+El mejor hasta ahora es en cierta forma [Depura tus builds de Docker en VS Code como un PRO 🐳 | Docker Buildx Debug paso a paso](https://www.youtube.com/watch?v=PD1OYedbP1w), de PabPereza. Pero nunca menciona que se debe usar Docker Desktop (incluso en Linux) y no las instalaciones clásicas basadas en los paquetes `docker.io`
 
+## Ubuntu: desarrollar
 
-Pabpereza <https://www.youtube.com/watch?v=PD1OYedbP1w> / Depura tus builds de Docker en VS Code como un PRO 🐳 | Docker Buildx Debug paso a paso
+## Archlinux
 
-Necesita docker-desktop. En arch ver en el Replicar instalación
-Ver ejemplo chiquito en <https://docs.docker.com/reference/cli/docker/debug/#examples>
+Para instalar Docker Desktop, desinstalamos primero el Docker "de siempre", el que podríamos haber instalado mediante el consabido `sudo pacman -S docker && sudo usermod -aG docker $USER`
+
+Para desinstalar sin dejar rastros:
+
+```
+sudo systemctl stop docker.socket
+sudo systemctl stop docker
+sudo systemctl disable docker
+
+sudo pacman -Rns docker docker-compose docker-buildx
+
+sudo reboot # No queda otra, deja muchos servicios corriendo
+
+sudo rm -rf /var/lib/docker && sudo rm -rf /var/lib/containerd
+```
+
+Y ahí sí,
+
+    yay docker-desktop
+
+Luego setear esto en `~/.bashrc` o shell equivalente
 
 ```shell
 export BUILDX_EXPERIMENTAL=1
@@ -19,25 +40,27 @@ export BUILDKIT_PROGRESS=plain
 export BUILDKIT_COLORS="run=green:warning=yellow:error=red:cancel=cyan"
 ```
 
-Luego
+Luego, siguiendo la guía de https://docs.docker.com/reference/cli/docker/debug/#examples
 
-Se puede usar de varias formas
+Se puede usar de varias formas. Es su forma más simple:
 
-Para revisar una imagen
+## Revisar una imagen
+
+Ejemplo
 
     docker debug prakhar1989/catnip
 
-Para revisar una instancia que se cae
+## Revisar una instancia que se cae
 
     docker run --name container-roto prakhar1989/catnip sh (no usar --rm)
 
-(se murió, no arrancó), no importa: figura en docker ps -a, entonces
+Se murió, no arrancó?, no importa → figura en `docker ps -a`, entonces
 
     docker debug container-roto
 
 Y le entramos y lo miramos. Como sale arriba en el video de pabpereza, podemos tirar apt, usar el comando install de NixOS, ver el entrypoint con el comando `entrypoint`, que le pasa que descarrila cuando arranca la instancia, etc.
 
-### Imagen que falla en el build
+## Imagen que falla en el build. Detenerse justo donde falla y mirar:
 
 ```shell
 docker buildx debug build .
@@ -52,46 +75,56 @@ docker buildx debug --invoke /bin/sh --on=error build .
 Eso hace que se pare en un shell cuando algo anda mal, ejemplo:
 
 ```
-33 | >>>     && pip -v install -e git+ssh://git@g1tl4b007.sensar.nl/image_ingestion/images_db.git@${API_VERSION}#egg=images_db
+33 | >>>     && pip -v install django
 Launching interactive container. Press Ctrl-a-c to switch to monitor console
 Interactive container was restarted with process "wc0kkhenh3dx1rtsj51tbf9hv". Press Ctrl-a-c to switch to the new container
 #
 ```
 
-Si probamos ahi el comando vamos a ver que ene ubuntu 24 no viene pip ni python defecto
+Si probamos ahí ese comando, vamos a ver que en ubuntu 24 no viene pip ni python por defecto. 
 
-Pero que pasa si queremos parar ANTES, más ANTES de que falle la línea? ver:
+Pero qué pasa si queremos parar ANTES, más ANTES de que falle la línea? Es decir, "debug paso a paso":
 
-### Para meter breakpoints: teniendo instalado docker-desktop como dijimos, necesitamos
+## Breakpoints en Docker Debug, bajo terminal
+
+Teniendo instalado docker-desktop como dijimos, necesitamos algo más
 
 - <https://github.com/ktock/buildg>
-- O nerdctl, por que buildg forma parte de esas utilidades, <https://github.com/containerd/nerdctl/blob/main/docs/builder-debug.md>
+- O nerdctl, porque buildg forma parte de esas utilidades, <https://github.com/containerd/nerdctl/blob/main/docs/builder-debug.md>
+
+En Archlinux
 
 ```shell
 sudo pacman -S rootlesskit
 yay -S buildg
 ```
 
-Ahora si: atención al punto final
+Atención al punto final:
 
     buildg debug -f Dockerfile .
 
-Ahora si, tenemos next, list, break, help, breakpoints, reload, un lindo log
-y el mas importante, `exec`, que nos tira a un shell donde podemos probar cosas
+¡Ahora si! tenemos los comandos de todo debugger:  next`, `list`, `break`, `help`, `breakpoints`, `reload`, un lindo log
+y lo más importante, `exec`, que nos tira a un shell donde podemos probar cosas
 
-Por ejemplo llegamos al breakpoint, hacemos list para estar seguro que estamos antes de la linea que va a fallar, `pip -v install -e git+ssh://git@g1tl4b007.sensar.nl/image_ingestion/images_db.git` y en ese momento, `exec bash`
+Por ejemplo, marcamos un breakpoint a una linea, tipo `break 20`, escribimos `next` o `continue`. Llegamos al breakpoint, hacemos `list` para estar seguro que estamos antes de la linea que va a fallar, 
 
-Y si la probamos, ahi nos dice eh ameo no tenemos pip en ubuntu 24
+    pip -v install -e django
 
-### VisualStudioCode
+y en ese momento
 
-> <https://www.docker.com/blog/debug-docker-builds-with-visual-studio-code/>
+    exec bash
 
-Para usar lo anterior hay que tener Docker Desktop como dijimos. Se puede hacer como dice en esa url, con el plugin docker dx, medio mañoso (hay que abrir y cerrar el vscode tras instalarlo, a veces el exec para meterse al container se bloquea y hay que, si, reiniciar el vscode otra vez).
+Y la probamos. Nos va a decir básicamente, que no tenemos pip en ubuntu 24
 
-La otra es usar este plugin no oficial desactualizado, del buildg que usamos recien en la terminal (ahi anda bien, en vscode esta viejo) <https://github.com/ktock/vscode-buildg>, y que hay que instalar con `code --install-extension buildg-v0.2.0.vsix`, pero que su launch.json en <https://github.com/ktock/vscode-buildg/blob/main/sampleWorkspace/.vscode/launch.json> hay que tocarlo un poco mas.
+> Ese error en particular entre Ubuntu y ciertos viejos Python, se resuelve instalando Miniconda en el container, o usando un container con un Python específico buildeado con Ubuntu, o si se quiere una combinación exacta de Ubuntu + un Python viejo, buscar en Launchpad los repositorios de [Deadsnake](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa)
 
-Sigamos con docker n dx mañosito, éste es el `.vscode/launch.json` que hay que poner en la carpeta del proyecto:
+### Debug paso a paso en Visual Studio Code
+
+También debemos tener Docker Desktop instalado, no cualquier Docker.
+
+Opción 1: seguir las instrucciones de [Docker DX](https://www.docker.com/blog/debug-docker-builds-with-visual-studio-code). Pero es un tanto problemático: hay que abrir y cerrar el vscode tras instalarlo, a veces el exec para meterse al container se bloquea y hay que, si, reiniciar el vscode otra vez).
+
+Éste es el `.vscode/launch.json` que hay que poner en la carpeta del proyecto:
 
 ```json
 {
@@ -112,15 +145,18 @@ Sigamos con docker n dx mañosito, éste es el `.vscode/launch.json` que hay que
 }
 ```
 
+Opción 2 (descartado por ahora):
+
+Usar este plugin no oficial desactualizado, del `buildg` que usamos recien en la terminal (ahi anda bien, en vscode esta viejo) - Ver en <https://github.com/ktock/vscode-buildg>.REquiere de instalarlo con `code --install-extension buildg-v0.2.0.vsix`, y revisar su launch.json en <https://github.com/ktock/vscode-buildg/blob/main/sampleWorkspace/.vscode/launch.json> porque está depreacted.
+
 ---
 
-VIEJO:
+Mas opciones que se encuentran típicamente en Internet o que arrojan las poco imaginativas IA
 
 Yes, you can **debug a Dockerfile step by step** using a few different techniques. While Docker doesn't have a built-in "step-through debugger," here are some effective ways to simulate that experience:
-
 ---
 
-### 🧩 1. **Use `--target` with multi-stage builds**
+### 1. **Use `--target` with multi-stage builds**
 
 Split your Dockerfile into multiple stages and use `--target` to stop at a specific stage.
 
@@ -164,7 +200,7 @@ docker exec -it <container_id> /bin/bash
 
 ---
 
-### 🔍 3. **Use `docker commit` to save intermediate containers**
+### 3. **Use `docker commit` to save intermediate containers**
 
 If a build fails or you want to inspect a layer:
 
@@ -175,9 +211,8 @@ docker commit <container_id> debug-image
 docker run -it debug-image /bin/bash
 ```
 
----
 
-### 🧪 4. **Use `--progress=plain` for detailed logs**
+### 4. **Use `--progress=plain` for detailed logs**
 
 ```bash
 docker build --progress=plain -t myimage .
@@ -185,6 +220,4 @@ docker build --progress=plain -t myimage .
 
 This gives you more verbose output to see what’s happening at each step.
 
----
-
-Would you like me to refactor your Dockerfile into a multi-stage version for step-by-step building?
+**Idea simple para agilizar el debugging**: pedirle a una IA que refactoree el Dockerfile como una versión multi-stage, para tener una "pseudo" sesión de building paso a paso.
