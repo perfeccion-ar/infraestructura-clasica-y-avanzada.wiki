@@ -201,7 +201,7 @@ docker build --target tools -t debug-tools .
 
 ---
 
-### 🐚 2. **Insert temporary `RUN sleep` or `RUN tail -f`**
+### 2. **Insert temporary `RUN sleep` or `RUN tail -f`**
 
 This lets you pause the build and inspect the container:
 
