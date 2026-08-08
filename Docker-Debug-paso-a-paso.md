@@ -11,7 +11,7 @@ El mejor hasta ahora es en cierta forma [Depura tus builds de Docker en VS Code 
 
 ## Ubuntu
 
-(Desarrollar) - esta guía está enfocada en máquinas de desarrolladores, típicamente con Archlinux, repletos de herramientas avanzadas.
+(Armar) - esta guía está enfocada en máquinas de desarrolladores, típicamente con Archlinux, repletos de herramientas avanzadas.
 
 Ubuntu y derivados normalmente se usan en producción, donde los builds ya no deberían estar fallando.
 
