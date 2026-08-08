@@ -13,7 +13,7 @@ Claramente: este programa, Docker Desktop debe estar lanzado, de otra forma corr
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/6c7d9478-e43a-40b7-ad4e-7e830586b8c2" />
 
-<h6> ↑↑↑ Ejemplo en lanzador de XFCE ↑↑↑</h6>
+↑↑↑ Ejemplo en lanzador de XFCE ↑↑↑
 
 ## Ubuntu
 
