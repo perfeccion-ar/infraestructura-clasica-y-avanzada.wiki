@@ -7,9 +7,13 @@ Hay dos cosas que todo Sysadmin y Devop debería saber debuggear:
 
 Hay muchos trucos para debuggear builds de Docker, pero ninguno es claro respecto de hacerlo PASO a PASO.
 
-El mejor hasta ahora es en cierta forma [Depura tus builds de Docker en VS Code como un PRO 🐳 | Docker Buildx Debug paso a paso](https://www.youtube.com/watch?v=PD1OYedbP1w), de PabPereza. Pero nunca menciona que se debe usar Docker Desktop (incluso en Linux) y no las instalaciones clásicas basadas en los paquetes `docker.io`
+El mejor hasta ahora es en cierta forma [Depura tus builds de Docker en VS Code como un PRO 🐳 | Docker Buildx Debug paso a paso](https://www.youtube.com/watch?v=PD1OYedbP1w), de PabPereza. Pero nunca menciona que para debuggear **se debe usar Docker Desktop** (incluso en Linux) y no las instalaciones clásicas basadas en los paquetes `docker.io`
 
-## Ubuntu: desarrollar
+## Ubuntu
+
+(Desarrollar) - esta guía está enfocada en máquinas de desarrolladores, típicamente con Archlinux, repletos de herramientas avanzadas.
+
+Ubuntu y derivados normalmente se usan en producción, donde los builds ya no deberían estar fallando.
 
 ## Archlinux
 
