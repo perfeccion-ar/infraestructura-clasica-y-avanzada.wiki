@@ -124,7 +124,10 @@ Se va a parar al principio
 ¡Ahora si! tenemos los comandos de todo debugger:  `next`, `list`, `break`, `help`, `breakpoints`, `reload`, un lindo log
 y lo más importante, `exec`, que nos tira a un shell donde podemos probar cosas
 
-Por ejemplo, marcamos un breakpoint a una linea, tipo `break 20`, escribimos `next` o `continue`. Llegamos al breakpoint, hacemos `list` para estar seguro que estamos antes de la linea que va a fallar, supongamos
+Por ejemplo
+
+- Vamos poniendo `next` o `n` en cada línea (no soporta solo `Enter`: hay que usar siempre `next` o `n`
+- O directamente marcamos un breakpoint en una línea, tipo `break 20`. Luego escribimos `continue` o `c`. Llegamos al breakpoint, hacemos `list` para estar seguro que estamos antes de la línea que va a fallar, supongamos
 
 20:    pip -v install -e django
 
