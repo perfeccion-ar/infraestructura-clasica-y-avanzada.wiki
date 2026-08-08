@@ -13,7 +13,7 @@ El mejor hasta ahora es en cierta forma [Depura tus builds de Docker en VS Code 
 
 (Armar) - esta guía está enfocada en máquinas de desarrolladores, típicamente con Archlinux, repletos de herramientas avanzadas.
 
-Ubuntu y derivados normalmente se usan en producción, donde los builds ya no deberían estar fallando.
+Ubuntu y derivados normalmente se usan en producción, donde los builds ya llegan hechos (ej: en Kubernetes no se hacen builds, directamente se consumen las imágenes ya subidas a los registry).
 
 ## Archlinux
 
