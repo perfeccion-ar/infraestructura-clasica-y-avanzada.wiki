@@ -358,7 +358,7 @@ El servicio debería detectar la dirección IP pública de la VPS, en lugar de l
 
 La letra `h` de `socks5h` hace que la resolución DNS también se realice a través del proxy. Esto evita que la consulta DNS se resuelva directamente desde nuestra red local.
 
-Este truco tiene especial relevancia, para usar como nuestra VPN de salida propia. Si tenemos por ejemplo una VPS o un server contratado afuera... vea este ejemplo:
+Este truco tiene especial relevancia, para usar como nuestra VPN de salida propia. Si tenemos por ejemplo una VPS o un server contratado afuera... vea este ejemplo usando la ip del server productivo que usamos en el Taller:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/171a9a13-b6ac-4530-8758-2f9368a97589" />
 
@@ -378,6 +378,9 @@ También es conveniente activar la opción equivalente a:
 ```text
 Proxy DNS when using SOCKS v5
 ```
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d895874e-b529-4e84-a067-d8fda2a30be3" />
+
 
 > **Advertencia:** no usen `0.0.0.0` como Bind Address para un proxy SOCKS salvo que sepan exactamente por qué lo necesitan. De lo contrario, podrían dejar el proxy disponible para otros equipos de la red.
 
