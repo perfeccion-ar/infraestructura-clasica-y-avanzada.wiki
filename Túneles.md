@@ -358,6 +358,11 @@ El servicio debería detectar la dirección IP pública de la VPS, en lugar de l
 
 La letra `h` de `socks5h` hace que la resolución DNS también se realice a través del proxy. Esto evita que la consulta DNS se resuelva directamente desde nuestra red local.
 
+Este truco tiene especial relevancia, para usar como nuestra VPN de salida propia. Si tenemos por ejemplo una VPS o un server contratado afuera... vea este ejemplo:
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/171a9a13-b6ac-4530-8758-2f9368a97589" />
+
+
 ### Configuración en Firefox
 
 En la configuración manual del proxy indiquen:
