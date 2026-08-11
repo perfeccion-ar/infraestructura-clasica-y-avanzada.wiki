@@ -191,6 +191,46 @@ psql -h 127.0.0.1 -p 15432 -U usuario -d basedatos
 
 Aunque el cliente se conecta a `127.0.0.1:15432`, el destino real es `10.10.153.13:5432`, alcanzado a través del Bastión.
 
+### Atajos y alias para poner en `~/.ssh/config`
+
+Felicitaciones: ya habiendo entendido lo anterior, puede copiar y adaptar mi configuración:
+
+```
+## Tuneles Bunker 4
+
+# ssh bunker4-bastion
+Host bunker4-bastion
+    HostName bunker4.perfeccion.ar
+    User sergio
+    Port 10224
+    
+    # Requieren que el comando `ssh bunker4-bastion` esté corriendo:
+    #
+    # Túnel para llegar al puerto 5432 del container con PostgreSQL, vía DBeaver, pgAdmin4, o por consola:
+    # - psql -h 127.0.0.1 -p 50001 -U postgres -d postgres
+    LocalForward 127.0.0.1:50001 10.10.153.13:5432
+
+    # Túnel para llegar por http al python3 -m http.server de prueba que dejé en sergio02
+    # - curl 127.0.0.1:50002
+    LocalForward 127.0.0.1:50002 10.10.153.16:8000
+    
+# Ya no hace falta ir por el puerto 50000, es un ProxyJump, solo hacer
+# ssh bunker4-sergio02
+Host bunker4-container-sergio02
+    HostName 10.10.153.16
+    User root
+    Port 22
+    ProxyJump bunker4-bastion
+
+```
+
+Y así de fácil se conecta desde una máquina local al PostgreSQL para alumnos.
+
+Solo requiere que el comando `ssh bunker4-bastion` esté activo
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9db64f9c-5f90-4174-8dbf-4994c9135e81" />
+
+
 ---
 
 ## 2. Remote forwarding
