@@ -87,6 +87,7 @@ y además
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1395f93f-c489-42a9-b3f5-6749a6201e03" />
 
+Veamos para que sirve todo eso:
 ---
 
 ## 1. Local forwarding
@@ -94,13 +95,13 @@ y además
 
 El forwarding local se utiliza para acceder **desde nuestra computadora**:
 
-- A un servicio que se encuentra en la VPS (lo llamaremos Salto 1)
+- A un servicio que se encuentra en el bastión (lo llamaremos Salto 1)
 - A un servicio que se encuentra en otra máquina accesible desde ella (lo llamaremos Salto 2)
 
 <img width="100%" alt="salto hiperespacial" src="https://github.com/user-attachments/assets/23e8e4d2-70b9-4ace-821c-4cf839797ac1" />
 
 
-### Ejemplo Salto 1: acceder a una aplicación web escondida en el bastion
+### Ejemplo Salto 1: acceder a un servicio escondido en el bastión. 
 
 Por supuesto, **los bastiones no son para alojar aplicaciones web**. Son una zona desmilitarizada, una DMZ, un puesto de guardia, una zona de frontera donde no tenemos permisos de root.
 
@@ -110,7 +111,7 @@ Supongamos que hemos entrado al bastión así
 
     ssh bunker4-bastion
 
-(si hemos seteado las lineas anteriores en `~/.ssh/config`)
+(si hemos seteado las líneas anteriores en `~/.ssh/config`)
 
 O así
 
@@ -140,7 +141,7 @@ En definitiva, no se puede acceder a ese 8080 directamente desde Internet.
 
 Ahora bien, la idea no es publicar cosas en el bastión. De hecho como es una DMZ, y no tenemos root, no podremos hacer gran cosa.
 
-Como dijimos, cada padawan recibe su container LXC en el Proxmox. Y allí es root. Puede llegar a través de la interface web PVE, o a través de SSH. Ejemplo en dos saltos, a través del bastión:
+Como dijimos, cada padawan recibe su container LXC en el Proxmox. Y allí es root. Puede llegar a través de la [interface web PVE](https://bunker4.perfeccion.ar:10050), o a través de SSH, que nos brinda muchas otras ventajas. Ejemplo en dos saltos, a través del bastión:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/8c1a7c8b-4558-4d6f-8d23-d883c981cd6c" />
 
