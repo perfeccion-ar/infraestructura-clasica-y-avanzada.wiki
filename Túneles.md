@@ -246,55 +246,6 @@ Por supuesto si en vez de ese modesto curl, como dijimos, hubiera un Nginx Proxy
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/ae887143-4571-41b4-82d7-dd2c3900ea66" />
 
-
-### Publicar el puerto en todas las interfaces de la VPS
-
-Si utilizáramos:
-
-| Campo | Valor |
-|---|---|
-| **Type** | `Remote` |
-| **Port** | `9000` |
-| **Host** | `localhost` |
-| **Host Port** | `8000` |
-| **Bind Address** | `0.0.0.0` |
-| **Mode** | `Only forward` |
-
-El comando equivalente sería:
-
-```bash
-ssh -N -R 0.0.0.0:9000:localhost:8000 bunker4-bastion
-```
-
-En teoría, esto solicita que el puerto `9000` escuche en todas las interfaces de la VPS. Sin embargo, OpenSSH normalmente restringe los forwardings remotos a la interfaz local.
-
-Para aceptar la publicación externa, el servidor puede necesitar estas opciones en `/etc/ssh/sshd_config`:
-
-```text
-AllowTcpForwarding yes
-GatewayPorts clientspecified
-```
-
-Después de modificar la configuración, hay que validarla:
-
-```bash
-sudo sshd -t
-```
-
-Solo si el comando anterior no devuelve errores, se puede reiniciar el servicio. Según la distribución, será uno de estos:
-
-```bash
-sudo systemctl restart ssh
-```
-
-```bash
-sudo systemctl restart sshd
-```
-
-También habría que habilitar el puerto correspondiente en el firewall de la VPS.
-
-> **Advertencia:** usar `0.0.0.0` puede exponer hacia Internet un servicio que corre en nuestra computadora. Para las primeras prácticas vamos a utilizar `127.0.0.1`.
-
 ---
 
 ## 3. Dynamic forwarding
@@ -324,7 +275,7 @@ El comando equivalente es:
 ssh -N -D 127.0.0.1:1080 bunker4-bastion
 ```
 
-El proxy SOCKS queda escuchando en nuestra computadora, en:
+El proxy SOCKS queda escuchando en **nuestra** computadora, en:
 
 ```text
 127.0.0.1:1080
