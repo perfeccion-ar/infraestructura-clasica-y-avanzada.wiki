@@ -10,10 +10,11 @@ Lado izquierdo
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e84a537a-16f2-44bd-a75b-15ad629efdef" />
 
-Entendiendo ese concepto (consumir solo nosotros cosas que estén adentro o detras de la VPS), **podemos hacer cosas más avanzadas**, como
+Entendiendo ese concepto (consumir solo nosotros cosas que estén adentro o detrás del bastión, como nuestra VPS de alumno), **podemos hacer cosas más avanzadas**, como
 
 - No depender en lo absoluto de una sospechosa VPN comercial para salir de nuestra máquina HACIA máquinas remotas
 - Publicar cosas al exterior que estén en nuestra máquina local, sin depender de una ip real ni de servicios pagos como Ngrok, ni Cloudflare tunnels: solo nuestra VPS proxeandonos.
+- USar varios servicios internos, como bases de datos, e incluso del Kubernetes de los alumnos.
 
 # Guía práctica de port forwarding con LazySSH
 
@@ -30,7 +31,7 @@ También vamos a distinguir los dos modos de ejecución:
 - **Only forward**: crea solamente el túnel, sin abrir una terminal remota.
 - **Forward + SSH**: crea el túnel y, al mismo tiempo, abre una terminal en la VPS.
 
-LazySSH funciona como una interfaz para el cliente OpenSSH instalado en el sistema. Por eso, cada ejercicio incluye también el comando `ssh` equivalente.
+LazySSH es optativo. Funciona como una interfaz para el cliente OpenSSH instalado en el sistema. Por eso, cada ejercicio incluye también el comando `ssh` equivalente.
 
 ## Escenario utilizado
 
@@ -148,11 +149,11 @@ Ahora bien, la idea no es publicar cosas en el bastión. Es más útil como una 
 Esto requiere de tener una sesión con el administrador, y de poner
 
 - Su llave pública, la de su equipo personal, en su usuario del bastión, y también en el root de su VPS/container
-- LA VPS/Container debe tener también la llave pública del usuario del bastión
+- La VPS/Container debe tener también la llave pública del usuario del bastión
 
 > [Hay varios videos sobre esto en el grupo](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc).
 
-Entonces, simplemente podemos llegar al puerto SSH de la VPS:
+Entonces, simplemente podemos llegar al puerto SSH de la VPS/Container:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/66f29a32-54fe-4e41-b3f5-5dc48f9cbf0b" />
 
@@ -167,38 +168,28 @@ Simplemente se puede llegar así, con un solo comando:
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/ae43f421-38bb-4c6c-84ec-61e693699d47" />
 
 
-### Variante: acceder a una base de datos de una red remota
+### Variante: acceder a una base de datos
 
-Supongamos que desde la VPS se puede acceder a un servidor PostgreSQL ubicado en:
-
-```text
-10.10.153.13:5432
+En el Proxmox del colegio tenemos varios servicios útiles para los alumnos. Docker Swarm, VMs, Kubernetes, e incluso un PostgreSQL ubicado en el container `10.10.153.13` puerto `5432`
 ```
 
-El formulario sería:
+Ese PostgreSQL por supuesto es para consumo interno, de container a container.
 
-| Campo | Valor |
-|---|---|
-| **Type** | `Local` |
-| **Port** | `15432` |
-| **Host** | `10.10.153.13` |
-| **Host Port** | `5432` |
-| **Bind Address** | `127.0.0.1` |
-| **Mode** | `Only forward` |
-
+Pero es muy común que corramos acederlo desde una interface más amable, como DBeaver.
+ 
 El comando equivalente sería:
 
 ```bash
 ssh -N -L 127.0.0.1:15432:10.10.153.13:5432 bunker4-bastion
 ```
 
-Desde nuestra computadora podríamos conectarnos así:
+Si no tenemos DBeaver, desde nuestra computadora podríamos conectarnos con el cliente de consola `psql`. Algo así:
 
 ```bash
 psql -h 127.0.0.1 -p 15432 -U usuario -d basedatos
 ```
 
-Aunque el cliente se conecta a `127.0.0.1:15432`, el destino real es `10.10.153.13:5432`, alcanzado a través de la VPS.
+Aunque el cliente se conecta a `127.0.0.1:15432`, el destino real es `10.10.153.13:5432`, alcanzado a través del Bastión.
 
 ---
 
@@ -212,7 +203,9 @@ En OpenSSH corresponde a la opción:
 -R
 ```
 
-### Ejemplo: permitir que la VPS acceda a un servidor web de nuestra PC
+### Ejemplo: permitir que **la VPS** acceda a un servicio web de nuestra PC.
+
+Esto es muy útil, si se tiene algo de imaginación. Por ejemplo en la VPS puede haber un servicio web... pero que el verdadero backend no está allí, sino en otro lado. Es parecido a lo que hace Cloudflare cuando proxea un dominio hacia otro lado. 
 
 Primero, en nuestra computadora, levantamos un servidor web:
 
@@ -249,9 +242,10 @@ El recorrido es:
 VPS:9000 → túnel SSH → nuestra PC → localhost:8000
 ```
 
-### Atención con `localhost`
+Por supuesto si en vez de ese modesto curl, como dijimos, hubiera un Nginx Proxy Manager, podríamos re encausar el tráfico hacia nuestra casa. Esto tiene varias utilidades, si se sabe aprovecharlas.
 
-En un forwarding **Remote**, el campo **Host** representa el destino visto desde el cliente SSH, es decir, desde nuestra computadora. En este ejemplo, `localhost:8000` es el servidor web que levantamos localmente.
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ae887143-4571-41b4-82d7-dd2c3900ea66" />
+
 
 ### Publicar el puerto en todas las interfaces de la VPS
 
