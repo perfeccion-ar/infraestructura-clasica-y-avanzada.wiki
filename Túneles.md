@@ -150,7 +150,7 @@ Esto requiere de tener una sesión con el administrador, y de poner
 - Su llave pública, la de su equipo personal, en su usuario del bastión, y también en el root de su VPS/container
 - LA VPS/Container debe tener también la llave pública del usuario del bastión
 
-> Hay varios videos sobre esto en el grupo.
+> [Hay varios videos sobre esto en el grupo](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc).
 
 Entonces, simplemente podemos llegar al puerto SSH de la VPS:
 
