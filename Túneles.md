@@ -244,7 +244,7 @@ VPS:9000 → túnel SSH → nuestra PC → localhost:8000
 
 Por supuesto si en vez de ese modesto curl, como dijimos, hubiera un Nginx Proxy Manager, podríamos re encausar el tráfico hacia nuestra casa. Esto tiene varias utilidades, si se sabe aprovecharlas.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ae887143-4571-41b4-82d7-dd2c3900ea66" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/ae887143-4571-41b4-82d7-dd2c3900ea66" />
 
 
 ### Publicar el puerto en todas las interfaces de la VPS
