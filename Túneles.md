@@ -148,21 +148,19 @@ Aquí se ve que hemos llegado al bastión por el puerto para alumnos, por ssh, m
 
 > Solo el root puede servicios por abajo del 1024 (ejemplo, el 80)
 
-Pero para llegar hasta ese puerto 8080 hay que atravesar el Modem, el Router Mikrotik, el Host Proxmox, y finalmente el bastión! 😁 - no, ni modo. No se llega directo desde internet. Y eso que escucha en el 0.0.0.0 del bastión ("Todas las interfaces"), porque normalmente los servicios escuchan en localhost, 127.0.0.1 (típicamente, las bases de datos)
+Pero para llegar hasta ese puerto 8080 hay que atravesar el Modem, el Router Mikrotik, el Host Proxmox, y finalmente el bastión! 😁 - no, ni modo. No se llega directo desde Internet. 
 
+Y eso que `python3 http.server 8080` escucha en el 0.0.0.0 del bastión ("todas las interfaces"), porque normalmente los servicios escuchan en localhost, 127.0.0.1 (típicamente, las bases de datos)
 
-En definitiva, no se puede acceder directamente desde Internet. Vamos a publicarlo temporalmente en el puerto `9000` de nuestra computadora.
+En definitiva, no se puede acceder a ese 8080 directamente desde Internet. 
 
-Si solo tenemos acceso acceso por SSH, ¿cómo hacemos para tunelearnos vía SSH a ese puerto HTTP?
-
-La respuesta sería hacer una conexión así
-
+¡Pero! Si tenemos acceso acceso por SSH, podemos tunelearnos vía SSH a ese puerto HTTP:
 
 <img width="100%" alt="tunel simple" src="https://github.com/user-attachments/assets/a6a18777-a2ea-4bc1-849e-cd7774569faf" />
 
 ## Ejemplo Salto 2
 
-Y si como alumno, ¿el servicio lo tengo corriendo en la VPS que me han asignado?
+Ahora bien, la idea no es publicar cosas en el bastión. De hecho como es una DMZ, y no tenemos root, no podremos hacer gran cosa.
 
 Como dijimos, cada padawan recibe su container LXC en el Proxmox. Y allí es root. Puede llegar a través de la interface web PVE, o a través de SSH. Ejemplo en dos saltos, a través del bastión:
 
