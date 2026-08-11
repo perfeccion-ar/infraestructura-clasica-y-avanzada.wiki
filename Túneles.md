@@ -130,7 +130,7 @@ Aquí se ve que hemos llegado al bastión por el puerto para alumnos, por ssh, m
 
 Pero para llegar hasta ese puerto 8080 hay que atravesar el Modem, el Router Mikrotik, el Host Proxmox, y finalmente el bastión! 😁 - no, ni modo. No se llega directo desde Internet. 
 
-Y eso que `python3 http.server 8080` escucha en el 0.0.0.0 del bastión ("todas las interfaces"), porque normalmente los servicios escuchan en localhost, 127.0.0.1 (típicamente, las bases de datos)
+> Y eso que `python3 http.server 8080` escucha en el 0.0.0.0 del bastión ("todas las interfaces"), porque normalmente los servicios escuchan en localhost, 127.0.0.1 (típicamente, las bases de datos)
 
 En definitiva, no se puede acceder a ese 8080 directamente desde Internet. 
 
