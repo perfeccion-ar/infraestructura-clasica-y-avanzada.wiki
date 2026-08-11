@@ -178,7 +178,7 @@ Entonces, simplemente podemos llegar al puerto SSH de la VPS. Algo así
 Supongamos que desde la VPS se puede acceder a un servidor PostgreSQL ubicado en:
 
 ```text
-10.20.0.15:5432
+10.10.153.13:5432
 ```
 
 El formulario sería:
@@ -187,7 +187,7 @@ El formulario sería:
 |---|---|
 | **Type** | `Local` |
 | **Port** | `15432` |
-| **Host** | `10.20.0.15` |
+| **Host** | `10.10.153.13` |
 | **Host Port** | `5432` |
 | **Bind Address** | `127.0.0.1` |
 | **Mode** | `Only forward` |
@@ -195,7 +195,7 @@ El formulario sería:
 El comando equivalente sería:
 
 ```bash
-ssh -N -L 127.0.0.1:15432:10.20.0.15:5432 bunker4-bastion
+ssh -N -L 127.0.0.1:15432:10.10.153.13:5432 bunker4-bastion
 ```
 
 Desde nuestra computadora podríamos conectarnos así:
@@ -204,7 +204,7 @@ Desde nuestra computadora podríamos conectarnos así:
 psql -h 127.0.0.1 -p 15432 -U usuario -d basedatos
 ```
 
-Aunque el cliente se conecta a `127.0.0.1:15432`, el destino real es `10.20.0.15:5432`, alcanzado a través de la VPS.
+Aunque el cliente se conecta a `127.0.0.1:15432`, el destino real es `10.10.153.13:5432`, alcanzado a través de la VPS.
 
 ---
 
