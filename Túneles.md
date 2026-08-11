@@ -173,7 +173,20 @@ Esto requiere de tener una sesión con el administrador, y de poner
 
 > Hay varios videos sobre esto en el grupo.
 
-Entonces, simplemente podemos llegar al puerto SSH de la VPS. Algo así
+Entonces, simplemente podemos llegar al puerto SSH de la VPS:
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/66f29a32-54fe-4e41-b3f5-5dc48f9cbf0b" />
+
+¿Se puede hacer más fácil?
+
+Si, si en `~/.ssh/config` agrega
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/db695e88-6001-4f7c-91f9-f091e739d73c" />
+
+Simplemente se puede llegar así, con un solo comando:
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ae43f421-38bb-4c6c-84ec-61e693699d47" />
+
 
 ### Variante: acceder a una base de datos de una red remota
 
