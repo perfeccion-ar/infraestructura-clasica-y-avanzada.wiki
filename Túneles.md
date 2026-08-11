@@ -42,7 +42,9 @@ Para los ejemplos vamos a suponer que:
 
 Antes de comenzar, cada alumno debe
 
-- generar una llave pública con `ssh-keygen -t ed25519` y dármela para que se la publique en el container bastión del Proxmox.
+- generar una llave pública con `ssh-keygen -t ed25519` y dármela (sergio@eim.esc.edu.ar) para que se la publique
+  - en su usuario del container Bastión del Proxmox.
+  - en el root de la VPS/Container que se le asigna al principio del cursado.
 - tener el siguiente bloque en el archivo `~/.ssh/config` de su computadora:
 
 ```sshconfig
@@ -55,9 +57,9 @@ Host bunker4-bastion
 En esta configuración:
 
 - `Host bunker4-bastion` define el alias que vamos a utilizar en LazySSH y en los comandos `ssh`.
-- `HostName bunker4.perfeccion.ar` indica el nombre real del servidor.
-- `User alumno` establece el usuario remoto.
-- `Port 10224` indica que el servidor SSH escucha en el puerto `10224`, en lugar del puerto predeterminado `22`.
+- `HostName bunker4.perfeccion.ar` indica el nombre real del servidor. Es en realidad, el dominio que apunta a la ip de la escuela.
+- `User alumno` establece el usuario remoto en el container Bastión.
+- `Port 10224` indica que el modem de la escuela escucha en el puerto `10224`, en lugar del puerto predeterminado `22` y reenvía hacia el container Bastión. 
 
 Es recomendable comprobar los permisos del archivo:
 
@@ -71,11 +73,13 @@ Luego prueben la conexión antes de comenzar con los túneles:
 ssh bunker4-bastion
 ```
 
-Si este comando funciona, LazySSH podrá usar la misma entrada y no será necesario repetir el nombre del servidor, el usuario ni el puerto en cada forwarding.
+Si este comando funciona, LazySSH tamvién podrá usar la misma entrada y no será necesario repetir el nombre del servidor, el usuario ni el puerto en cada forwarding.
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f34b5bc5-fdc6-4d91-a964-ce60a1a42ca2" />
 
-Si pulsan f (Forwarding), tenemos:
+¿Ya pudo entrar a su usuario en el Bastión? 
+
+Vamos a algo más avanzado: si pulsan f (Forwarding), tenemos:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1f7316f1-7dfa-4af4-9f95-6796516b0c8c" />
 
@@ -95,12 +99,6 @@ El forwarding local se utiliza para acceder **desde nuestra computadora**:
 
 <img width="100%" alt="salto hiperespacial" src="https://github.com/user-attachments/assets/23e8e4d2-70b9-4ace-821c-4cf839797ac1" />
 
-
-En OpenSSH corresponde a la opción:
-
-```text
--L
-```
 
 ### Ejemplo Salto 1: acceder a una aplicación web escondida en el bastion
 
