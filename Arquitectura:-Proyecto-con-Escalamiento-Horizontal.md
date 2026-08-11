@@ -2,11 +2,16 @@ Propuesta para aprender [Arquitectura de Software](https://roadmap.sh/software-d
 
 Caso de estudio: sistema que necesita escalar a muchos miles de usuarios 
 
-Video:
+Sesiones anteriores:
 
 - [Sesión 1](https://youtu.be/bPlYQMGd5Ok): Puesta en común - arquitectura
 - [Sesión 2](https://youtu.be/XNG23fJsqvk): Onboarding nuevos padawans, creación del repo "Tanque" y del dashboard del Trello. Explicación breve de Kanba. Gráficos Mermaid. Llaves ssh para Github y SSH. Clonación. Proxmox. Creación de container LXC con capacidad de anidamiento de Containers Docker.
 - [Sesión 3](https://youtu.be/GB27yOk1zIE): Cuentas con TOTP, diferencia entre cuentas PAM y cuentas PVE. Cómo se asignan containers y permisos a cada alumno, como se llega al container mediante dos pasos (salto al bastioón, salto al container), como hacerlo por el túnel, como exponer un servicio (python -m http.server) y hacer un segundo túnel para llegar a él. Y mucho de llaves ssh.
+- [Sesion 4](https://www.youtube.com/watch?v=v5J6asqxOW4): Exhibición de servicios a través de Nginx Proxy Manager: caso con página HTML simple, servida en un container con Apache, y mismo sistema reprogramado con Python+Flask+PostgreSQL. Ademas: caso de harcodeo (resolvconf) de DNS en container que no salía a Internet. Y como siempre, metaconocimiento de todo tipo: llaves SSH, usuarios.
+
+Otra: instalación de entornos virtuales para Python: Miniconda. Uso de Ctrl x Ctrl e para juntar varios comandos, dejarlos bien listos, y lanzarlos todo juntos.
+
+[Lista completa de videos](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc)
 
 Problema que resuelve: 
 
