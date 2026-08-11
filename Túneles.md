@@ -171,7 +171,6 @@ Simplemente se puede llegar así, con un solo comando:
 ### Variante: acceder a una base de datos
 
 En el Proxmox del colegio tenemos varios servicios útiles para los alumnos. Docker Swarm, VMs, Kubernetes, e incluso un PostgreSQL ubicado en el container `10.10.153.13` puerto `5432`
-```
 
 Ese PostgreSQL por supuesto es para consumo interno, de container a container.
 
