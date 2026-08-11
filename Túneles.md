@@ -14,7 +14,7 @@ Entendiendo ese concepto (consumir solo nosotros cosas que estén adentro o detr
 
 - No depender en lo absoluto de una sospechosa VPN comercial para salir de nuestra máquina HACIA máquinas remotas
 - Publicar cosas al exterior que estén en nuestra máquina local, sin depender de una ip real ni de servicios pagos como Ngrok, ni Cloudflare tunnels: solo nuestra VPS proxeandonos.
-- USar varios servicios internos, como bases de datos, e incluso del Kubernetes de los alumnos.
+- Usar varios servicios internos, como bases de datos, e incluso el [Kubernetes de los alumnos](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#conexi%C3%B3n-al-cluster).
 
 # Guía práctica de port forwarding con LazySSH
 
@@ -170,7 +170,7 @@ Simplemente se puede llegar así, con un solo comando:
 
 ### Variante: acceder a una base de datos
 
-En el Proxmox del colegio tenemos varios servicios útiles para los alumnos. Docker Swarm, VMs, Kubernetes, e incluso un PostgreSQL ubicado en el container `10.10.153.13` puerto `5432`
+En el Proxmox del colegio tenemos varios servicios útiles para los alumnos. Docker Swarm, VMs, [Kubernetes](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes#conexi%C3%B3n-al-cluster), e incluso un PostgreSQL ubicado en el container `10.10.153.13` puerto `5432`
 
 Ese PostgreSQL por supuesto es para consumo interno, de container a container.
 
