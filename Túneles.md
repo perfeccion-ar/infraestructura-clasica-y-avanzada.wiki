@@ -52,7 +52,7 @@ Host bunker4-bastion
     Port 10224
 ```
 
-En este configuración:
+En esta configuración:
 
 - `Host bunker4-bastion` define el alias que vamos a utilizar en LazySSH y en los comandos `ssh`.
 - `HostName bunker4.perfeccion.ar` indica el nombre real del servidor.
@@ -79,29 +79,9 @@ Si pulsan f (Forwarding), tenemos:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1f7316f1-7dfa-4af4-9f95-6796516b0c8c" />
 
-y ademas
+y además
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1395f93f-c489-42a9-b3f5-6749a6201e03" />
-
-
-## Cómo interpretar los campos
-
-| Campo | Significado |
-|---|---|
-| **Type** | Tipo de forwarding: Local, Remote o Dynamic. |
-| **Port** | Puerto que quedará escuchando al comienzo del túnel. Su ubicación depende del tipo elegido. |
-| **Host** | Equipo de destino al que se conectará el final del túnel. |
-| **Host Port** | Puerto del servicio de destino. |
-| **Bind Address** | Interfaz o dirección en la que escuchará el puerto inicial. |
-| **Mode** | Indica si se crea solamente el túnel o si además se abre una sesión SSH. |
-
-Una dirección de enlace segura para las prácticas es:
-
-```text
-127.0.0.1
-```
-
-De esta manera, el puerto solamente será accesible desde el mismo equipo en el que está escuchando.
 
 ---
 
