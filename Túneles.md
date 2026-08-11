@@ -128,13 +128,17 @@ Por supuesto, **los bastiones no son para alojar aplicaciones web**. Son una zon
 
 Pero me sirve este ejemplo para ilustrar en forma didáctica que *tenemos acceso, aunque sea solo por ssh*, y que por ahí podemos tunelear cosas locales... y cosas que están más adentro de la red.
 
-Supongamos que en el bastión tenemos una aplicación web escuchando solamente en:
+Supongamos que hemos entrado al bastión así
 
-```text
-127.0.0.1:8080
-```
+    ssh bunker4-bastion
 
-Es decir, hemos levantado un servicio simple, tipo
+(si hemos seteado las lineas anteriores en `~/.ssh/config`)
+
+O así
+
+    ssh -p 10224 sergio@bunker4.perfeccion.ar    
+
+Y una vez en el bastión, hemos levantado un servicio simple, tipo
 
     python3 -m http.server 8080
 
