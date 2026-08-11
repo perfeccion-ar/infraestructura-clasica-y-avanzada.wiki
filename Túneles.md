@@ -174,21 +174,21 @@ En el Proxmox del colegio tenemos varios servicios útiles para los alumnos. Doc
 
 Ese PostgreSQL por supuesto es para consumo interno, de container a container.
 
-Pero es muy común que corramos acederlo desde una interface más amable, como DBeaver.
+Pero es muy común que querramos accederlo desde una interface más amable, como DBeaver.
  
 El comando equivalente sería:
 
 ```bash
-ssh -N -L 127.0.0.1:15432:10.10.153.13:5432 bunker4-bastion
+ssh -N -L 127.0.0.1:50001:10.10.153.13:5432 bunker4-bastion
 ```
 
 Si no tenemos DBeaver, desde nuestra computadora podríamos conectarnos con el cliente de consola `psql`. Algo así:
 
 ```bash
-psql -h 127.0.0.1 -p 15432 -U usuario -d basedatos
+psql -h 127.0.0.1 -p 50001 -U usuario -d basedatos
 ```
 
-Aunque el cliente se conecta a `127.0.0.1:15432`, el destino real es `10.10.153.13:5432`, alcanzado a través del Bastión.
+Aunque el cliente se conecta a `127.0.0.1:50001`, el destino real es `10.10.153.13:5432`, alcanzado a través del Bastión.
 
 ### Atajos y alias para poner en `~/.ssh/config`
 
