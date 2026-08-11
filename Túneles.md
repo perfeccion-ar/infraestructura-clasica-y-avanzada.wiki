@@ -108,7 +108,13 @@ De esta manera, el puerto solamente será accesible desde el mismo equipo en el 
 ## 1. Local forwarding
 
 
-El forwarding local se utiliza para acceder **desde nuestra computadora** a un servicio que se encuentra en la VPS o en otra máquina accesible desde ella.
+El forwarding local se utiliza para acceder **desde nuestra computadora**:
+
+- A un servicio que se encuentra en la VPS (lo llamaremos Salto 1)
+- A un servicio que se encuentra en otra máquina accesible desde ella (lo llamaremos Salto 2)
+
+<img width="100%" alt="salto hiperespacial" src="https://github.com/user-attachments/assets/23e8e4d2-70b9-4ace-821c-4cf839797ac1" />
+
 
 En OpenSSH corresponde a la opción:
 
@@ -116,66 +122,56 @@ En OpenSSH corresponde a la opción:
 -L
 ```
 
-### Ejemplo: acceder a una aplicación web de la VPS
+### Ejemplo Salto 1: acceder a una aplicación web escondida en el bastion
 
-Supongamos que en la VPS tenemos una aplicación web escuchando solamente en:
+Por supuesto, **los bastiones no son para alojar aplicaciones web**. Son una zona desmilitarizada, una DMZ, un puesto de guardia, una zona de frontera donde no tenemos permisos de root.
+
+Pero me sirve este ejemplo para ilustrar en forma didáctica que *tenemos acceso, aunque sea solo por ssh*, y que por ahí podemos tunelear cosas locales... y cosas que están más adentro de la red.
+
+Supongamos que en el bastión tenemos una aplicación web escuchando solamente en:
 
 ```text
 127.0.0.1:8080
 ```
 
-Como el servicio escucha únicamente en la interfaz local de la VPS, no se puede acceder directamente desde Internet. Vamos a publicarlo temporalmente en el puerto `9000` de nuestra computadora.
+Es decir, hemos levantado un servicio simple, tipo
 
-Completen el formulario de LazySSH así:
+    python3 -m http.server 8080
 
-| Campo | Valor |
-|---|---|
-| **Type** | `Local` |
-| **Port** | `9000` |
-| **Host** | `localhost` |
-| **Host Port** | `8080` |
-| **Bind Address** | `127.0.0.1` |
-| **Mode** | `Only forward` |
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/44b6136c-f117-4a54-b8ec-e28bb2685752" />
 
-Esto equivale aproximadamente a:
+Aquí se ve que hemos llegado al bastión por el puerto para alumnos, por ssh, mediante el puerto 10224, y hemos levantado un servicio http en el puerto 8080
 
-```bash
-ssh -N -L 127.0.0.1:9000:localhost:8080 bunker4-bastion
-```
+> Solo el root puede servicios por abajo del 1024 (ejemplo, el 80)
 
-Una vez iniciado el túnel, en nuestra computadora podemos abrir:
+Pero para llegar hasta ese puerto 8080 hay que atravesar el Modem, el Router Mikrotik, el Host Proxmox, y finalmente el bastión! 😁 - no, ni modo. No se llega directo desde internet. Y eso que escucha en el 0.0.0.0 del bastión ("Todas las interfaces"), porque normalmente los servicios escuchan en localhost, 127.0.0.1 (típicamente, las bases de datos)
 
-```text
-http://127.0.0.1:9000
-```
 
-El recorrido de la conexión es:
+En definitiva, no se puede acceder directamente desde Internet. Vamos a publicarlo temporalmente en el puerto `9000` de nuestra computadora.
 
-```text
-Nuestra PC:9000 → túnel SSH → VPS → localhost:8080
-```
+Si solo tenemos acceso acceso por SSH, ¿cómo hacemos para tunelearnos vía SSH a ese puerto HTTP?
 
-### Atención con `localhost`
+La respuesta sería hacer una conexión así
 
-En un forwarding **Local**, el campo **Host** representa el destino visto desde la VPS. Por lo tanto, `localhost` significa **la propia VPS**, no nuestra computadora.
 
-### Práctica
+<img width="100%" alt="tunel simple" src="https://github.com/user-attachments/assets/a6a18777-a2ea-4bc1-849e-cd7774569faf" />
 
-Primero, en la VPS, levanten un servidor web sencillo:
+## Ejemplo Salto 2
 
-```bash
-python3 -m http.server 8080 --bind 127.0.0.1
-```
+Y si como alumno, ¿el servicio lo tengo corriendo en la VPS que me han asignado?
 
-Luego inicien el forwarding desde LazySSH y, en otra terminal de su computadora, prueben:
+Como dijimos, cada padawan recibe su container LXC en el Proxmox. Y allí es root. Puede llegar a través de la interface web PVE, o a través de SSH. Ejemplo en dos saltos, a través del bastión:
 
-```bash
-curl http://127.0.0.1:9000
-```
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8c1a7c8b-4558-4d6f-8d23-d883c981cd6c" />
 
-Deberían recibir el listado de archivos del directorio desde el cual ejecutaron el servidor web en la VPS.
+Esto requiere de tener una sesión con el administrador, y de poner
 
-Para detener el servidor de prueba, vuelvan a la terminal de la VPS y presionen `Ctrl+C`.
+- Su llave pública, la de su equipo personal, en su usuario del bastión, y también en el root de su VPS/container
+- LA VPS/Container debe tener también la llave pública del usuario del bastión
+
+> Hay varios videos sobre esto en el grupo.
+
+Entonces, simplemente podemos llegar al puerto SSH de la VPS. Algo así
 
 ### Variante: acceder a una base de datos de una red remota
 
