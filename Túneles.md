@@ -139,9 +139,9 @@ En definitiva, no se puede acceder a ese 8080 directamente desde Internet.
 
 ## Ejemplo Salto 2
 
-Ahora bien, la idea no es publicar cosas en el bastión. De hecho como es una DMZ, y no tenemos root, no podremos hacer gran cosa.
+Ahora bien, la idea no es publicar cosas en el bastión. Es más útil como una DMZ, y como no tenemos root, no podremos hacer gran cosa. ¿O sí?
 
-Como dijimos, cada padawan recibe su container LXC en el Proxmox. Y allí es root. Puede llegar a través de la [interface web PVE](https://bunker4.perfeccion.ar:10050), o a través de SSH, que nos brinda muchas otras ventajas. Ejemplo en dos saltos, a través del bastión:
+[Como dijimos, cada padawan recibe su container LXC en el Proxmox](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki#containers-lxd-de-los-alumnos). Y allí es root. Puede llegar a través de la [interface web PVE](https://bunker4.perfeccion.ar:10050), o a través de SSH, que nos brinda muchas otras ventajas. Ejemplo en dos saltos, a través del bastión:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/8c1a7c8b-4558-4d6f-8d23-d883c981cd6c" />
 
