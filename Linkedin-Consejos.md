@@ -25,10 +25,11 @@ Ej de perfil: https://www.linkedin.com/in/alonsosergio/
 - Si no tiene CV con empleos anteriores, siempre habrá gente que quiera contratarlo. La palabra Voluntariado en Google, por ejemplo, puede lograr milagros al cabo de unos meses: https://www.volunteerworld.com/es/volunteer-abroad/argentina
   - Ejemplo: https://www.volunteerworld.com/en/volunteer-program/marketing-and-media-assistant-in-spain-bilbao
 
-## Por afuera de Linkedin
+## Por afuera de Linkedin, incluso si ya tiene trabajo
+
+Afile el hacha
 
 - Participe en charlas en foros, en listas de correo
-
 - Concurra además a eventos. Haga Networking. Presente alguna charla
 
   Es **muy posible** que en una entrevista de trabajo se encuentre algún día con alguien que aunque sea lo haya visto poniéndose al día en Congresos, Ferias, etc, u opinando en listas de correo.
