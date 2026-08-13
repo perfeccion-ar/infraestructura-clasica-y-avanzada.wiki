@@ -25,12 +25,22 @@ Ej de perfil: https://www.linkedin.com/in/alonsosergio/
 - Si no tiene CV con empleos anteriores, siempre habrá gente que quiera contratarlo. La palabra Voluntariado en Google, por ejemplo, puede lograr milagros al cabo de unos meses: https://www.volunteerworld.com/es/volunteer-abroad/argentina
   - Ejemplo: https://www.volunteerworld.com/en/volunteer-program/marketing-and-media-assistant-in-spain-bilbao
 
-Y una vez obtenido el empleo, recuerde:
+## Por afuera de Linkedin
+
+- Participe en charlas en foros, en listas de correo
+
+- Concurra además a eventos. Haga Networking. Presente alguna charla
+
+  Es **muy posible** que en una entrevista de trabajo se encuentre algún día con alguien que aunque sea lo haya visto poniéndose al día en Congresos, Ferias, etc, u opinando en listas de correo.
+
+Y eso suma puntos, por que ya no es una cara desconocida, sino que es alguien que *está en el ambiente*.
+
+## Una vez obtenido el empleo, recuerde:
 
 - *Te contratan por tus habilidades duras, pero te despiden por las blandas*
 - Zenon de Citio: "Tenemos 2 orejas y una sola boca, para que podamos escuchar el doble de lo que hablamos"
 - Mucha atención a nuestros compañeros y líderes:
   - Leer bien entre líneas lo que se nos solicita.
-  - No quedarse jamas con dudas.
+  - No quedarse jamás con dudas.
   - Prestar máxima atención, focalizarse en lo que se espera de nosotros.
   - A la mayoría de las personas que los despiden, es porque hablan cuando no tienen que hablar, y porque callan cuando debieron hablar.
