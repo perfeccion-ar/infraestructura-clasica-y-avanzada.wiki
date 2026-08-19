@@ -2,9 +2,11 @@
 <img src="https://github.com/user-attachments/assets/bb7f5660-1cfb-4d3f-8b4c-e8ac0aa63b42" width="70%">
 </div>
 
-Actualizado julio 2026: **Instalación genérica de container para Docker**, que sirve para Swarm Master:
-
 Haremos todo con containers, para ahorrarnos el consumo que tienen las VMs. Las VMs están reservadas en nuestro Proxmox para casos muy especiales: como Windows Server, o Kubernetes.
+
+## Instalación de container con Docker
+
+> Esto sirve para cada uno de los nodos: el Swarm Master y los Workers
 
 1. Se baja una template especial de Debian, desde https://community-scripts.github.io/ProxmoxVE/scripts?id=docker mediante este comando en la terminal del Proxmox
 
