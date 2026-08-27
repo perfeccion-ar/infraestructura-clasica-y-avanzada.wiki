@@ -11,7 +11,7 @@ El mejor hasta ahora es en cierta forma [Depura tus builds de Docker en VS Code 
 
 Pero nunca menciona que para debuggear **se debe usar un contexto Docker Desktop** (incluso en Linux). Es decir, instalar Docker Desktop y que éste se genere (lo hace cada vez que arranca) desde el ícono" su propio contexto.
 
-Por ejemplo, `docker debug` no funcionará (al menos hasta la fecha de redacción de este artículo) en instalaciones clásicas basadas en los paquetes `docker.io`, so pena de tener variso errores aleatorios.
+Por ejemplo, `docker debug` no funcionará (al menos hasta la fecha de redacción de este artículo) en instalaciones clásicas basadas en los paquetes `docker.io`, so pena de tener varios errores aleatorios.
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/6c7d9478-e43a-40b7-ad4e-7e830586b8c2" />
 
