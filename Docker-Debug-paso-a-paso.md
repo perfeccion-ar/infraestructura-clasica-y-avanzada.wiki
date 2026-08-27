@@ -7,14 +7,27 @@ Hay dos cosas que todo Sysadmin y Devop debería saber debuggear:
 
 Hay muchos trucos para debuggear builds de Docker, pero ninguno es claro respecto de hacerlo PASO a PASO.
 
-El mejor hasta ahora es en cierta forma [Depura tus builds de Docker en VS Code como un PRO 🐳 | Docker Buildx Debug paso a paso](https://www.youtube.com/watch?v=PD1OYedbP1w), de PabPereza. Pero nunca menciona que para debuggear **se debe usar Docker Desktop** (incluso en Linux) y no las instalaciones clásicas basadas en los paquetes `docker.io`
+El mejor hasta ahora es en cierta forma [Depura tus builds de Docker en VS Code como un PRO 🐳 | Docker Buildx Debug paso a paso](https://www.youtube.com/watch?v=PD1OYedbP1w), de PabPereza.
 
-Claramente: este programa, Docker Desktop debe estar lanzado, de otra forma correrá el otro, y cosas como docker debug darán errores aleatorios
+Pero nunca menciona que para debuggear **se debe usar un contexto Docker Desktop** (incluso en Linux). Es decir, instalar Docker Desktop y que éste se genere (lo hace cada vez que arranca desde el ícono" su propio contexto. Por ejemplo, docker debug no funcionará (al menos hasta la fecha de redacción de este artículo) en instalaciones clásicas basadas en los paquetes `docker.io`, so pena de tener variso errores aleatorios.
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/6c7d9478-e43a-40b7-ad4e-7e830586b8c2" />
 
 ↑↑↑ Ejemplo en lanzador de XFCE ↑↑↑
 
+¿Qué es un contexto Docker?
+
+Un contexto en Docker tiene dos significados principales según cómo se utilice: 
+
+- El contexto de compilación (archivos enviados para crear una imagen) que es lo que veremos aquí,
+- Y el contexto de conexión (perfiles para administrar demonios locales o remotos), ejemplo, 
+
+  - Para usar Lazydocker sin instalarlo, contra otro equipo, tipo ```DOCKER_HOST="ssh://miserver" lazydocker```
+  - Para conectarse desde un IDE, tipo el plugin Docker de Visual Code Editor, tras haber creado el contexto con
+
+```shell
+docker context create sensar-swarm-prd --description "Sensar Swarm PRD" --docker "host=ssh://ubuntu@prodmgr05.sensar.nl"
+```
 ## Ubuntu
 
 (Armar) - esta guía está enfocada en máquinas de desarrolladores, típicamente con Archlinux, repletos de herramientas avanzadas.
