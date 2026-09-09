@@ -8,7 +8,7 @@ Lado derecho: ejemplo de `~/.ssh/config`
 Lado izquierdo
 - Como entrar al menos a los servicios SSH, con un simple enter por LazySSH
 
-<img width="100%" height="1041" alt="image" src="https://github.com/user-attachments/assets/ed5a482a-a38f-4a7c-8408-20082231dbba" />
+<img width="100%"  alt="image" src="https://github.com/user-attachments/assets/ed5a482a-a38f-4a7c-8408-20082231dbba" />
 
 Entendiendo ese concepto (consumir solo nosotros cosas que estén adentro o detrás del bastión, como nuestra VPS de alumno), **podemos hacer cosas más avanzadas**, como
 
