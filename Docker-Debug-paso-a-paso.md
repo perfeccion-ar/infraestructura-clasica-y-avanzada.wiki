@@ -70,9 +70,15 @@ Luego, siguiendo la guía de https://docs.docker.com/reference/cli/docker/debug/
 
 Se puede usar de varias formas. Es su forma más simple:
 
-## Revisar una imagen, que aunque haya pasado el build, se cae durante durante el run o el docker compose up
+    docker --debug build
 
-Ejemplo
+Esto agrega bastante información sobre warnings y errores.
+
+Más avanzado:
+
+## Revisar una imagen, que aunque haya pasado el build, *se cae durante durante el run* o *el docker compose up*
+
+> Atención: ya no es `docker --debug build`, sino `docker debug`
 
     docker debug prakhar1989/catnip
 
@@ -80,7 +86,7 @@ Ejemplo
 
     docker run --name container-roto prakhar1989/catnip sh (no usar --rm)
 
-Se murió, no arrancó?, no importa → figura en `docker ps -a`, entonces
+¿Se murió? ¿no arrancó?, no importa → figura en `docker ps -a`, entonces
 
     docker debug container-roto
 
@@ -150,15 +156,17 @@ Por ejemplo
 - Vamos poniendo `next` o `n` en cada línea (no soporta solo `Enter`: hay que usar siempre `next` o `n`
 - O directamente marcamos un breakpoint en una línea, tipo `break 20`. Luego escribimos `continue` o `c`. Llegamos al breakpoint, hacemos `list` para estar seguro que estamos antes de la línea que va a fallar, supongamos
 
-20:    pip -v install -e django
+    20:    pip -v install -e django
 
 y en ese momento escribimos
 
     exec bash
 
-Y la probamos. Nos va a decir básicamente, que no tenemos pip en ubuntu 24
+Y probamos `pip -v install -e django`. Nos va a decir básicamente, que no tenemos pip en ubuntu 24
 
 > Ese error en particular entre Ubuntu y ciertos viejos Python, se resuelve instalando Miniconda en el container, o usando un container con un Python específico buildeado con Ubuntu, o si se quiere una combinación exacta de Ubuntu + un Python viejo, buscar en Launchpad los repositorios de [Deadsnake](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa)
+
+Lástima que `buildg debug` no taggea imágenes. Para ello tendremos que usar el `docker build -t` de siempre. Pero al menos ya sabremos la causa del problema, siguiendo el ejemplo, en esa línea 20.
 
 ### Debug paso a paso en Visual Studio Code
 
