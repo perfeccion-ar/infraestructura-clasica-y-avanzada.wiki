@@ -10,6 +10,7 @@ Sesiones anteriores:
 - [Sesion 4](https://www.youtube.com/watch?v=v5J6asqxOW4): Exhibición de servicios a través de Nginx Proxy Manager: caso con página HTML simple, servida en un container con Apache, y mismo sistema reprogramado con Python+Flask+PostgreSQL. Ademas: caso de harcodeo (resolvconf) de DNS en container que no salía a Internet. Y como siempre, metaconocimiento de todo tipo: llaves SSH, usuarios. Instalación de entornos virtuales para Python: Miniconda. Uso de Ctrl x Ctrl e para juntar varios comandos, dejarlos bien listos, y lanzarlos todo juntos.
 - [Sesión 5](https://youtu.be/pIIoR5EIZEE): ProxyJump, LazySSH, conexión al PostgreSQL: administración simple de usuarios, permisos hacia afuera, conexion via DBeaver por el tunel SSH
 - [Sesión 6](https://youtu.be/v5J6asqxOW4): Usando Docker y Opencode para desarmar una aplicación monolítica, en varios servicios en docker-compose.
+- [Sesión 7](https://youtu.be/-52wgJYRoX8): Preparación para Kubernetes: portado de pequeño sistema de alumnos, a Docker
 
 [Lista completa de videos](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc)
 
