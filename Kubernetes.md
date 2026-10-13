@@ -367,6 +367,29 @@ Ejemplo en vídeo de como desplegar los manifiestos, en https://youtu.be/G4JCWvq
 
 Si desea colaborar con un pull request, solicite permisos en este repositorio a sergio@eim.esc.edu.ar, o forkee.
 
+## Errores conocidos
+
+```shell
+E1012 22:26:06.255128 1125747 memcache.go:381] "Couldn't get current server API group list" err="Get \"https://kubernetes:50001/api?timeout=32s\": tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-10-12T22:26:06-03:00 is after 2026-08-01T23:59:00Z"
+```
+
+Razón: ha pasado un año, y el certificado en el ~/.kube/config - además, puede que si lo regeneramos en el servidor con `microk8s config > config`, también genere un kubeconfig con certificado viejo.
+
+Confirmar que sucede esto, con `sudo microk8s refresh-certs -c`
+
+Si es así, la reparación indicada por MicroK8s es regenerar el certificado del servidor:
+
+    sudo microk8s refresh-certs -e server.crt
+
+Después, regenerár el kubeconfig en el servidor:
+
+    microk8s config > config
+
+Y como se indicó, copiarlo a la máquina cliente, o merguear con lo que haya en `~/.kube/config` - ¡no olvidar alterar **server**!
+
+    server: https://kubernetes:50001
+
+
 ## TODO
 
 - Investigar cluster kubernetes baratos en Civo
