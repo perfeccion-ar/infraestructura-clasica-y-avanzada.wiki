@@ -381,15 +381,13 @@ Si es así, la reparación indicada por MicroK8s es regenerar el certificado del
 
     sudo microk8s refresh-certs -e server.crt
 
-Después, regenerár el kubeconfig en el servidor:
+Y de nuevo
 
     microk8s config > config
 
-Y como se indicó, copiarlo a la máquina cliente, o merguear con lo que haya en `~/.kube/config` - ¡no olvidar alterar **server**!
+Y como se indicó, copiar el `config` a la máquina cliente, o merguear con los otros contextos que pudieran haber en `~/.kube/config`
+
+- Ojo con sobreescribirlo si ya tiene otros contextos en `~/.kube/config` (Ejemplo, AKS, EKS, GKE, Digital Ocean, etc)
+- No olvidar alterar **server**:
 
     server: https://kubernetes:50001
-
-
-## TODO
-
-- Investigar cluster kubernetes baratos en Civo
