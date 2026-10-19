@@ -433,7 +433,7 @@ flowchart TD
 
 Si seguimos el ciclo de desarrollo de software, trabajaremos así:
 
-<img width="1414" height="811" alt="image" src="https://github.com/user-attachments/assets/25154d79-08a8-497d-b08c-fbc9bab878f1" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/25154d79-08a8-497d-b08c-fbc9bab878f1" />
 
 (Gráfico perteneciente a nuestro curso de Docker, que se puede descargar desde [este enlace](https://github.com/pancutan/capacitacion-para-supercanal-en-docker/blob/main/Capacitaci%C3%B3n-Supercanal-Docker.pdf)
 
