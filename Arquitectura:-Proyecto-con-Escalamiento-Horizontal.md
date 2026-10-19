@@ -11,7 +11,7 @@ Sesiones anteriores:
 - [Sesión 5](https://youtu.be/pIIoR5EIZEE): ProxyJump, LazySSH, conexión al PostgreSQL: administración simple de usuarios, permisos hacia afuera, conexion via DBeaver por el tunel SSH
 - [Sesión 6](https://youtu.be/v5J6asqxOW4): Usando Docker y Opencode para desarmar una aplicación monolítica, en varios servicios en docker-compose.
 - [Sesión 7](https://youtu.be/-52wgJYRoX8): Preparación para Kubernetes: portado de pequeño sistema de alumnos, a Docker
-- [Sesión 8(https://youtu.be/UYFX9_nKuCk): Desacoplar una aplicación en microservicios con Docker Compose, publicar imágenes en un registro privado con Harbor, conexión de forma segura a nuestro clúster de Kubernetes mediante túneles SSH, y herramientas avanzadas de administración.
+- [Sesión 8](https://youtu.be/UYFX9_nKuCk): Desacoplar una aplicación en microservicios con Docker Compose, publicar imágenes en un registro privado con Harbor, conexión de forma segura a nuestro clúster de Kubernetes mediante túneles SSH, y herramientas avanzadas de administración.
 
 [Lista completa de videos](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc)
 
