@@ -424,11 +424,19 @@ flowchart TD
     linkStyle 50,51,52,53,54 stroke:#8e44ad,stroke-width:2.4px;
 ```
 
-La clave se encuentra en poner varios servers. Cada servidor debería enlazarse a un cluster rápidamente, y destruirse si no hacen falta. Cada vez que arranquen, deben descargarse una copia de la aplicación (Frontend o alguna parte del Backend).
+- La clave se encuentra en poner varios servers. Cada servidor debería enlazarse a un cluster rápidamente, y destruirse si no hacen falta. Cada vez que arranquen, deben descargarse una copia de la aplicación (Frontend o alguna parte del Backend).
 
-Las copias de la misma aplicación deben ser stateless: cualquier servidor debe poder atender cualquier request.
+- Las copias de la misma aplicación deben ser stateless: cualquier servidor debe poder atender cualquier request.
 
-Además cada aplicación debe estar contenida. Es decir, debe ser una instancia de una imagen Docker guardada en un repositorio privado, nuestro de imágenes, lo que se conoce como "Registry". [Harbor, por ejemplo, puede proveernos un Registry autohosteado](https://www.akamai.com/cloud/guides/setting-up-harbor-registry-with-lke/), accesible también desde afuera para que los programadores y Devops puedan subir nuevas versiones. Kubernetes se descargará las imágenes de allí en cada nuevo deploy.
+- Además cada aplicación que armen los alumnos debe estar separada en microservicios, es decir, si es monolítica, debe ser desarmada: tarea fácil para cualquier IA.
+
+Si seguimos el ciclo de desarrollo de software, trabajaremos así:
+
+<img width="1414" height="811" alt="image" src="https://github.com/user-attachments/assets/25154d79-08a8-497d-b08c-fbc9bab878f1" />
+
+(Gráfico perteneciente a nuestro curso de Docker, que se puede descargar desde [este enlace](https://github.com/pancutan/capacitacion-para-supercanal-en-docker/blob/main/Capacitaci%C3%B3n-Supercanal-Docker.pdf)
+
+Es decir, cada microservicio debe ser una instancia de una imagen Docker, guardada en un repositorio privado, "nuestro" de imágenes, lo que se conoce como "Registry". [Harbor, por ejemplo, nos provee en harbor.perfeccion.ar, de un Registry de imágenes autohosteado](https://www.akamai.com/cloud/guides/setting-up-harbor-registry-with-lke/), accesible también desde afuera para que los programadores y Devops puedan subir nuevas versiones. Además Harbor es necesario para que Kubernetes se descargue las imágenes de allí en cada nuevo deploy: no olvidemos que Kubernetes *no hace builds*, como hace **docker compose**, solo descarga imágenes ya listas.
 
 - La sesión (cookies) y los datos compartidos no se guardan en las instancias de los containers: se guardan en servicios comunes: Filesystem si son archivos (ej: PDFs) u Object Storage si necesitamos esos archivos muy, pero muy rápido. Los servidores deben poder buscar rápidamente las sesiones en una base en RAM, como Redis, y el resto de los datos se guardan en una base de datos, como PostgreSQL.
 
