@@ -437,7 +437,16 @@ Si seguimos el ciclo de desarrollo de software, trabajaremos así:
 
 (Gráfico perteneciente a nuestro curso de Docker, que se puede descargar desde [este enlace](https://github.com/pancutan/capacitacion-para-supercanal-en-docker/blob/main/Capacitaci%C3%B3n-Supercanal-Docker.pdf)
 
-Es decir, cada microservicio debe ser una instancia de una imagen Docker, guardada en un repositorio privado, "nuestro" de imágenes, lo que se conoce como "Registry". [Harbor, por ejemplo, nos provee en harbor.perfeccion.ar, de un Registry de imágenes autohosteado](https://www.akamai.com/cloud/guides/setting-up-harbor-registry-with-lke/), accesible también desde afuera para que los programadores y Devops puedan subir nuevas versiones. Además Harbor es necesario para que Kubernetes se descargue las imágenes de allí en cada nuevo deploy: no olvidemos que Kubernetes *no hace builds*, como hace **docker compose**, solo descarga imágenes ya listas.
+Es decir, cada microservicio debe ser una instancia de una imagen Docker, guardada en un repositorio privado, "nuestro" de imágenes, lo que se conoce como "Registry". [Harbor, por ejemplo, nos provee en harbor.perfeccion.ar, de un Registry de imágenes autohosteado]
+
+- Configuración del Harbor:
+
+Fuentes: 
+
+- https://www.akamai.com/cloud/guides/setting-up-harbor-registry-with-lke/
+- https://github.com/perfeccion-ar/tanque/tree/main/harbor
+
+Este registry es accesible también desde afuera, para que los programadores y Devops puedan subir nuevas versiones. Además Harbor es necesario para que Kubernetes se descargue las imágenes de allí en cada nuevo deploy: no olvidemos que Kubernetes *no hace builds*, como hace **docker compose**, solo descarga imágenes ya listas.
 
 - La sesión (cookies) y los datos compartidos no se guardan en las instancias de los containers: se guardan en servicios comunes: Filesystem si son archivos (ej: PDFs) u Object Storage si necesitamos esos archivos muy, pero muy rápido. Los servidores deben poder buscar rápidamente las sesiones en una base en RAM, como Redis, y el resto de los datos se guardan en una base de datos, como PostgreSQL.
 
