@@ -58,7 +58,13 @@ Y ahí sí,
 
     yay docker-desktop
 
-Luego setear esto en `~/.bashrc` o shell equivalente
+Antes de comenzar: **tenerlo apagado si no se usa**: es mucho más pesado que las otras instalaciones clásicas de Linux:
+
+    docker desktop stop
+
+    docker desktop start
+
+Para comenzar a usarlo, setee esto en `~/.bashrc` o shell equivalente
 
 ```shell
 export BUILDX_EXPERIMENTAL=1
