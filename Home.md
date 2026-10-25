@@ -22,7 +22,7 @@ A manera de examen "pre universitario", para comenzar a cursar, el aspirante deb
 * Tener Linux instalado en su propia PC. Si ya tiene Windows, puede tener también Linux en una segunda partición o en un segundo disco. Hay cientos de tutoriales sobre el tema en Internet. 
   * Cualquier Linux sirve. Para las clases, por practicidad, nos manejamos con Debian y Ubuntu.
   * Para instalar y usar Linux, use el Google, alguna IA o cualquiera de los diversos grupos de ayuda sobre el tema, como la [Comunidad Underc0de](https://underc0de.org/comunidad)  o la [Andes Tech](https://andestech.xyz) - estamos en ambas comunidades, preguntando y contestando todo el tiempo.
-* Mirarse los videos de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva.
+* [Mirarse los videos de esta playlist](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ), generados pacientemente por uno de nuestros _padawans_, Fernando Leiva.
 * Acceder a nuestro Discord, y superar las preguntas de admisión. https://discord.gg/qzZhhpgesM (solicitar invitación a sergio@eim.esc.edu.ar) - si se encuentra con una trivia para ingresar, las respuestas las conocerá cualquier usuario con un nivel mínimo en Windows y en Linux. [O que haya mirado los videos](https://www.youtube.com/playlist?list=PLIulllbq2kpB38HWjhaXmAy_pXRxJPYCZ). Puede usar ChatGPT para pasarlas, por supuesto. Pero lo descubriremos.
 
 ## Cursado
