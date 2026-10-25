@@ -82,11 +82,15 @@ Así, un alumno puede tener sus dominios alumno.com.ar, alumno.duckdns.org, etc,
 
 Focalicémonos en el bastión. Para manejar esta técnica, se enseña en dos pasos
 
-1. El alumno se loguea con SSH, desde su casa al Bastión. Allí no puede hacer casi nada (no tiene sudo ni root). Está bien, por eso es un bastión. Es como una zona DMZ (está en su propia y limitada VLAN), o más bien un puesto de aduanas. Desde allí, salta nuevamente por SSH a su container, donde tiene sudo, sus herramientas, sus bases de datos, frameworks, etc. También puede instalar kubectl, como dijimos, el propósito de este artículo, para llegar al Master Microk8s Kubernetes.
+1. El alumno se loguea con SSH, desde su casa al Bastión. Allí no puede hacer casi nada (no tiene sudo ni root). Está bien, por eso es un bastión. Es como una zona DMZ (está en su propia y limitada VLAN), o más bien un puesto de aduanas. 
 
-2. El alumno usa el Bastión como puente para llegar a su container, o incluso directamente al Kubernetes. Muy útil para conectarse desde herramientas gráficas, como MySQL Workbench, PgAdmin4, Kubelens, etc.
+<img width="412" height="245" alt="image" src="https://github.com/user-attachments/assets/2b8e7b7d-df44-4186-a823-316b16209590" />
 
-Empecemos por la primera
+Desde allí, salta nuevamente por SSH a su container, **donde tiene sudo**, sus herramientas, sus bases de datos, frameworks, etc. También puede instalar kubectl, como dijimos, el propósito de este artículo, para llegar al Master Microk8s Kubernetes. Más abajo detallo como instalar kubectl.
+
+2. El alumno usa el Bastión como puente para llegar a su container. Muy útil para conectarse desde herramientas gráficas, como MySQL Workbench, PgAdmin4, Kubelens, etc.
+
+Por el lado de los sysadmin...
 
 a. Alguno de los administradores (Sergio, Javier, Lautaro) o alguno de los Padawans avanzados (Gero Concina) crea un usuario limitado, bajo el grupo padawans en el Bastión. El alumno puede accederlo desde su casa así
 
@@ -94,7 +98,7 @@ a. Alguno de los administradores (Sergio, Javier, Lautaro) o alguno de los Padaw
 
 <img width="478" height="128" alt="image" src="https://github.com/user-attachments/assets/2610e30f-3020-4096-bc4c-0fd9ac45fce6" />
 
-> Puede usar una consola con cualquier Linux, o Powershell. Si su computadora es demasiado limitada, consultenos en el grupo de Whatsapp (solicitar acceso a sergio@eim.esc.edu.ar). Tenemos bastante práctica con Linux super livianos, WSL, y toda clase de distros.
+> Puede usar una consola con cualquier Linux, o Powershell. Si su computadora es demasiado limitada, consultenos en el grupo de Whatsapp (solicitar acceso a sergio@eim.esc.edu.ar). [Tenemos bastante práctica con Linux super livianos, trabajo en el servidor en lugar desde las estaciones de casa, WSL, y toda clase de distros](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escritorios-livianos).
 
 b. Ahora el alumno puede "saltar" desde el Bastión, a su container
 
@@ -104,17 +108,19 @@ b. Ahora el alumno puede "saltar" desde el Bastión, a su container
 
 ¡Preste atención a los prompts! No es lo mismo:
 
-Su casa: Algo así como `C:\Users\juan>` (Powershell)
-El bastión: `[sergio@archlinux-bastion ~]$` (Sergio sin privilegios en el Bastión)
-El container: `sergio@sergio01:~$` (Sergio con plenos poderes en su container)
+- Su casa: Algo así como `C:\Users\juan>` (Powershell)
+- El bastión: `[sergio@archlinux-bastion ~]$` (Sergio sin privilegios en el Bastión)
+- El container: `sergio@sergio01:~$` (Sergio con plenos poderes en su container)
 
-c. Ahora el alumno debe proveerse el cliente Kubernetes **kubectl**. En el container de ejemplo, con Ubuntu, debido a que no tiene squashfs, no tiene posibilidad de usar el cómodo **snapd** para lanzar el clásico `snap install kubectl`.
+c. Ahora el alumno debe proveerse el cliente Kubernetes **kubectl**. En el container de ejemplo, con Ubuntu, debido a que no tiene squashfs, no tiene posibilidad de usar el cómodo **snapd** para lanzar el clásico `snap install kubectl`. Tampoco hay paquetes Flatpack con kubectl.
 
-Sin embargo, en el sitio oficial, tenemos varios métodos muy fáciles de seguir, para varias distribuciones basadas en Debian, Redhat, SuSE, etc.
+Sin embargo, en el sitio oficial tenemos varios métodos muy fáciles de seguir, para varias distribuciones basadas en Debian, Redhat, SuSE, etc.
 
 Seguiremos las instrucciones en esa web. Las ejecutaremos, adentro del container (no en el Bastión, ¡preste atención!). Atención a las versiones. Entre a esa dirección y chequee si han cambiado.
 
-Resúmen, que no reemplaza la lectura de https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
+Resúmen, que no reemplaza la lectura de https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/#install-using-native-package-management
+
+## Kubectl en containers debian / ubuntu
 
 ```shell
 sudo apt-get update
@@ -122,8 +128,15 @@ sudo apt-get update
 sudo apt-get install -y apt-transport-https ca-certificates curl gnupg
 
 sudo mkdir -p -m 755 /etc/apt/keyrings
+```
 
-curl -fsSL https://pkgs.k8s.io/core:/stable:/v1.33/deb/Release.key | sudo gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring
+Buscamos cual es la última release de Kubernetes. En realidad solo nos interesa el cliente kubectl, pero es lo mismo
+
+Al 25/102026, es la 1.37 - proseguimos:
+
+```shell
+
+curl -fsSL https://pkgs.k8s.io/core:/stable:/v1.37/deb/Release.key | sudo gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring
 
 sudo chmod 644 /etc/apt/keyrings/kubernetes-apt-keyring.gpg
 
