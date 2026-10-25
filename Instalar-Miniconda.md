@@ -27,7 +27,42 @@ Miniconda es una solución simple, rápida y aislada.
 
 ## Instalación en Windows
 
-Siga la guía oficial, en https://docs.conda.io/projects/conda/en/stable/user-guide/install/windows.html
+1. Desinstale desde **Programas y Características** todo otro Python
+2. Descargue el instalador de Miniconda, de <https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe>
+3. Active opciones: "Just me", y aunque aparezca desaconsejado, active todas las opciones:
+
+<img width="376" height="290" alt="image" src="https://github.com/user-attachments/assets/27a06f58-ab6c-4dc5-bcb4-fe521e37263d" />
+
+<img width="374" height="287" alt="image" src="https://github.com/user-attachments/assets/287a0bf4-3be8-4861-b43e-cc0990280efd" />
+
+1. Reinicie toda terminal. En una nueva, corra
+
+```powershell
+conda update conda
+conda update --all
+```
+
+2. Lea <https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html>
+3. Fabrique un entorno con un python actualizado, al menos 3.12 - ejemplo
+
+```shell
+conda create -n py3.12 python=3.12
+```
+
+4. Instale todo lo que quiera ahí.
+5. Los agentes de Opencode deben tener como instrucción que cada vez que hagan referencia a python, **deben primero activar esos entornos**, con
+
+```shell
+conda activate py3.12
+```
+
+Lo mismo antes de levantar cualquier proyecto.
+
+6. Deje instalada algunas cosas que la IA agradecerá, y agregue ipdb para debuggear por consola:
+
+```shell
+pip install ipdb pytest pylint ruff black
+```
 
 ## Instalación en Ubuntu y Archlinux
 
