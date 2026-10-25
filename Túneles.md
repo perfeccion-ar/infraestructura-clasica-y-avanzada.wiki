@@ -1,7 +1,10 @@
+> Relacionado: [Túneles, aplicado con MySQL](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Tuneles,-aplicados-a-MySQL)
 
 ## Referencia rápida de túneles
 
-> Relacionado: [Túneles, aplicado con MySQL](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Tuneles,-aplicados-a-MySQL)
+En el Bunker en lugar de VPNs, usamos SSH, DMZ y bastiones.
+
+Algunos ejemplos
 
 Lado derecho: ejemplo de `~/.ssh/config`
 
