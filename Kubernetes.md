@@ -398,9 +398,11 @@ Entonces debemos cuidar de haber hecho en la máquina con kubernetes
 
 Ya podemos probar que el microk8s no falle si quisiera bajarse imágenes localmente para instanciar sus pods:
 
+    docker pull harbor.perfeccion.ar/tanque/proyecto_padawans-backend:0.1
+
 <img width="828" height="402" alt="image" src="https://github.com/user-attachments/assets/44cbf409-55bf-4ff0-a856-8ce839c4ebb5" />
 
-    docker pull harbor.perfeccion.ar/tanque/proyecto_padawans-backend:0.1
+    
 
 ## Errores conocidos
 
