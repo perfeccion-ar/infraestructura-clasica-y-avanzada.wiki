@@ -75,9 +75,20 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 ~/miniconda3/bin/conda init
 source ~/.bashrc
+conda env config vars set PYTHONNOUSERSITE=True
+```
+
+Luego
+
+```shell
+conda activate
+
 pip install virtualenvwrapper
+
 conda update conda
+
 conda update --all
+
 ```
 
 ## Crear entornos virtuales con Miniconda
