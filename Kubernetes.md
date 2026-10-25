@@ -380,6 +380,28 @@ Ejemplo en vídeo de como desplegar los manifiestos, en https://youtu.be/G4JCWvq
 
 Si desea colaborar con un pull request, solicite permisos en este repositorio a sergio@eim.esc.edu.ar, o forkee.
 
+## Manifiestos que llaman a imágenes hosteadas en nuestro registry local
+
+Hay momento en los cuales vamos a hacer `kubectl apply -f` de manifiestos que contenga imágenes pusheadas a nuestro Harbor, nuestro Registry local, alojado en el container 124 ([ver experiencia de instalación aquí](https://github.com/perfeccion-ar/tanque/blob/main/harbor/README.md))
+
+Para que la computadora que corre Kubernetes pueda bajarse imágenes del harbor, necesita una cuenta de sistema:
+
+<img width="799" height="480" alt="image" src="https://github.com/user-attachments/assets/81a84c46-f18e-4187-b23c-6f302b7122f4" />
+
+Luego, el master (y probablemente los workers) necesitan docker. Con un `sudo apt-get install docker.io` alcanza.
+
+Entonces debemos cuidar de haber hecho en la máquina con kubernetes
+
+    docker login harbor.perfeccion.ar
+
+<img width="698" height="502" alt="image" src="https://github.com/user-attachments/assets/3beab58c-368e-4572-be69-eb8f4f64f7af" />
+
+Ya podemos probar que el microk8s no falle si quisiera bajarse imágenes localmente para instanciar sus pods:
+
+<img width="828" height="402" alt="image" src="https://github.com/user-attachments/assets/44cbf409-55bf-4ff0-a856-8ce839c4ebb5" />
+
+    docker pull harbor.perfeccion.ar/tanque/proyecto_padawans-backend:0.1
+
 ## Errores conocidos
 
 ```shell
