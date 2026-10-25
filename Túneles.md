@@ -1,6 +1,8 @@
 
 ## Referencia rápida de túneles
 
+> Relacionado: [Túneles, aplicado con MySQL](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Tuneles,-aplicados-a-MySQL)
+
 Lado derecho: ejemplo de `~/.ssh/config`
 
 - Varios ejemplos para acceder por ssh, psql, curl, w3m, firefox, Dbeaver
