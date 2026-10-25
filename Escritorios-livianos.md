@@ -7,7 +7,7 @@ A veces podemos conectarnos simplemente al servidor, y programar adentro. No es 
 Hay muchos trucos para ello:
 
 - Usar una VPN: pero requiere de montar toda una infra, servicios y clientes para ello.
-- La clásica: SSH, lo que usaría Peter Parker si fuera Administrador de Sistemas. Saber tunelearse a cualquier lado, a veces transitoriamente, para resolver un problema y salir. Requiere de:
+- La clásica: SSH y algo de manejo de redes, lo que usaría el Hombre Araña si fuera Administrador de Sistemas. Saber tunelearse a cualquier lado, a veces transitoriamente, para resolver un problema y salir. Requiere de:
   1. Saber usar ssh como cliente y como servidor
   2. Saber crear y publicar llaves ssh
   3. Distinguir llaves que ya no se usan (dsa, rsa, de las nuevas (ed25519)
