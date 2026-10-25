@@ -2,8 +2,6 @@ Miniconda es un manejador de versiones de Python. Mantiene separadas librerías 
 
 > Miniconda es una versión liviana de Conda, una versión pensada más que todo para científicos, mucho más grande y con miles de paquetes para casi todo... como para trabajar desde una base en Antártida, sin Internet, por un año entero. Probablemente, **demasiado grande** para nuestros proyectos.
 
-- Ver también: [Ejemplo con un proyecto completo con Miniconda, usado para tener aislado a Django](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD,-Virtualhosts-y-Docker#como-instalar-miniconda-pip-y-un-django-de-prueba)
-
 ## ¿Cómo funcionan Conda / Miniconda? 
 
 Nos mantienen separado el **Python del Sistema Operativo**, del **Python de nuestros proyectos**
