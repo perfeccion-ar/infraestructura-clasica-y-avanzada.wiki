@@ -1,4 +1,4 @@
-# Meld como difftool en Git, Lazygit y tig
+# Meld como difftool en Git, Lazygit y TIG
 
 > Copyleft Sergio Alonso - <https://about.me/elbunker>
 
