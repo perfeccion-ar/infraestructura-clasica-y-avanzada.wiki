@@ -45,19 +45,19 @@ git config --global difftool.prompt false
 
 Para verificarlo, ejecutar dentro de cualquier repositorio:
 
-Si todavía no se ha comiteado
+**Si todavía no se ha comiteado**
 
 ```bash
 git difftool -d
 ```
 
-Si se quiere comparar contra el último commit
+Si se quiere comparar **contra el último commit**
 
 ```bash
 git difftool -y -d HEAD~1 HEAD
 ```
 
-Hasta acá venimos bien. Pero donde se pone laborioso es cuando queremos volver en el tiempo, o mirar en otras ramas, el reflog, etc
+Hasta acá venimos bien. Pero donde se pone laborioso es cuando queremos volver en el tiempo, o mirar en otras ramas, el remote, el reflog, etc
 
 Lo que podemos hacer, entonces, es explorar con LazyGIT o con TIG, y **lanzar** el diff a Meld!
 
@@ -65,11 +65,11 @@ Es decir, de esto
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/3b51a32f-be88-4f3d-9790-58d05e13e6aa" />
 
-A esto
+A pulsar `D` y presentarlo así
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/7e227025-4667-4f5c-add6-01dbf7c7b991" />
 
-Y a esto
+Y pulsar `Enter` y tenerlo así
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/fbd0fc38-f037-43b1-aabc-5cdecc7eb0b7" />
 
