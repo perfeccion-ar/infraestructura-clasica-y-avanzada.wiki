@@ -34,7 +34,7 @@ Padawans :baby: corrijan, agreguen ↓↓↓↓↓ todo lo que quieran ↓↓↓
 Los profes mantienen los siguientes elementos para dar las clases
 
 - [Repositorio con código, scripts y diagramas](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada)
-- **Server físico ubicado en Hetzner, Helsinki (37.27.49.225)**. Contiene [LXD](hhttps://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD). Lo usaremos en modalidad self-hosting para desplegar infra clásica, sin recurrir a Cpanel ni a Plesk.
+- **Server físico ubicado en Hetzner, Helsinki (37.27.49.225)**. Contiene [LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD). Lo usaremos en modalidad self-hosting para desplegar infra clásica, sin recurrir a Cpanel ni a Plesk.
 - Server físico ubicado en Fundación Islas Malvinas, accesible vía https://bunker4.perfeccion.ar:10050 - es **un Proxmox instalado detrás de un Mikrotik, y de un modem Movistar**. Propósito:
   - Sirve para aprender a desplegar manualmente Swarm, LXD, Kubernetes gratis, como Entorno de Pruebas o "Dev". También serán útiles los conceptos de Home Lab y ruteo desde el modem casero de Movistar: reenvío de puertos, cuidados, diferencias entre Bridge y NAT. [Vea el video aquí](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Escenario-on-Premise:-Modem-Movistar,-Proxmox,-Mikrotik).
 - Google Cloud, gratis por tres meses, luego Sergio lo banca - https://console.cloud.google.com - este entorno será para
@@ -161,7 +161,7 @@ Además del server en Hetzner, se propone como actividad:
 - Configurar el modem router de Movistar para tener nuestro propio server casero
 - Reenviar puertos: 80 (HTTP), 443 (HTTPS), SSH (22), e Hypervisor Proxmox (8006)
 - Si no tenemos ip fija ni dominio, jugar con DDNS, de la mano de duckdns.org
-- El mini server puede tener solo Linux, o algo mas completo, como [LXD](hhttps://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD), o Proxmox, que es un especie de VMWare vSphere gratis
+- El mini server puede tener solo Linux, o algo mas completo, como [LXD](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/LXD), o Proxmox, que es un especie de VMWare vSphere gratis
 
 ### Infraestructura híbrida
 
