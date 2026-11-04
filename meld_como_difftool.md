@@ -61,6 +61,20 @@ Hasta acá venimos bien. Pero donde se pone laborioso es cuando queremos volver 
 
 Lo que podemos hacer, entonces, es explorar con LazyGIT o con TIG, y **lanzar** el diff a Meld!
 
+Es decir, de esto
+
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/3b51a32f-be88-4f3d-9790-58d05e13e6aa" />
+
+A esto
+
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/068ef23e-e5bf-40f3-a9af-678420b882c5" />
+
+Y a esto
+
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/fbd0fc38-f037-43b1-aabc-5cdecc7eb0b7" />
+
+
+
 ## 3. Configurar Lazygit
 
 El archivo es `~/.config/lazygit/config.yml`.
