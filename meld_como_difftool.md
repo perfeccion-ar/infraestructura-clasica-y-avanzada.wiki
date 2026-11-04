@@ -183,11 +183,13 @@ EOF
 
 **Lazygit**
 
-1. Ir al panel deseado (3 para ramas y tags, o 4 para commits y reflog).
-2. Seleccionar el elemento. Presionar Enter si quiere meterse (Ejemplo, está en 3, rama feature y quiere inspeccionar main)
+1. Pulsar el número para ir al panel deseado (3 para ramas y tags, o 4 para commits y reflog).
+2. Seleccionar el elemento pulsando cursor ↑ o cursor ↓.
 3. Pulsar `D`.
 
-Para comparar otra rama contra la actual, se debe estar posicionado en la rama de trabajo y seleccionar la otra en el panel 3.
+Opcionalmente, presionar Enter si quiere meterse (Ejemplo, está en 3, rama feature y quiere inspeccionar main)
+
+También está configurado `D` para Remote, Tag y Fetch
 
 **tig**
 
