@@ -63,15 +63,15 @@ Lo que podemos hacer, entonces, es explorar con LazyGIT o con TIG, y **lanzar** 
 
 Es decir, de esto
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/3b51a32f-be88-4f3d-9790-58d05e13e6aa" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3b51a32f-be88-4f3d-9790-58d05e13e6aa" />
 
 A esto
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/7e227025-4667-4f5c-add6-01dbf7c7b991" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7e227025-4667-4f5c-add6-01dbf7c7b991" />
 
 Y a esto
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/fbd0fc38-f037-43b1-aabc-5cdecc7eb0b7" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fbd0fc38-f037-43b1-aabc-5cdecc7eb0b7" />
 
 
 
