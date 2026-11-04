@@ -67,7 +67,7 @@ Es decir, de esto
 
 A esto
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/068ef23e-e5bf-40f3-a9af-678420b882c5" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/7e227025-4667-4f5c-add6-01dbf7c7b991" />
 
 Y a esto
 
