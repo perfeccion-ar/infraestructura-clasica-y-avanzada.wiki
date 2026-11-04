@@ -2,7 +2,7 @@
 
 > Copyleft Sergio Alonso - <https://about.me/elbunker>
 
-Este manual describe cómo configurar **meld** para comparar commits, ramas y tags con una sola tecla (`D`) desde **Lazygit** y **tig**. Todos los bloques pueden copiarse y pegarse en una terminal.
+Este manual describe cómo configurar **meld** para comparar commits, ramas y tags con una sola tecla (`D`) desde **Lazygit** y **tig**. 
 
 ## Resultado esperado
 
