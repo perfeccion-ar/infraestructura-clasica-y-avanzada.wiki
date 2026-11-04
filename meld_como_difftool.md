@@ -43,11 +43,23 @@ git config --global diff.tool meld
 git config --global difftool.prompt false
 ```
 
-Para verificarlo, ejecutar dentro de cualquier repositorio (abre meld con el último commit):
+Para verificarlo, ejecutar dentro de cualquier repositorio:
+
+Si todavía no se ha comiteado
+
+```bash
+git difftool -d
+```
+
+Si se quiere comparar contra el último commit
 
 ```bash
 git difftool -y -d HEAD~1 HEAD
 ```
+
+Hasta acá venimos bien. Pero donde se pone laborioso es cuando queremos volver en el tiempo, o mirar en otras ramas, el reflog, etc
+
+Lo que podemos hacer, entonces, es explorar con LazyGIT o con TIG, y **lanzar** el diff a Meld!
 
 ## 3. Configurar Lazygit
 
