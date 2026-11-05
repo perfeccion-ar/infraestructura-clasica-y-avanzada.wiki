@@ -134,7 +134,14 @@ Lazygit trata cada lista como un contexto distinto. Al entrar a una rama con Ent
 
 ### Este truco anda también en Reflogs, Remote y tags
 
-Si pulsa 3, Remotes (pulsar f para Fetch) o Tag, D, podrá enviar a Meld también esas diferencias
+Por ejemplo, en vez de hacer `git pull` o `git pull --rebase` a ciegas, en su lugar puede abrir Lazygit.
+
+Luego, si pulsa 3, hace click en Remotes, pulsa f Fetch, y da enter en `origin`, podrá enviar a Meld también esas diferencias, y merguear luego con cuidado.
+
+<img width="484" height="72" alt="image" src="https://github.com/user-attachments/assets/a9e82931-8003-4b1d-ad62-f69a33c69359" />
+
+<img width="1013" height="544" alt="image" src="https://github.com/user-attachments/assets/d455991a-b672-4271-b1e2-1486118364c1" />
+
 
 ## 4. Configurar tig
 
