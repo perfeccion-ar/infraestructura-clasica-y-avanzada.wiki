@@ -134,9 +134,9 @@ Lazygit trata cada lista como un contexto distinto. Al entrar a una rama con Ent
 
 ### Este truco anda también en Reflogs, Remote y tags
 
-Por ejemplo, en vez de hacer `git pull` o `git pull --rebase` a ciegas, en su lugar puede abrir Lazygit.
+Por ejemplo, si quiero actualizar mi rama en curso, en vez de hacer `git pull` o `git pull --rebase origin/main (mi rama local)` a ciegas, en su lugar puede abrir Lazygit, hacer fetch y comparar con cuidado
 
-Luego, si pulsa 3, hace click en Remotes, pulsa f Fetch, y da enter en `origin`, podrá enviar a Meld también esas diferencias, y merguear luego con cuidado.
+Esto se hace pulsando 3, luego click en Remotes, luego pulsar f (Fetch), y dar enter en `origin`. Así podrá enviar a Meld también esas diferencias, y elegir la estrategia de mergeo (git merge origin/master, o git rebase origin/master) con cuidado.
 
 <img width="484" height="72" alt="image" src="https://github.com/user-attachments/assets/a9e82931-8003-4b1d-ad62-f69a33c69359" />
 
