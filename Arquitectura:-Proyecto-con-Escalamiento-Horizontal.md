@@ -12,6 +12,7 @@ Sesiones anteriores:
 - [Sesión 6](https://youtu.be/v5J6asqxOW4): Usando Docker y Opencode para desarmar una aplicación monolítica, en varios servicios en docker-compose.
 - [Sesión 7](https://youtu.be/-52wgJYRoX8): Preparación para Kubernetes: portado de pequeño sistema de alumnos, a Docker
 - [Sesión 8](https://youtu.be/UYFX9_nKuCk): Desacoplar una aplicación en microservicios con Docker Compose, publicar imágenes en un registro privado con Harbor, conexión de forma segura a nuestro clúster de Kubernetes mediante túneles SSH, y herramientas avanzadas de administración.
+- [Sesión 9](https://www.youtube.com/watch?v=PjJbc_PfvIo): Las imágenes del registry las ponemos bajo manifiestos de kubernetes. Desplegamos en microk8s. Agregamos un Kubernetes LoadBalancer, y desde el Nginx Proxy Manager publicamos el servicio bunker4 (el pequeño y desacoplado sistema de control de alumnos) a servir en padawans.perfeccion.ar
 
 [Lista completa de videos](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc)
 
