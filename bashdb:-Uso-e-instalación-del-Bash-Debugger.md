@@ -99,7 +99,12 @@ echo "set autolist on" > ~/.bashdbinit
 echo "set listsize 20" >> ~/.bashdbinit
 echo "alias bashdb='bashdb -x ~/.bashdbinit'" >> ~/.bashrc
 source ~/.bashrc
-bashrc ./tonto_script_se_mas_divertido.bash
+```
+
+Como usarlo:
+
+```shell
+bashdb ./tonto_script_se_mas_divertido.bash
 ```
 
 > Nota: Si tuviéramos que correr un script con sudo, no podremos "ver" desde nuestro usuario las variables de entorno del root, de modo que lo corremos así:
