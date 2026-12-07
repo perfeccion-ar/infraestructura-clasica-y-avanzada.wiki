@@ -4,21 +4,53 @@ Caso de estudio: sistema que necesita escalar a muchos miles de usuarios
 
 Sesiones anteriores:
 
-- [Sesión 1](https://youtu.be/bPlYQMGd5Ok): Puesta en común - arquitectura
+## 1
+
+[Sesión 1](https://youtu.be/bPlYQMGd5Ok): Puesta en común - arquitectura
+
+## 2
+
 - [Sesión 2](https://youtu.be/XNG23fJsqvk): Onboarding nuevos padawans, creación del repo "Tanque" y del dashboard del Trello. Explicación breve de Kanba. Gráficos Mermaid. Llaves ssh para Github y SSH. Clonación. Proxmox. Creación de container LXC con capacidad de anidamiento de Containers Docker.
+
+## 3
+
 - [Sesión 3](https://youtu.be/GB27yOk1zIE): Cuentas con TOTP, diferencia entre cuentas PAM y cuentas PVE. Cómo se asignan containers y permisos a cada alumno, como se llega al container mediante dos pasos (salto al bastión, salto al container), como hacerlo por el túnel, como exponer un servicio (python -m http.server) y hacer un segundo túnel para llegar a él. Y mucho de llaves ssh.
+
+## 4
+
 - [Sesion 4](https://www.youtube.com/watch?v=v5J6asqxOW4): Exhibición de servicios a través de Nginx Proxy Manager: caso con página HTML simple, servida en un container con Apache, y mismo sistema reprogramado con Python+Flask+PostgreSQL. Ademas: caso de harcodeo (resolvconf) de DNS en container que no salía a Internet. Y como siempre, metaconocimiento de todo tipo: llaves SSH, usuarios. Instalación de entornos virtuales para Python: Miniconda. Uso de Ctrl x Ctrl e para juntar varios comandos, dejarlos bien listos, y lanzarlos todo juntos.
+
+## 5
+
 - [Sesión 5](https://youtu.be/pIIoR5EIZEE): ProxyJump, LazySSH, conexión al PostgreSQL: administración simple de usuarios, permisos hacia afuera, conexión via DBeaver por el tunel SSH
+
+## 6
+
 - [Sesión 6](https://youtu.be/v5J6asqxOW4): Usando Docker y Opencode para desarmar una aplicación monolítica, en varios servicios en docker-compose.
+
+## 7
+
 - [Sesión 7](https://youtu.be/-52wgJYRoX8): Preparación para Kubernetes: portado de pequeño sistema de alumnos, a Docker
+
+## 8
+
 - [Sesión 8](https://youtu.be/UYFX9_nKuCk): Desacoplar una aplicación en microservicios con Docker Compose, publicar imágenes en un registro privado con Harbor, conexión de forma segura a nuestro clúster de Kubernetes mediante túneles SSH, y herramientas avanzadas de administración.
+
+## 9
+
 - [Sesión 9](https://www.youtube.com/watch?v=PjJbc_PfvIo): Desplegamos en microk8s. Agregamos un Kubernetes LoadBalancer, y desde el Nginx Proxy Manager publicamos el servicio bunker4 (el pequeño y desacoplado sistema de control de alumnos) a servir en padawans.perfeccion.ar
+
+## 10
+
 - [Sesión 10](https://youtu.be/LXKkTCY2K2g): Como montar un [NFS](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/NFS), y cómo vamos a hacer para que nuestros pods, encuentren los archivos que subió otro pod.
+
+## 11
+
 - [Sesión 11](https://youtu.be/ppVCnwD8pJ8): video que se ve feo: Volúmenes en Docker, varios ejemplos. Ej, como para que Postgresql tenga donde dumpear sus bases (hacemos de paso un pg_dump), y [agregamos volúmenes](https://github.com/pablore79/proyecto_padawans/commit/58a2d80d26968123e1778618e224c321b36cded0) al proyecto de Pablo. Nos preparamos para que esos volúmenes corriendo en docker-compose corran también en el Kubernetes, de modo que buscamos manifiestos de ejemplo. Jugamos con los volúmenes de este simple nginx que tenemos de ejemplo en [este otro repo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/microk8s/PersistentVolume_Local/local-web.yaml)  
 
-[Lista completa de videos](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc)
+## [Lista completa de videos](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc)
 
-Problema que resuelve: 
+**Problema que resuelve este proyecto**: 
 
 El típico caso cuando un Monolito no puede seguir escalando
 
