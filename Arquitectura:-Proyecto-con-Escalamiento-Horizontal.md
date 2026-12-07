@@ -1,8 +1,8 @@
 Propuesta para aprender [Arquitectura de Software](https://roadmap.sh/software-design-architecture)
 
-Caso de estudio: sistema que necesita escalar a muchos miles de usuarios 
+Caso de estudio: **sistema que necesita escalar a muchos miles de usuarios**
 
-Sesiones anteriores:
+[Sesiones anteriores](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc):
 
 ## [Sesión 1](https://youtu.be/bPlYQMGd5Ok)
 
@@ -48,7 +48,7 @@ Como montar un [NFS](https://github.com/perfeccion-ar/infraestructura-clasica-y-
 
 Video que se ve feo: Volúmenes en Docker, varios ejemplos. Ej, como para que Postgresql tenga donde dumpear sus bases (hacemos de paso un pg_dump), y [agregamos volúmenes](https://github.com/pablore79/proyecto_padawans/commit/58a2d80d26968123e1778618e224c321b36cded0) al proyecto de Pablo. Nos preparamos para que esos volúmenes corriendo en docker-compose corran también en el Kubernetes, de modo que buscamos manifiestos de ejemplo. Jugamos con los volúmenes de este simple nginx que tenemos de ejemplo en [este otro repo](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/blob/main/microk8s/PersistentVolume_Local/local-web.yaml)  
 
-## [Lista completa de videos](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc)
+---
 
 **Problema que resuelve este proyecto**: 
 
