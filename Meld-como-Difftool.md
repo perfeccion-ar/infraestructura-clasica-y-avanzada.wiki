@@ -55,7 +55,13 @@ git difftool -d
 Si se quiere comparar **contra el último commit**
 
 ```bash
-git difftool -y -d HEAD~1 HEAD
+git log
+```
+
+Se escoge un hash, ejemplo 3459022264a3956d7713be92f71e2da10a7a0297
+
+```bash
+git difftool -d 3459022264a3956d7713be92f71e2da10a7a0297
 ```
 
 Hasta acá venimos bien. Pero donde se pone laborioso es cuando queremos volver en el tiempo, o mirar en otras ramas, el remote, el reflog, etc
