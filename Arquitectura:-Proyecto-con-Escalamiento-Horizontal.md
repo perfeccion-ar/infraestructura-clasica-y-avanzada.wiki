@@ -15,7 +15,7 @@ Puesta en común - arquitectura
 
 ## [Sesión 2](https://youtu.be/XNG23fJsqvk)
 
-Onboarding nuevos padawans, creación del repo "Tanque" y del dashboard del Trello. Explicación breve de Kanba. Gráficos Mermaid. Llaves ssh para Github y SSH. Clonación. Proxmox. Creación de container LXC con capacidad de anidamiento de Containers Docker.
+Onboarding nuevos padawans, creación del repo "Tanque" y del dashboard del Trello. Explicación breve de Kanban. Gráficos Mermaid. Llaves ssh para Github y SSH. Clonación. Proxmox. Creación de container LXC con capacidad de anidamiento de Containers Docker.
 
 ## [Sesión 3](https://youtu.be/GB27yOk1zIE)
 
