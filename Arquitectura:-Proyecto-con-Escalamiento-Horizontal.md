@@ -2,6 +2,11 @@ Propuesta para aprender [Arquitectura de Software](https://roadmap.sh/software-d
 
 Caso de estudio: **sistema que necesita escalar a muchos miles de usuarios**
 
+## Videos de apoyo 
+
+- [Sobre Kubernetes](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/Kubernetes)
+- Sobre [Túneles](https://github.com/perfeccion-ar/infraestructura-clasica-y-avanzada/wiki/T%C3%BAneles)
+
 [Sesiones anteriores](https://www.youtube.com/playlist?list=PLVf-PS-3T0AcRqv_qtV3DjdifAP-A_BVc):
 
 ## [Sesión 1](https://youtu.be/bPlYQMGd5Ok)
